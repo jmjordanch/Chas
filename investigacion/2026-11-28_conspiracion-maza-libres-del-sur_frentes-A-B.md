@@ -318,3 +318,46 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
    - No hay ningún documento que vincule a San Martín con la conjura de 1839 ni con Manuel Jordán.
    - Que Mariano coincidiera con Manuel en el Fuerte se reduce, como mucho, a unos meses de 1833: Manuel fue destituido en octubre de ese año. **Sin evidencia de trato.**
    - Que el regreso a Francia a fines de 1835 tuviera motivo político (Rosas asume en abril de 1835 y Mariano estaba clasificado «renegado») es **HIPÓTESIS sin documento**.
+
+---
+
+## Adenda 2 (28/11/2026): búsqueda de Avelino Balcarce en Cutolo
+
+**Cutolo: no consultado. No está accesible en línea.**
+- *Nuevo diccionario biográfico argentino (1750-1930)*, Elche, 1968-1985, 7 tomos. Por orden alfabético, «Balcarce» estaría en el t. I (A-B).
+- No figura en Archive.org: búsqueda por creador «cutolo» y por título. De Cutolo solo aparece el *Diccionario de alfónimos y seudónimos*, de préstamo restringido.
+- Google Books y HathiTrust están bloqueados en este entorno.
+- Búsquedas web: «Cutolo "Nuevo diccionario biográfico argentino" "Balcarce" Avelino» y «"Avelino Balcarce" OR "Avelino González Balcarce" OR "Antonio Avelino Balcarce"». Ninguna devuelve la ficha ni una cita de ella.
+- Ejemplares localizados en catálogos: Biblioteca de la Academia Nacional de la Historia (Koha, biblionumber 20746), Universidad Nacional del Sur, UNNE y Poder Judicial de Río Negro. Además, WorldCat OCLC 10831184.
+- **Negativo de acceso, no de contenido.**
+
+**Lo que sí apareció (índice genealógico, no prueba):** genealogiafamiliar.net, árbol BVCZ, ficha I7054, y hoja familiar F311, consultadas el 28/11/2026.
+- **Antonio Avelino González Balcarce Buchardo**, n. en Buenos Aires el **4/1/1817**.
+- Bautizado el **28/1/1817 en la Merced**, «Lº Año 1817 Fº 58vta.», con padrinos «Dr. Don Francisco Acosta y doña Gerónima San Martín» (su abuela materna).
+- † **14/7/1851**. Nota del árbol: «Médico. Falleció soltero».
+- Padres: el general Antonio González Balcarce (1775-1819) y Dominga Francisca Buchardo San Martín (1778-1853), casados en la Merced el 21/1/1807 (Lº 7, Fº 495).
+- Hermanos según el árbol:
+  - Mariano Antonio Severo (1807-1885), yerno de San Martín;
+  - Lorenzo Antonio Justiniano (n. 1810);
+  - María Melitona (1813-1902, † en París);
+  - Florencio María (1818 – **16/3/1839**), el poeta;
+  - Máxima Antonia (1820 – 11/6/1853, **† en Montevideo**).
+- **Fuentes que declara el árbol:**
+  - Juan Manuel Medrano Balcarce, *González Balcarce. Ascendencia peninsular y descendencia en España y Argentina*, Instituto Argentino de Ciencias Genealógicas, Buenos Aires, diciembre de 2022;
+  - del mismo autor, «Los Balcarce», *Revista de la Junta Sabatina de Especialidades Históricas*, n.º 2;
+  - Carlos F. Ibarguren Aguirre, *Los antepasados* (inédito);
+  - dos enlaces a imágenes de FamilySearch (`pal:/MM9.3.1/TH-1-12146-35893-95` y `ark:/61903/3:1:939D-VQ36-X`), que piden sesión.
+
+**Evaluación:**
+- **Filiación de Antonio Avelino:** HIPÓTESIS FUERTE en cuanto índice. La partida de bautismo, con libro y folio de la Merced, está citada; falta ver la imagen. Concuerda con Geni y con la ficha de Wikipedia «Antonio González Balcarce».
+- **Identidad con el «Avelino Balcarce» empleado del Fuerte en 1835 y conjurado en 1839:** HIPÓTESIS.
+  - A favor: el nombre; la edad (18 años en 1835, edad de escribiente; 22 en 1839, coherente con «dos jóvenes» de Ramos Mejía); y que su hermano Mariano figura en la misma lista del Fuerte.
+  - En contra: ninguna fuente del período da filiación ni cargo junto al nombre en 1839. Por la regla 1, **no sube a probado sin cargo o filiación en el mismo documento**.
+- Si la identidad se confirma, era **sobrino carnal del gobernador Juan Ramón Balcarce**. Era también nieto de Victoria Martínez Fontes, lo que hace de Nicolás Martínez Fontes primo hermano de su padre, el «tío» de la tradición. Y era cuñado de Mercedes de San Martín.
+- La muerte de su hermano Florencio el 16/3/1839, en plena gestación de la conjura, se registra sin interpretarla.
+
+**Próximos pasos para cerrar la identidad:**
+1. Cutolo, t. I, entrada «Balcarce», en la Biblioteca de la ANH o en otra biblioteca. Ver también Yaben (1938) y Udaondo (1938).
+2. Medrano Balcarce (IACG, 2022): pedirlo al Instituto Argentino de Ciencias Genealógicas. Es la obra específica sobre el linaje y puede traer su actuación en 1839.
+3. FamilySearch, con sesión: imagen del bautismo (Merced, 1817, f. 58v) y la defunción de 1851, que debería indicar parroquia, edad y estado.
+4. AGN, Sala X: nombramiento de Avelino Balcarce en el Fuerte (Ministerio de Gobierno o de Hacienda, 1833-1835) y la orden de libertad de 1839 que cita Carranza.
