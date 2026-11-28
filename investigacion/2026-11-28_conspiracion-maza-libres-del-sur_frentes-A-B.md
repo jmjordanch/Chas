@@ -295,3 +295,26 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
 - Bouilly, Víctor, *El interregno de los lomos negros*, 1974 (citado por Reguera). **Es la monografía específica sobre la red de 1833. Prioridad bibliográfica.**
 - Carranza, *Bosquejo histórico del Dr. Carlos Tejedor* (citado por Ramos Mejía, p. 72, para Avelino Balcarce).
 - Mayo (2007) y Carrera (2010), sobre pulperías.
+
+---
+
+## Adenda (28/11/2026): Mariano Balcarce, yerno de San Martín
+
+**Fuente:** Wikipedia en español, texto fuente, consultado el 28/11/2026: «Mariano Severo Balcarce», «Mercedes Tomasa San Martín y Escalada» y «Antonio González Balcarce». **Sirve para orientar, no como prueba.**
+
+1. **Mariano Antonio Severo Balcarce** (Buenos Aires, 8/11/1807 – Brunoy, 20/2/1885) era hijo del general Antonio González Balcarce y de Dominga Francisca Buchardo.
+   - En Francia atendió como médico a San Martín y a su hija Mercedes, enfermos de cólera.
+   - Se casó con **Mercedes Tomasa de San Martín**, única hija del Libertador. Fue padre de sus dos únicas nietas, María Mercedes y Josefa Dominga.
+   - Fecha de casamiento: **13/12/1832** según la ficha de Mariano; **13/9/1832** según la de Mercedes. **Discrepancia registrada.**
+   - Más tarde fue representante argentino en Francia y en España.
+2. **La ventana porteña cuadra con la clasificación de 1835.** Según la ficha de Mercedes, el matrimonio volvió a Buenos Aires «por obligaciones políticas de Balcarce». Su primera hija nació allí el **14/10/1833**, y regresaron a Francia **a fines de 1835**.
+   - Mariano estuvo en Buenos Aires entre 1833 y 1835. Coincide con el asiento «don Mariano Balcarce, idem [renegado]» entre los «Empleados del fuerte» (Mármol, *Amalia*, t. III, ed. 1909, p. 159).
+   - Explica también su ausencia de la Guía de Blondel de 1833, compilada mientras él estaba en Francia.
+   - **Estado:** HIPÓTESIS FUERTE que el «Mariano Balcarce» de 1835 sea el yerno de San Martín: coinciden nombre, fecha y lugar. Falta el nombramiento en el *Registro Oficial*.
+3. **Avelino.** La ficha «Antonio González Balcarce» enumera entre sus hijos a «Antonio Avelino González Balcarce». Es un segundo índice, además de Geni.
+   - Si el conjurado de 1839 es él, era **hermano de Mariano y cuñado de Mercedes de San Martín**.
+   - **Estado:** HIPÓTESIS (dos índices concordantes y la coincidencia de los dos hermanos en la lista del Fuerte). Falta Cutolo o una partida.
+4. **Lo que no se sigue de esto:**
+   - No hay ningún documento que vincule a San Martín con la conjura de 1839 ni con Manuel Jordán.
+   - Que Mariano coincidiera con Manuel en el Fuerte se reduce, como mucho, a unos meses de 1833: Manuel fue destituido en octubre de ese año. **Sin evidencia de trato.**
+   - Que el regreso a Francia a fines de 1835 tuviera motivo político (Rosas asume en abril de 1835 y Mariano estaba clasificado «renegado») es **HIPÓTESIS sin documento**.
