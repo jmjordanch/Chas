@@ -692,3 +692,25 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
    - Lamas contesta (pp. 13-16) que sus «Apuntes sobre las agresiones de Rosas» (*El Nacional*, 1845; reunidos en *Escritos políticos y literarios*, Río de Janeiro, 1848) procuraron «sincerar á la administración Balcarce… que estaba coacta por Rosas».
    - Contexto: el balcarcismo siguió siendo una identidad política discutida en el exilio de Montevideo. No nombra a funcionarios menores.
 3. **Negativo:** en los n.º 6 a 31 de la *Revista Histórica* (1.ª época) leídos hasta ahora no aparecen Jordán, Avelino o Mariano Balcarce, Martínez Fontes, «lomo negro» ni la conspiración de Maza.
+
+---
+
+## Adenda 14 (29/11/2026): *El Orden* (1853), *La Fusión* (1852), *El Universal* (1829-1838)
+
+**Revisado por capa de texto:**
+- *El Orden*, Montevideo, 1853-1854 (236 números).
+- *La Fusión*, 1852 (28 números).
+- *El Universal*, 1829-1838 (178 números).
+- *Revista Histórica*, 1.ª época, n.º 6 a 31.
+
+**Hallazgo. Larrazábal entre los azotadores de la Mazorca (1853).**
+- *El Orden*, n.º 107 (Montevideo, fines de 1853), pieza satírica: «…lo que ha hecho tantas veces Badía, Troncoso, Larrazabal, y toda esa pacotilla, que chicote en mano, azotaba á los ciudadanos pacíficos, y cortaba las hermosas trenzas de nuestras damas».
+- Badía y Troncoso son ejecutores conocidos de la Mazorca de 1840-1842.
+- **Estado:** PROBADO que el impreso lo dice. Por capa de texto; la frase es continua y legible.
+- Con *Muera Rosas!* (1842), el comunicado entrerriano (1851), la tabla del ejército de Rosas y la expresión «de ingrata memoria» (1852), ya son **varias fuentes de prensa independientes**, de 1842 a 1853 y de bandos distintos, que coinciden en el perfil represivo de Juan Manuel Larrazábal.
+- Sigue sin haber documento sobre el episodio concreto de la delación de Manuel. La única fuente es *La Lanceta*.
+
+**Negativos:**
+- Ningún «Manuel Jordán».
+- «D.ª Dolores Jordán, viuda del capitán D. Juan Fernández» (*El Orden*, 1853): homónima uruguaya, en un reclamo de sueldos. Sin relación.
+- *El Universal* y *La Fusión*: sin coincidencias útiles.
