@@ -714,3 +714,18 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
 - Ningún «Manuel Jordán».
 - «D.ª Dolores Jordán, viuda del capitán D. Juan Fernández» (*El Orden*, 1853): homónima uruguaya, en un reclamo de sueldos. Sin relación.
 - *El Universal* y *La Fusión*: sin coincidencias útiles.
+
+---
+
+## Adenda 15 (29/11/2026): Avelino Balcarce, médico del batallón de Patricios (1845)
+
+**Fuente:** *Comercio del Plata*, Montevideo, n.º 46, noviembre de 1845 (aviso oficial del mismo número fechado el 17/11/1845), sección «Milagros de la Federación de Palermo». Anáforas: https://anaforas.fic.edu.uy/jspui/handle/123456789/76336. Capa de texto; la frase es legible y continua.
+
+> «D. Victoriano Aguilar, comandante del batallón de Patricios, recomendando, en una nota oficial, los méritos de **D. Avelino Balcarce, médico [del] cuerpo**, dice al pié de la letra lo que sigue: “Casi en los mismos dias, tuvo la desgracia el miliciano Laureano Villa que cayese y le pasase una rueda de un carro por medio de su cuerpo […] Muerto este pobre hombre, fué Balcarce á socorrerlo, y tuvo la fortuna de levantarlo del sepulcro y á la fecha está fuera de todo peligro.” — ¿Qué tal? Aguilar retribuye los servicios de su médico…»
+
+**Qué aporta:**
+1. **Ocupación que coincide con la genealogía.** La ficha de Antonio Avelino González Balcarce Buchardo (n. 1817, † 1851) dice «Médico». En 1845 «D. Avelino Balcarce» es médico del batallón de Patricios.
+   - Trayectoria coherente: «empleado del fuerte… renegado» (1835, 18 años) → conjurado liberado por Rosas (1839, 22 años) → médico militar (1845, 28 años).
+   - **Estado:** que el conjurado de 1839 sea el hijo del general Antonio González Balcarce, y por tanto sobrino del gobernador Juan Ramón Balcarce, sube a **HIPÓTESIS FUERTE**: coinciden nombre, edad y oficio. Falta la partida.
+2. **Reacomodo.** Seis años después de la conjura, Avelino servía en un batallón federal porteño (Patricios, comandante Victoriano Aguilar, edecán de Rosas según Reguera). Es el mismo patrón que la nómina de la SPR de 1842 (Adenda 8): balcarcistas y opositores de 1833-1839 reinsertos en el aparato rosista.
+3. **Contraste con Manuel.** Manuel no se reacomodó: emigró (Montevideo, 1842-1843) y volvió con la División Oriental en 1852.
