@@ -471,3 +471,42 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
 **Dónde está el texto completo:**
 1. *Revista Histórica* (Montevideo), 1912, pp. 255-259: Biblioteca Nacional de Uruguay, Museo Histórico Nacional; colecciones en la Biblioteca Nacional argentina y en la Academia Nacional de la Historia.
 2. *Historia* (Buenos Aires, dir. R. A. Molina), n.º 20, 1960, pp. 311 y ss.: es la vía más cómoda en Buenos Aires (ANH, Biblioteca Nacional, Instituto Ravignani).
+
+---
+
+## Adenda 7 (29/11/2026): la carta de Enrique Martínez a Lamas, leída en la hemeroteca Anáforas
+
+**Hallada y leída completa.** «Las sociedades secretas en la época de la Independencia», *Revista Histórica* (Archivo y Museo Histórico Nacional, Montevideo), t. V, n.º 13, **marzo de 1912, pp. 255-259**.
+- Repositorio: Anáforas (FIC, Udelar), colección «Revista Histórica, 1.ª época (1910-1936)»: https://anaforas.fic.edu.uy/jspui/handle/123456789/68523 (archivo `RH-tomo-v_n13.pdf`).
+- La búsqueda del sitio está fuera de servicio; se llegó navegando por colecciones.
+- Texto en `evidencia/revista-historica-1912_carta-Martinez-a-Lamas_1853_OCR.txt` (capa de texto del PDF, sin corregir).
+- La Dirección de la revista aclara que el documento está en el Archivo y Museo Histórico Nacional y forma parte de la «encuesta organizada en 1853 por el doctor Andrés Lamas entre los próceres sobrevivientes de la Independencia».
+
+**Qué dice (citas con el OCR corregido solo en lo evidente):**
+1. Masones antes de 1810: «Desde una época remota, existían Masones en el Río de la Plata, tanto que llamó la atención de la Corte de Madrid, é hizo encargos fuertes al Marqués de Sobre Monte… para perseguirlos». El secretario del Virreinato, Gallegos, pertenecía a la sociedad y frustró las medidas.
+2. Beresford, preso en Luján, «se hizo conocer por los signos masónicos del señor D. S. P.» [Saturnino Peña, según nota de la revista]. Este comunicó el plan de independencia a «N. P., H. V., á C., D., B., M. B.» [Nicolás Peña, Hipólito Vieytes, Castelli, Donado, **Berruti**, Manuel Belgrano, según la nota 3]. «Todos esos S. S. pertenecían á la Sociedad Masónica, pero tratándose de la Independencia de América, formaron una sociedad separando á los Españoles».
+3. En 1812 llegaron «S., A., Z., C.» [San Martín, Alvear, Zapiola y Chilavert] con «encargo de establecer la Sociedad de Caballeros Racionales, cuya fundación había sido hecha en Santa Fe de Bogotá. Esta Sociedad tenía el solo objeto de **promover** la independencia de todas las secciones de la América Española, y unirse de un modo fuerte para repeler la Europa, en caso de ataque. A esta Sociedad se incorporaron todos los Masones, y toda la Parte Civil, Militar, Eclesiástica y el Comercio».
+4. Pueyrredón «no pertenecía á la Sociedad»; San Martín lo incorporó en Córdoba (1816).
+5. «sobrevino la revolución del año 20, y la Sociedad se concluyó… Terminado el año 20 se reformó en Buenos Aires la **Sociedad Carbonaria**, y ésta duró dirigiendo los destinos del País hasta que se concluyó la Presidencia de Rivadavia. **Después de esa época no he conocido más sociedad que la que se reunía en el Hospital de Caridad**, y cuyos antecedentes y trabajos supongo que usted conoce mejor que yo».
+
+**Qué aporta a nuestras preguntas:**
+- **Martínez no se declara masón ni lautarino en la carta.** Escribe como quien conoce el tema de cerca («manifestaré á usted lo que conozco bien»), pero no dice «pertenecí». Que fuera miembro es inferencia de la literatura posterior (Ocampo 2010). **Corrección a la Adenda 6:** su pertenencia vuelve a **HIPÓTESIS FUERTE**, no probada por testimonio propio.
+- **No nombra a ningún Balcarce.** Para los Balcarce sigue valiendo solo lo de la Adenda 5 (Wikipedia, sin fuente primaria).
+- **Dato nuevo y de peso para 1833-1839:** el jefe político de los lomos negros declara en 1853 que, después de la presidencia de Rivadavia (1827), **no conoció ninguna sociedad secreta**, salvo «la que se reunía en el Hospital de Caridad», que remite al conocimiento de Lamas (por contexto, probablemente Montevideo; **sin verificar**).
+  - Es evidencia negativa, de fuente directa, contra la idea de una logia o sociedad secreta de lomos negros en Buenos Aires en 1833-1839, al menos a conocimiento de Martínez.
+  - Límite: Martínez estuvo emigrado desde la caída de Balcarce; pudo ignorar lo que pasaba en Buenos Aires en 1837-1839.
+- **Un Beruti entre los masones de 1806:** la nota de la revista descifra la inicial «B.» como «Berruti» (por contexto, Antonio Luis Beruti). El parentesco con José T. Beruti, el denunciante de 1837, queda **PENDIENTE**; no se infiere nada.
+
+**Correcciones a las citas que circulaban (Adendas 5 y 6):**
+- La carta dice «**promover**», no «proponer».
+- La frase «desde época remota existía la sociedad masónica y Peña y Vieytes pertenecían a ella» es una **paráfrasis**, no cita literal.
+- El episodio de la tormenta y los mandiles en tiempos de Sobremonte **no está en la carta**.
+- La cita de Ocampo («fundación había sido hecha en Santa Fe de Bogotá») es exacta.
+
+**Otros papeles de Martínez en la misma revista (no leídos):** la revista menciona unos «Apuntes del general Enrique Martínez sobre los sucesos de 1853» (t. IV, hacia la p. 723) y el propio Martínez alude a «mi memoria sobre la revolución del Callao». Si la encuesta de Lamas incluyó algo suyo sobre 1833, estaría en el mismo archivo.
+
+**Prensa de la época en Anáforas (para P1), revisada solo en el catálogo:**
+- *El Grito Arjentino* (1839): 33 números, de febrero a junio; anteriores a noviembre.
+- *El Constitucional* (1839-1843): de 1839 solo hay un número de marzo y los de junio. **No cubre noviembre de 1839.**
+- También figuran *Muera Rosas!* (1841-1842), *El Corsario* (1840), *El Gaucho Oriental* (1839), *La Estrella y el Cañón de la Libertad* (1839-1840) y *Revista Oficial* (1838-1839). **No leídos.**
+- *El Nacional* de Montevideo, el diario que más noticias de Buenos Aires traía, no aparece en las listas revisadas.
