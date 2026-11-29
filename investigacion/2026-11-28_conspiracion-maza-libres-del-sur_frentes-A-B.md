@@ -510,3 +510,48 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
 - *El Constitucional* (1839-1843): de 1839 solo hay un número de marzo y los de junio. **No cubre noviembre de 1839.**
 - También figuran *Muera Rosas!* (1841-1842), *El Corsario* (1840), *El Gaucho Oriental* (1839), *La Estrella y el Cañón de la Libertad* (1839-1840) y *Revista Oficial* (1838-1839). **No leídos.**
 - *El Nacional* de Montevideo, el diario que más noticias de Buenos Aires traía, no aparece en las listas revisadas.
+
+---
+
+## Adenda 8 (29/11/2026): barrido de la prensa de Montevideo en Anáforas (en curso)
+
+**Método.** Se recorrieron colecciones de Anáforas (FIC-Udelar) navegando por colecciones, porque la búsqueda del sitio está fuera de servicio. Se bajó cada PDF, se extrajo la capa de texto (OCR ABBYY de origen) y se buscaron 23 términos con variantes de OCR (script `search_corpus.py`, en el anotador).
+
+**Leído hasta ahora:**
+- *El Grito Arjentino* (1839, 28 números).
+- *El Gaucho Oriental* (1839).
+- *Muera Rosas!* (1841-1842, 13 números).
+- *El Constitucional* (27 números: marzo y junio de 1839, mayo de 1843).
+- *El Corsario* (1840) y *La Estrella y el Cañón de la Libertad* (1839-1840).
+- *Boletín del Ejército* (7 números, 1843-1851).
+- Tomos de la «Biblioteca del Comercio del Plata» y *Comercio del Plata* de enero de 1851, en curso.
+
+**Hallazgo 1. Adolfo Conde en la nómina de la Sociedad Popular Restauradora (1842).**
+- El *Comercio del Plata* n.º 1491 (Montevideo, 8/1/1851, p. 2), artículo «LA MASHORCA», publica la nómina de la suscripción de 30.985 pesos que la SPR entregó a Rosas el 16/4/1842 «para los gastos de la guerra contra los salvajes inmundos asquerosos unitarios». La presentó el coronel Julián González Salomón.
+- Figura **«Adolfo Conde»**. Transcripción completa e imágenes en `evidencia/comercio-del-plata_1851-01-08_n1491_nomina-SPR-1842.md` y `evidencia/img/`.
+- **Estado:** PROBADO que el nombre está en la nómina impresa. **HIPÓTESIS** que sea el preso liberado junto con Manuel el 10/4/1838; la identificación es solo por nombre.
+- **Lectura posible, no probada:** el propio periódico advierte que «muchos individuos… solo por miedo y seguridad se inscribieron». En la misma nómina aparecen tres hombres clasificados como opositores de 1833 en las clasificaciones de 1835:
+  - **José María Sagasta**, «empleado del fuerte», renegado;
+  - **Miguel Mogrovejo**, escribano, renegado;
+  - **Plácido Viera**, sargento mayor improvisado en las jornadas de octubre de 1833 contra los federales.
+  - El patrón «renegado de 1833 → socio de la SPR en 1842» existe. Si Conde es el compañero de prisión de Manuel, habría tomado ese camino. Manuel, en cambio, emigró.
+- **Ausentes de la nómina:** Jordán, Larrazábal (a quien Reguera da como presidente de la SPR), Beruti y Rafael o Jorge Corvalán. Figuran Nicolás Mariño y un «Pedro C. Corbalán».
+
+**Hallazgo 2. Larrazábal en la prensa del exilio (1842).** *Muera Rosas!* lo nombra entre los verdugos de la Mazorca, sin nombre de pila:
+- n.º 4 (13/1/1842): «los caprichos brutales de un Salomón, de un Cuitiño, de un Larrazabal… estos verdugos»;
+- n.º 8 (16/2/1842): «Larrazabal, Doñeo, Mariño, ¿qué hacéis asesinos patibularios?»;
+- n.º 9 (28/2/1842): «federales de esos de hacha y lisa, como dice Larrazabal»;
+- n.º 13 (9/4/1842): «Salomón, Maestre, Parra, Larrazabal &c.».
+
+**Estado:** PROBADO que el periódico lo dice. HIPÓTESIS FUERTE que se trata de Juan Manuel de Larrazábal. Es la primera fuente **contemporánea** del perfil del delator. Lo que había hasta ahora era *La Lanceta* (1853) y la novela de Mármol.
+
+**Hallazgo 3. «un Fontes que la venda».** *Muera Rosas!*, n.º 13 (9/4/1842): «La revolución, menos un Fontes que la venda, más un Paz que la apoye = Libertad».
+- Es una alusión contemporánea a Martínez Fontes como el que vendió la conjuración de 1839. Confirma, desde la prensa del exilio de 1842, lo que dicen Saldías y Tejedor.
+
+**Negativos de esta tanda:**
+- Ningún «Jordán» del linaje, ni Avelino Balcarce, Beruti (José T.), Lacarra, Somalo, Ramón Lista, Juan Araujo, Bonifacio Salvadores, «lomo negro» o «Catalinas», en los títulos ya leídos.
+- *El Constitucional* de junio de 1839 no nombra a ningún conjurado de Maza en el texto que el OCR deja leer.
+
+**Material sin texto (OCR imposible o pendiente):**
+- Índice general del *Comercio del Plata* 1845-1851 (Museo Histórico Nacional, 1957): **manuscrito y temático**. Única entrada útil vista: «Muerte del general D. Manuel Corvalán — n.º 1708» y «Apuntes biográficos de dicho señor — n.º 1712».
+- Correspondencia de los redactores (Varela, Alsina, Madero): imágenes sin texto.
