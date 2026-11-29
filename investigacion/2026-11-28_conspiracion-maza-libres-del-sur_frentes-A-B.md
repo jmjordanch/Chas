@@ -677,3 +677,18 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
    - En junio de 1853 firma avisos como «único administrador y recaudador» de una sociedad y en nombre de sucesores.
    - **Riesgo de homónimo:** existe un Adolfo Conde, de comercio en Montevideo, en 1852-1853. La identificación del firmante de la SPR de 1842, y del compañero de prisión de 1838, con el escribano porteño casado con Dolores Maldonado **baja a HIPÓTESIS débil** hasta tener filiación o cargo.
 5. Ningún «Manuel Jordán» en 1853. Ninguna mención a *La Lanceta* que se refiera a Manuel. Ninguna referencia a la Mayordomía, a la reposición del 7/8/1853 ni a Ramón Lista como mayordomo.
+
+---
+
+## Adenda 13 (29/11/2026): *Revista Histórica*, t. III, n.º 7 (1910): «General Enrique Martínez»
+
+**Fuente:** *Revista Histórica*, Montevideo, t. III, n.º 7, 1910, pp. 1-24. Semblanza, documentos y foja de servicios. Anáforas: https://anaforas.fic.edu.uy/jspui/handle/123456789/100913. Capa de texto del PDF.
+
+1. **Foja de servicios (p. 23):** «En noviembre de 1832 fué nombrado Ministro de Guerra y Marina del gobierno de la provincia de Buenos Aires y dejando el puesto el 15 de noviembre de 1833 obtuvo licencia para pasar al Estado Oriental. El 20 de agosto de 1836 se incorporó al ejército que mandaba el general Fructuoso Rivera…». Después, Carpintería (1836), Yucutujá (1837), Yí (1838).
+   - **Estado: PROBADO** que la revista lo dice.
+   - **Consecuencia:** el patrón político de Manuel salió de Buenos Aires un mes después de la caída de Balcarce y estuvo en el Uruguay durante las dos prisiones de Manuel.
+   - Refuerza el límite señalado en la Adenda 7: su «no he conocido más sociedad» de 1853 no cubre lo ocurrido en Buenos Aires en 1837-1839.
+2. **Carta de Martínez a Lamas, Montevideo, 6/8/1845 (pp. 12-13):** «En 1833 hacía yo parte de la administración Balcarce y estoy por ello en el deber de declarar á usted que es inexacto que el general Balcarce ni yo, tuvieran la más pequeña idea del objeto del viaje del coronel Olazábal».
+   - Lamas contesta (pp. 13-16) que sus «Apuntes sobre las agresiones de Rosas» (*El Nacional*, 1845; reunidos en *Escritos políticos y literarios*, Río de Janeiro, 1848) procuraron «sincerar á la administración Balcarce… que estaba coacta por Rosas».
+   - Contexto: el balcarcismo siguió siendo una identidad política discutida en el exilio de Montevideo. No nombra a funcionarios menores.
+3. **Negativo:** en los n.º 6 a 31 de la *Revista Histórica* (1.ª época) leídos hasta ahora no aparecen Jordán, Avelino o Mariano Balcarce, Martínez Fontes, «lomo negro» ni la conspiración de Maza.
