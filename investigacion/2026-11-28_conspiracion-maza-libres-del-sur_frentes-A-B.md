@@ -413,3 +413,28 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
 1. Google Books, buscar «Jordán» dentro del libro: `https://books.google.com.ar/books?id=8wHOAAAAMAAJ&q=Jordán` y `https://books.google.com.ar/books?id=1w9EAQAAIAAJ&q=Jordán`. La vista de fragmentos muestra la página y una línea de contexto.
 2. HathiTrust: `https://catalog.hathitrust.org/Record/001055338`, opción de búsqueda en el texto completo.
 3. Repetir con: Balcarce, «Enrique Martínez», Beruti, Larrazábal, Lacarra, Sarratea.
+
+---
+
+## Adenda 5 (29/11/2026): ¿Enrique Martínez y los Balcarce eran masones?
+
+**Resultado corto.** Lo único que aparece es su vínculo con la **Logia Lautaro** (1812-1820), una sociedad secreta política cuyo carácter masónico está discutido. No encontré ningún documento de afiliación a una logia masónica regular, ni nada para la década de 1830.
+
+| Persona | Qué se encontró | Fuente | Estado |
+|---|---|---|---|
+| **Enrique Martínez** (1789-1870) | Integrante de «las logias lautarinas» como oficial del Ejército de los Andes. En 1853 respondió a una consulta de Andrés Lamas sobre las logias. De la Lautaro dice: «Esta sociedad tenía el solo objeto de proponer [o «promover»] la independencia de todas las secciones de la América española». La distingue de la masonería: «desde época remota existía la sociedad masónica y Peña y Vieytes pertenecían a ella». | Carta de E. Martínez a A. Lamas, Montevideo, 4/10/1853, publicada en la *Revista Histórica* (Montevideo), 1912. **Citada solo por vía secundaria** (resúmenes de buscador de blogs y artículos de divulgación; las versiones difieren en una palabra). No vi el impreso. | **HIPÓTESIS FUERTE** que fue lautarino (testimonio propio, pero de segunda mano). **Sin evidencia** de que fuera masón; su propia carta separa las dos cosas. |
+| **Juan Ramón Balcarce** | «Actuó en la Logia Lautaro pero no se identificó particularmente con el gobierno de… Posadas ni con el de… Alvear». | Wikipedia en español, «Juan Ramón Balcarce» (sin nota al pie en ese pasaje). Un artículo de divulgación lo incluye entre los iniciados según las confidencias de Zapiola a Mitre. | **HIPÓTESIS** (orientación, sin fuente primaria vista). |
+| **Antonio González Balcarce** (padre de Mariano y de Avelino) | «formó parte de la Logia Lautaro». | Wikipedia en español, «Antonio González Balcarce» y lista de miembros en «Logia Lautaro» (sin nota al pie). | **HIPÓTESIS**. |
+| **Marcos Balcarce** | Figura en la lista de la «Gran Logia» o «Logia Ministerial» de Pueyrredón (1816-1820). | Wikipedia en español, «Logia Lautaro» (lista sin nota al pie). | **HIPÓTESIS**. |
+| Mariano y Avelino Balcarce | Nada. | — | Sin datos. |
+
+**Contexto que importa para no sobreinterpretar:**
+- Mitre, que trató a los protagonistas, distingue la Lautaro de la «Logia masónica» que presidía Julián Álvarez y «se eslabonaba» con ella (*Historia de San Martín*, t. I, ed. 1890, cap. III, nota 18, p. 147). Sus fuentes fueron Álvarez, Zapiola y Las Heras; no nombra a Martínez ni a los Balcarce en esa nota.
+- La Lautaro se disolvió hacia 1820. Haber sido lautarino en 1812-1820 no dice nada sobre una afiliación masónica en 1833-1839.
+- La obra que podría zanjarlo es Lappas, que no está en línea (Adenda 4). Wikipedia cita a Lappas para otros miembros de la Lautaro, no para estos.
+
+**Efecto sobre Manuel Jordán:** ninguno directo. No hay documento que lo vincule a la Lautaro ni a la masonería. Que sus patrones políticos hayan sido lautarinos veinte años antes no autoriza a suponerlo de él: en 1812-1820 Manuel no era oficial del Ejército de los Andes ni figura política.
+
+**Negativos:** la *Revista Histórica* de 1912 no está en Archive.org; Anáforas (Udelar) devolvió 403. HathiTrust y Google Books, bloqueados como antes.
+
+**Próximo paso:** *Revista Histórica* (Montevideo), 1912, para leer la carta completa de Martínez: es su testimonio directo sobre sociedades secretas y puede traer más nombres.
