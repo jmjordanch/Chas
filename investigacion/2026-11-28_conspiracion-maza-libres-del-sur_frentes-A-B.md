@@ -594,3 +594,28 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
 - *El Corsario* firma con sorna la fórmula de los personeros como «Redacción de Martinez Fontes, traidor famoso» (n.º 1, p. 66).
 - En el n.º 2 llama a Martínez Fontes «el delator de los Mazas».
 - Igual que *Muera Rosas!* (Adenda 8, hallazgo 3).
+
+---
+
+## Adenda 10 (29/11/2026): retrato de Juan Manuel Larrazábal desde el campo federal (1851)
+
+**Fuente:** *Comercio del Plata*, Montevideo, n.º 1553, 23/3/1851, p. 2. Reproduce un comunicado aparecido en un periódico de Entre Ríos, del campo **federal urquicista**. Transcripción e imágenes en `evidencia/comercio-del-plata_1851-03-23_n1553_Larrazabal.md`.
+
+**Qué dice (resumen; citas literales en la evidencia):**
+- **Identidad:** «D. Juan Manuel Larrazabal», con nombre completo.
+- **Carrera:**
+  - «La vida pública de Larrazabal data de 1840». Antes, «un empleo subalterno de la Capitanía del Puerto».
+  - Luego «alcaide de la Aduana», y «últimamente sarjento mayor y vice-presidente del cuerpo de Serenos». Marcha «al frente del batallón de Serenos».
+  - Dueño de carros de tráfico y de balleneras. Habla mal de Urquiza «en un remate público».
+- **Reputación:**
+  - «Las trampas de Larrazabal son proverbiales en Buenos Aires y no hay uno solo de los que lo traten, que no deteste sus manejos tenebrosos, su conducta infame, y la alevosa perfidia con que corresponde á los que de buena fé se le entregan».
+  - «Ruin y bajo adulador con sus superiores, intratable con sus iguales, y déspota insufrible con sus inferiores».
+
+**Qué aporta:**
+1. **Identificación (pregunta g).** El cargo coincide con lo ya registrado: vicepresidente del cuerpo de Serenos, 1849, según obras de referencia. El «Larrazabal» mazorquero de *Muera Rosas!* (1842) y el de este comunicado (1851) son **Juan Manuel**. Sube a **HIPÓTESIS FUERTE en su grado máximo**: coinciden nombre, cargo y período.
+2. **Las «trampas» y la versión de *La Lanceta*.** *La Lanceta* (1853) dice que delató a Manuel «sin otro fundamento ni motivo que el de no haberle querido fiar por más tiempo». Que un periódico **federal** describa en 1851 sus «trampas proverbiales» y su perfidia con quienes «de buena fe se le entregan» hace verosímil el motivo. Es una fuente independiente, del campo político contrario a *La Lanceta*. **No prueba** el episodio concreto.
+3. **Pista cronológica (HIPÓTESIS):** «La vida pública de Larrazabal data de 1840».
+   - Si en 1837 era un empleado subalterno de la Capitanía del Puerto, es más verosímil que su delación corresponda a la **segunda prisión** (4/11/1839) que a la primera.
+   - Es coherente con la idea, ya planteada en la consigna, de que Beruti y Larrazábal fueron los denunciantes de dos prisiones distintas: **Beruti en 1837, Larrazábal en 1839**.
+   - **Límites:** el comunicado dice «si no nos engaña la memoria», y las obras de referencia lo dan como vocal de los Comisionados de Manzana en 1837. **Contradicción registrada, sin resolver.**
+4. **Mariño y Larrazábal en los Serenos.** Mariño era presidente del cuerpo (Carranza) y Larrazábal, vicepresidente. Mariño murió el 20/2/1851, un mes antes de este comunicado, que ya le da a Larrazábal el mando del batallón de Serenos. **Pregunta h:** la conducción de Larrazábal es, como mínimo, anterior a Caseros. Que fuera comandante interino tras la muerte de Mariño queda **HIPÓTESIS**.
