@@ -619,3 +619,38 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
    - Es coherente con la idea, ya planteada en la consigna, de que Beruti y Larrazábal fueron los denunciantes de dos prisiones distintas: **Beruti en 1837, Larrazábal en 1839**.
    - **Límites:** el comunicado dice «si no nos engaña la memoria», y las obras de referencia lo dan como vocal de los Comisionados de Manzana en 1837. **Contradicción registrada, sin resolver.**
 4. **Mariño y Larrazábal en los Serenos.** Mariño era presidente del cuerpo (Carranza) y Larrazábal, vicepresidente. Mariño murió el 20/2/1851, un mes antes de este comunicado, que ya le da a Larrazábal el mando del batallón de Serenos. **Pregunta h:** la conducción de Larrazábal es, como mínimo, anterior a Caseros. Que fuera comandante interino tras la muerte de Mariño queda **HIPÓTESIS**.
+
+---
+
+## Adenda 11 (29/11/2026): *Comercio del Plata* 1851-1852: Larrazábal al frente de los Serenos, Ramón Lista con Urquiza, y negativos
+
+**Revisado:** *Comercio del Plata* de 1851 (289 números) y 1852 (262 números) por capa de texto. Los pasajes clave se leyeron a ojo.
+
+**Hallazgo 1. Larrazábal mandaba los Serenos en el ejército de Rosas antes de Caseros (pregunta h).**
+- Fuente: n.º 1786, 12-13/1/1852, p. 1, tabla de las fuerzas en presencia, tomada del *Boletín* n.º 8 del Ejército Grande. Imagen en `evidencia/img/comercio-del-plata-1852-01-12_n1786_p1_ejercitos-Larrazabal-Serenos.png`.
+- Del lado de Rosas, «Ciudad»: «Seren[os] y comisionados Activos — Larrazabal … 700». En la misma tabla figuran «Restauradores veter. Ravelo 400», «Veteranos y Activos, Aguilar 800 / Ramón Rodrig. 800 / Pedro Ximeno 1100», «Alumbradores policía Romero 400», etc.
+- **Estado: PROBADO** que el impreso lo dice.
+- **Respuesta a (h):** en enero de 1852 Larrazábal mandaba el cuerpo de Serenos **bajo Rosas**. Es coherente con la muerte de Mariño (20/2/1851) y con el comunicado entrerriano de marzo de 1851 (Adenda 10).
+- El *Comercio del Plata* de febrero de 1852 lo llama «J. M. Larrazabal de ingrata memoria» (n.º 1809). Menciona además que partidarios de Rosas buscaron refugio en «las casas de Larrazabal, Bustos, Maza, Jimeno» (n.º 1807) y le atribuye castigos a artilleros y «azotes… á hombres blancos» (n.º 1867). Son pasajes por OCR, no leídos en imagen; **solo orientativos**.
+
+**Hallazgo 2. Ramón Lista: de lomo negro en 1835 a coronel en febrero de 1852.**
+- n.º 1786 (12-13/1/1852): en la tabla, del lado de Urquiza, «Entre-Ríos… Infantería — teniente coronel Lista 250».
+- n.º 1816 (18/2/1852, p. 2): el gobierno posterior a Caseros comisiona a varios ciudadanos para que reciban «en el Departamento de Policía y del **coronel D. Ramón Lista**» los artículos «procedentes del lamentable saqueo parcial que tuvo lugar en esta ciudad el día 4». Imagen en `evidencia/img/comercio-del-plata-1852-02-18_n1816_p2_coronel-Ramon-Lista.png`.
+- **Cadena posible (HIPÓTESIS FUERTE en su conjunto; cada eslabón se identifica solo por nombre y grado):**
+  1. 1835: «Teniente coronel don Ramón Listas, unitario y lomo negro» (Clasificaciones de 1835).
+  2. Hacia 1839-1840: «Lista, sobrino de Viamont, á la cárcel» (*Índice*/Gutiérrez).
+  3. Enero de 1852: teniente coronel Lista con la infantería entrerriana de Urquiza.
+  4. Febrero de 1852: coronel D. Ramón Lista, en Buenos Aires, custodio de bienes del saqueo.
+  5. 4/8/1852: Mayordomo de la Casa de Gobierno, en reemplazo de Manuel.
+- Si es así, quien desplazó a Manuel en 1852 fue otro lomo negro de 1833, que volvió con Urquiza. La remoción de Manuel no habría sido una purga contra los balcarcistas, sino un **reparto de cargos entre los vencedores de Caseros**.
+
+**Hallazgo 3. Adolfo Conde y un Maldonado en 1852.**
+- n.º 1858-1859 (1852, Montevideo), edicto: terrenos de estancia en Río Negro (Uruguay) que pertenecen «á la testamentaria de Doña Isabel López representada hoi por D. Adolfo Conde y D. Nicanor Maldonado».
+- Es coherente con el candidato ya propuesto: el escribano Adolfo Conde, casado con Dolores Maldonado. **No prueba** que sea el preso de 1838.
+- **HIPÓTESIS** (nombre más el apellido de la esposa del candidato).
+
+**Negativos de 1851 y 1852:**
+- Ningún «Manuel Jordán». No aparece en avisos de la División Oriental, ni en listas de oficiales, ni en los pasaportes que el OCR deja leer.
+- Los «Jordán» que aparecen son: Cayetano y Petronila (pasaportes al Buceo, 1851), Ricardo López Jordán, un patrón de goleta entrerriano y la firma comercial «Bradshaw, Wanklyn y Jordán».
+- Ni Beruti (José T.), ni Avelino Balcarce, ni Martínez Fontes, ni Somalo.
+- «José Berruti» (n.º 1948, 1852) aparece en una lista marítima con destino a Entre Ríos. Sin identificar.
