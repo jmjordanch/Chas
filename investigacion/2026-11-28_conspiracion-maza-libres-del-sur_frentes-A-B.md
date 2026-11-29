@@ -386,3 +386,30 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
 **Efecto sobre el capítulo:**
 - **El punto 2 («¿cuándo lo espiaban?») se inclina hacia 1840.** Si se confirma, Manuel quedó bajo vigilancia **después** de su segunda prisión. Lo vigilaban en el mismo lote que Carlos Lamarca, conjurado de 1839, y que la parentela Martínez Fontes.
 - **El punto 1 (la lista de concurrentes de la pulpería) tiene ahora número probable: N.º 25 de la p. 271.** Hay que leer la página.
+
+---
+
+## Adenda 4 (29/11/2026): búsqueda del libro de Lappas (masonería)
+
+**Obra:** Alcibíades Lappas (1917-1982), *La masonería argentina a través de sus hombres*. Ediciones según catálogos: Buenos Aires, 1958 (Est. Gráfico de R. Rego); 2.ª ed., Impresora Belgrano, 1966; reedición de los Sucesores de A. Lappas, 2000 (456 pp.). Los catálogos discrepan en las páginas de 1958 (262 o 408).
+
+**Resultado: el libro no está en línea en texto completo. No se pudo consultar. No hay ningún dato, positivo ni negativo, sobre un Jordán en Lappas.**
+
+| Dónde | Qué hay | Resultado |
+|---|---|---|
+| Archive.org | Búsqueda por autor y título | No está. El único ítem «Alcibíades Lappas» (*Contra la corriente*, 2015) es de un homónimo y de otro tema. |
+| Google Books | Dos ejemplares digitalizados: id `1w9EAQAAIAAJ` (1958, Univ. de California) e id `8wHOAAAAMAAJ` | **Solo vista de fragmentos.** La búsqueda dentro del libro devolvió captcha a este entorno. No se insistió. |
+| HathiTrust | Registro 001055338 | Bloqueado (403) para este entorno. Tiene búsqueda de texto completo, que da páginas aunque el libro sea de acceso limitado. |
+| Open Library | Obra OL23840553W | Host no permitido en este entorno. Según el buscador, solo ficha. |
+| Buscadores | «Lappas "masonería argentina a través de sus hombres" Jordán» y variantes (4 consultas) | Ninguna página asocia un Jordán con la obra. |
+| Otras historias de la masonería en Archive.org | Rottjer, *La masonería en la Argentina y en el mundo*; Genta, *La masonería en la historia argentina* | Ningún Jordán (salvo el nombre de pila de Genta). No reproducen la nómina de Lappas. |
+| Wikipedia en español, «Francmasonería en Argentina» | Lista de «notables masones» | Ningún Jordán. La búsqueda de artículos que citan a Lappas quedó cortada por límite de consultas (429). |
+
+**Ejemplares en papel localizados:** Biblioteca de la Academia Argentina de Letras; Catálogo DIHA de la UNSAM (biblionumber 1377). Hay ejemplares en venta de la edición de 1966.
+
+**Advertencia de uso.** Lappas es un repertorio hecho desde la propia masonería y su fiabilidad está discutida. Una entrada suya valdría como indicio a verificar, no como prueba.
+
+**Cómo resolverlo (un minuto, desde un navegador común):**
+1. Google Books, buscar «Jordán» dentro del libro: `https://books.google.com.ar/books?id=8wHOAAAAMAAJ&q=Jordán` y `https://books.google.com.ar/books?id=1w9EAQAAIAAJ&q=Jordán`. La vista de fragmentos muestra la página y una línea de contexto.
+2. HathiTrust: `https://catalog.hathitrust.org/Record/001055338`, opción de búsqueda en el texto completo.
+3. Repetir con: Balcarce, «Enrique Martínez», Beruti, Larrazábal, Lacarra, Sarratea.
