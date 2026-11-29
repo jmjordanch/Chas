@@ -361,3 +361,28 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
 2. Medrano Balcarce (IACG, 2022): pedirlo al Instituto Argentino de Ciencias Genealógicas. Es la obra específica sobre el linaje y puede traer su actuación en 1839.
 3. FamilySearch, con sesión: imagen del bautismo (Merced, 1817, f. 58v) y la defunción de 1851, que debería indicar parroquia, edad y estado.
 4. AGN, Sala X: nombramiento de Avelino Balcarce en el Fuerte (Ministerio de Gobierno o de Hacienda, 1833-1835) y la orden de libertad de 1839 que cita Carranza.
+
+---
+
+## Adenda 3 (29/11/2026): búsqueda «Jordan» dentro del *Índice* de Policía, t. 2
+
+**Qué se hizo y qué no.** Se hizo una consulta a la búsqueda interna de Google Books (FYQ-AAAAcAAJ, q=Jordan). Devolvió 9 resultados con su fragmento.
+- Las consultas siguientes las bloqueó Google; no se insistió.
+- **No se leyó ninguna página completa.**
+- Los fragmentos están en `evidencia/indice-policia-t2_busqueda-Jordan_fragmentos-GoogleBooks.txt`.
+
+| p. | Fragmento (OCR de Google) | Qué aporta | Estado |
+|---|---|---|---|
+| 166 | «… Jordan y Francisco Lopez. 57 Agosto 12…» | Asiento con un Jordán; año sin determinar. | **PENDIENTE** de leer: ¿quién es y de qué año? |
+| 271 | «… Jordan, se reunen diariamente… farsa de las disposiciones supremas del Gobierno. **25 RELACION de** …» | La «Relación» que sigue a la denuncia de Beruti lleva aquí el **N.º 25**, no el 28. | **Posible corrección** al bloque 1. PENDIENTE de leer la p. 271 completa. |
+| 287 | «… Jordan. — J. M. de Rosas. 50 Abril 7…» | Es la orden de libertad de 1838 (N.º 49), ya conocida. | Concuerda con el ancla. |
+| 334 | «… JORDAN — Patria, Buenos Aires — Edad, 53 años… Fué preso por la Policia el 4 de Noviembre próximo pasado por ser un hablantin…» | Clasificación de 1840, ya conocida. | Concuerda con el ancla. |
+| 335 | «… Jordan, 1: Juan Araujo, 1: **Benito Carrasco, 1**: José Maria Laines, 15: **Santiago Albarracin, 20**…» | En la leva de 1840, Manuel está en la misma lista que **dos conjurados de 1839**: Benito Carrasco (comité, según Saldías y Ramos Mejía) y Santiago Albarracín (tesorero de la logia, según Ramos Mejía). También José María Laines, «unitario malo y renegado» en 1835. | **PROBADO** que figuran en la misma lista. Es contexto: la leva de 1840 reunió a conjurados de 1839 y a ex-empleados balcarcistas. |
+| 341 | «… Jordan, idem: **Carlos Lamarca**, idem: Benito Llorenti, idem: Lorenzo Melgar, idem: Juan J. Martinez, idem: Antonio Martinez, idem: Antonio M. Fonte, idem: Juan M. Fonte, idem: Nicolas M. Fonte…» | **Es la «Relación de espiados» que transcribió Gutiérrez, dentro del *Índice*.** Gutiérrez leyó mal «Carlos Lamprea» y «Benito L[o]rente»: son Carlos Lamarca (comité de 1839) y Benito Llorenti. Por la paginación, cae en la sección de 1840, cerca de la p. 346, la lista «hasta segunda orden» del vol. 121. | **HIPÓTESIS FUERTE** que la vigilancia es de **1840**, posterior a Maza y al Sur. Falta leer el encabezado. El nombre de pila del Jordán no aparece en el fragmento: PENDIENTE. |
+| 343 | «… Jordan. 26 CLASIFICACION del individuo siguiente: Marzo 20 — VENTURA MARTINEZ…» | El N.º 25 de esa sección termina con un «Jordan». Contenido desconocido. | **PENDIENTE.** |
+| 373 | «… Jordan, Hermógenes Corro, Juan Antonio Lezica, Antonino Taboada, Benicio Sayos, Antonio Silva, Miguel Besares, Gregorio Dillon… Gervacio Mármol…» | Otra lista con un Jordán; año y naturaleza desconocidos. | **PENDIENTE.** |
+| 431 | «… Jordan á causa de la embriaguez en que ambos se hallaban. 126 Octubre 5…» | Riña por embriaguez, de un año posterior. Probablemente un homónimo. | **PENDIENTE**; sin peso. |
+
+**Efecto sobre el capítulo:**
+- **El punto 2 («¿cuándo lo espiaban?») se inclina hacia 1840.** Si se confirma, Manuel quedó bajo vigilancia **después** de su segunda prisión. Lo vigilaban en el mismo lote que Carlos Lamarca, conjurado de 1839, y que la parentela Martínez Fontes.
+- **El punto 1 (la lista de concurrentes de la pulpería) tiene ahora número probable: N.º 25 de la p. 271.** Hay que leer la página.
