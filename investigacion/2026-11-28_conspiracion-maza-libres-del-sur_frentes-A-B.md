@@ -438,3 +438,36 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
 **Negativos:** la *Revista Histórica* de 1912 no está en Archive.org; Anáforas (Udelar) devolvió 403. HathiTrust y Google Books, bloqueados como antes.
 
 **Próximo paso:** *Revista Histórica* (Montevideo), 1912, para leer la carta completa de Martínez: es su testimonio directo sobre sociedades secretas y puede traer más nombres.
+
+---
+
+## Adenda 6 (29/11/2026): búsqueda de la carta de Enrique Martínez a Andrés Lamas (1853)
+
+**Resultado: el texto completo no está en línea en ningún sitio que pudiera abrir. Sí quedó fijada la referencia exacta y hay una cita académica.**
+
+**Referencias del documento** (tomadas de bibliografías secundarias, no del impreso):
+- Carta de Enrique Martínez a Andrés Lamas, Montevideo, 4/10/1853.
+- Primera publicación: *Revista Histórica* (Montevideo), 1912, pp. 255-259.
+- Reedición comentada: Raúl A. Molina, «La masonería en el Río de la Plata. Un testimonio olvidado», *Historia*, n.º 20, Buenos Aires, 1960, pp. 311 y ss. (otra bibliografía da pp. 311-313).
+
+**Única cita académica leída directamente:** Emilio Ocampo (UBA), «La influencia extranjera en la formación de los estados nacionales en América Latina: el rol de la masonería en el proceso de la independencia», *Espacio Regional*, vol. 2, n.º 7, Osorno, 2010, pp. 69-85 (Dialnet 3675427).
+- Texto: «Otro miembro de la Sociedad de los Caballeros Racionales también afirmó años más tarde que su "fundación había sido hecha en Santa Fe de Bogotá"».
+- Nota 18: «Testimonio de Enrique Martínez, en Raúl A. Molina, "La Masonería en el Río de la Plata. Un testimonio olvidado", *Historia*, Buenos Aires, 1960, N.º 20, p. 311 y siguientes».
+- **Qué aporta:** un historiador académico trata a Martínez como **miembro de la Sociedad de los Caballeros Racionales** (la Lautaro) sobre la base de su propio testimonio. La afiliación lautarina de Martínez sube a **PROBADO en cuanto a que la literatura académica la toma de su testimonio**; el documento mismo sigue sin verse.
+- Extracto en `evidencia/espacio-regional-2010_testimonio-Martinez_extracto.txt`.
+
+**Fragmentos de la carta que circulan (solo por resúmenes de buscador, de blogs y divulgación; no verificados contra el impreso):**
+- «Esta sociedad tenía el solo objeto de promover [otros: «proponer»] la independencia de todas las secciones de América española y unirse de un modo fuerte para repeler la Europa en caso de ataque».
+- «desde época remota existía la sociedad masónica y Peña y Vieytes pertenecían a ella».
+- Una logia descubierta en tiempos del virrey Sobremonte, después de una tormenta que dispersó mandiles y ornamentos.
+
+**Negativos (búsquedas y accesos):**
+- *Revista Histórica* de 1912: no está en Archive.org (solo el t. VIII, n.º 22). Anáforas (Udelar): 403. Biblioteca Digital de la Biblioteca Nacional de Uruguay: sin conexión desde este entorno.
+- Tesis de Luqui Lagleyze sobre sociedades secretas (Academia.edu 42128823), que cita la carta con la misma paginación: 403.
+- Blogs que la transcriben por extenso (Crítica Revisionista, logiatesla.com, El Renegáu) y el libro de Díaz Araujo en Scribd: fuera de la red permitida.
+- Otros dos artículos de Dialnet leídos (González Bernaldo, «Masonería y Revolución de Independencia en el Río de la Plata: 130 años de historiografía»; REHMLAC+ 14:1, 2022): no citan la carta.
+- Cuatro consultas en buscadores con frases literales de la carta: ninguna devuelve el texto completo.
+
+**Dónde está el texto completo:**
+1. *Revista Histórica* (Montevideo), 1912, pp. 255-259: Biblioteca Nacional de Uruguay, Museo Histórico Nacional; colecciones en la Biblioteca Nacional argentina y en la Academia Nacional de la Historia.
+2. *Historia* (Buenos Aires, dir. R. A. Molina), n.º 20, 1960, pp. 311 y ss.: es la vía más cómoda en Buenos Aires (ANH, Biblioteca Nacional, Instituto Ravignani).
