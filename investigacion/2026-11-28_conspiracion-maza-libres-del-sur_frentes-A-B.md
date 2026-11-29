@@ -555,3 +555,42 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
 **Material sin texto (OCR imposible o pendiente):**
 - Índice general del *Comercio del Plata* 1845-1851 (Museo Histórico Nacional, 1957): **manuscrito y temático**. Única entrada útil vista: «Muerte del general D. Manuel Corvalán — n.º 1708» y «Apuntes biográficos de dicho señor — n.º 1712».
 - Correspondencia de los redactores (Varela, Alsina, Madero): imágenes sin texto.
+
+---
+
+## Adenda 9 (29/11/2026): *El Corsario* (Montevideo, 1840): la leva de febrero de 1840 contada desde adentro
+
+**Fuente:** *El Corsario*, n.º 1, Montevideo, 1840, pp. 60-68. Anáforas: https://anaforas.fic.edu.uy/jspui/handle/123456789/43001.
+- Carta «Se nos escribe de Buenos Ayres: — Febrero»: texto en `evidencia/el-corsario-1840_n1_carta-de-Buenos-Aires_leva-y-personeros_OCR.txt`.
+- «Lista de los ciudadanos destinados á las armas en el batallón denominado Libertad, al mando del Coronel Mariano Maza desde el 2 de Febrero» (pp. 66-68): leída a ojo; imágenes en `evidencia/img/el-corsario-1840_n1_p66…68`.
+
+**Hallazgo 1. El procedimiento que siguió Manuel, descrito por un contemporáneo.**
+> «A todos los que hace tiempo se hallan en la cárcel, se les ha dicho que si quieren libertad la obtendrán destinando á su costa tantos hombres para soldados — **Carrasco, Araujo y Juan Cruz Ocampo han salido poniendo un personero cada uno**. A D. **Santiago Albarracín** se le han pedido 20, otros tantos á Quintana [el que vino del Sud], á Latorre y su Señora 15 y así sucesivamente de á 10, 5 y 3. A escepción de los tres primeros de á uno, no han salido mas».
+
+- Es la misma secuencia del *Índice*, L. 119, p. 335: «[Manuel] Jordan, 1: Juan Araujo, 1: Benito Carrasco, 1: … Santiago Albarracin, 20».
+- **Estado: PROBADO** que en febrero de 1840 había un grupo de presos políticos «que hace tiempo se hallan en la cárcel» a los que se les cobró la libertad en personeros, y que la Policía registró a Manuel en esa misma lista.
+- **Consecuencia para P1:** desde noviembre de 1839 Manuel estuvo preso en la Cárcel Pública con **conjurados de Maza presos desde mediados de 1839**: Benito Carrasco, del comité central según Saldías, y Santiago Albarracín, tesorero de la logia según Ramos Mejía. La causa contra Rosas registra para 1839: «Dr. Tejedor, Albarracín, Ladines… á prisión, grillos».
+  - **Comparten cárcel, procedimiento y tarifa de liberación. Eso no prueba que Manuel conspirara.** Es coherente también con una cárcel donde la represión de 1839-1840 juntó a conjurados y a «hablantines».
+- **Precio:** «Los personeros no bajan de tres mil pesos, y algunos han costado cuatro mil quinientos». Es el orden de magnitud de lo que costó la libertad de Manuel, pagada con la libertad de su hijo, según la viuda.
+- **Un dato que coincide con el relato de la viuda:** «A los que salen de la cárcel no se les dá baja alguna y los personeros no son destinados al cuartel de Maza, sino á un grupo que está reuniendo el tal Delgado [alias bahía]».
+
+**Hallazgo 2. Manuel no figura en la lista del batallón Libertad.** Son los «llevados al cuartel» desde el 2 de febrero (pp. 66-68).
+- **Negativo coherente:** él ya estaba en la Cárcel desde el 4/11/1839; no lo «llevaron al cuartel».
+- En esa lista figuran:
+  - **«D. Manuel Lacarra, teniente coronel retirado, 10 personeros»**. El *Índice* y la causa contra Rosas dicen «Martín Lacarra, 4 personeros». **Discrepancia registrada** en nombre y número.
+  - **«D. Juan Piñero, negociante, con 13 hijos, Juez de Paz en San Pedro, año 32 Balcarcista»**. Es la primera fuente contemporánea que **usa la filiación balcarcista como rasgo del levado**. Refuerza la hipótesis D-4: la leva de 1840 golpeó a los balcarcistas de 1832-1833.
+  - «Dr. D. José Zorrilla» (llevados al cuartel). Mismo apellido que Raymunda Zorrilla. **No se infiere parentesco.**
+  - Juan Pedro Esnaola, Juan María Gutiérrez (10 personeros), Francisco Castellote, Indio Olidén.
+- Las fuentes del *Índice* y de *El Corsario* son independientes entre sí y coinciden en lo sustancial.
+
+**Hallazgo 3. El juez de paz de la parroquia de la familia se negó a clasificar.**
+> «Se ha ordenado á los Jueces de Paz clasifiquen á los unitarios de sus respectivos distritos para destinarlos á las armas; **Rezabal, Juez de Paz de la Catedral al Norte, se negó abiertamente á hacerlo**, y con este motivo se ha dado la comisión á los alcaldes de barrios».
+
+- Catedral al Norte es una de las parroquias de la familia Jordán.
+- En otra nota del mismo número (p. 66, nota 2), el «Juez de Paz Rezabal» defiende el asilo doméstico frente al jefe de Policía.
+- **Contexto, sin vínculo probado con Manuel.**
+
+**Hallazgo 4. Martínez Fontes, «traidor famoso».**
+- *El Corsario* firma con sorna la fórmula de los personeros como «Redacción de Martinez Fontes, traidor famoso» (n.º 1, p. 66).
+- En el n.º 2 llama a Martínez Fontes «el delator de los Mazas».
+- Igual que *Muera Rosas!* (Adenda 8, hallazgo 3).
