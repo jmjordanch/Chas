@@ -654,3 +654,26 @@ Tres empleados de 1833 reaparecen, en el mismo puesto, clasificados en 1835 y lu
 - Los «Jordán» que aparecen son: Cayetano y Petronila (pasaportes al Buceo, 1851), Ricardo López Jordán, un patrón de goleta entrerriano y la firma comercial «Bradshaw, Wanklyn y Jordán».
 - Ni Beruti (José T.), ni Avelino Balcarce, ni Martínez Fontes, ni Somalo.
 - «José Berruti» (n.º 1948, 1852) aparece en una lista marítima con destino a Entre Ríos. Sin identificar.
+
+---
+
+## Adenda 12 (29/11/2026): *Comercio del Plata* 1853 y *Defensor de las Leyes* (1836-1838)
+
+**Revisado:**
+- *Comercio del Plata* de 1853 (275 números).
+- *El Defensor de las Leyes*, Montevideo, 1836-1838 (296 números): **ningún término de la investigación**, ni siquiera «Jordán», Balcarce, Beruti o «lomo negro».
+
+**Del *Comercio del Plata* de 1853** (todo por capa de texto; solo orientativo hasta verlo en imagen):
+1. **Larrazábal viaja a Montevideo (enero de 1853).** En la lista de pasajeros llegados en el vapor «Prony» aparecen «D.ª Josefa Martínez de Mitre y su hija… Alberto Zeik, Juan Manuel Larrazabal» (n.º 2088). La columna está mezclada en el OCR: **a verificar en imagen**.
+2. **Larrazábal, contador de la Aduana de San Fernando (1853).** En una lista de nombramientos: «Para la Aduana de San Fernando: Receptor D. José María Achabal; Contador D. Juan Manuel Larrazabal; Vista D. Ramón Gascue y D. Francisco Trelles» (n.º 2200).
+   - Por la fecha, sería un nombramiento del bando federal que sitiaba Buenos Aires (Lagos-Urquiza). **HIPÓTESIS**: el texto que el OCR deja leer no aclara la autoridad.
+   - Si es así, después de Caseros Larrazábal se pasó a los federales sitiadores. Explicaría que *La Lanceta* lo atacara en junio de 1853, en plena guerra entre Buenos Aires y los sitiadores.
+3. **«mayor José María Jordán»**, oficial del ejército sitiador (julio de 1853, n.º 2223). Cuando el bloqueo se deshace, se retira con Urquiza y lleva «algunas piezas de artillería volante». Lagos le «mandó pedir vestuarios».
+   - **No es Manuel.** Coincide en nombre con el escribano «José María Jordán, unitario» de las clasificaciones de 1835 (Adenda, D-1).
+   - Parentesco con Manuel: **PENDIENTE**; no se infiere nada.
+   - Ojo: en 1853 Manuel era mayordomo en el Buenos Aires sitiado, del lado opuesto.
+4. **Un «Adolfo Conde» activo en Montevideo (1852-1853).**
+   - Representa la testamentaría de Isabel López con Nicanor Maldonado (1852).
+   - En junio de 1853 firma avisos como «único administrador y recaudador» de una sociedad y en nombre de sucesores.
+   - **Riesgo de homónimo:** existe un Adolfo Conde, de comercio en Montevideo, en 1852-1853. La identificación del firmante de la SPR de 1842, y del compañero de prisión de 1838, con el escribano porteño casado con Dolores Maldonado **baja a HIPÓTESIS débil** hasta tener filiación o cargo.
+5. Ningún «Manuel Jordán» en 1853. Ninguna mención a *La Lanceta* que se refiera a Manuel. Ninguna referencia a la Mayordomía, a la reposición del 7/8/1853 ni a Ramón Lista como mayordomo.
