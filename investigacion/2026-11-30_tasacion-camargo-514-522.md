@@ -4,6 +4,8 @@
 **Objeto:** PH con dos locales comerciales, 241 m² cubiertos según catastro.
 **Fin:** calibrar un reclamo judicial. Es una **pre-tasación de escritorio**: no hubo inspección, ni plano, ni título. En sede judicial la tiene que firmar un martillero o perito tasador matriculado.
 
+> **Versión 2 (30/11/2026, tarde).** Incorpora la verificación con fuentes oficiales del GCBA (catastro, Código Urbanístico, fotos de fachada y Mapa Interactivo; sección 1-bis). El catastro mostró que **el terreno tiene 100 m² y el edificio es planta baja más un piso**, así que sólo unos 100 m² pueden ser locales a la calle. **Los valores de las secciones 4 y 5 se recalcularon y reemplazan a los de la versión 1**, que quedan al pie como referencia. Las secciones 2 y 3 (comparables) no cambian.
+
 ---
 
 ## 0. Cómo se hizo y límites que hay que conocer antes de usar los números
@@ -34,7 +36,99 @@ Lo que **sí** apareció, y es relevante para la tasación:
 
 **Lectura:** los tres números tuvieron uso comercial efectivo. El 522 figura hoy en la web oficial de una cadena de indumentaria. Por eso **es razonable suponer que al menos un local está ocupado, probablemente por un inquilino**, aunque no se puede descartar que el ocupante sea el dueño. Esto pesa en el supuesto de ocupación de la sección 5.
 
-**Ubicación:** dos avisos de terceros sitúan **Camargo al 500 entre Malabia y Av. Scalabrini Ortiz, a una cuadra de Av. Corrientes y del subte B** ([Brick](https://www.brick.com.ar/ficha/1025678), [Filippo Propiedades](https://www.filippopropiedades.com.ar/p/7658416-Departamento-en-Venta-en-Villa-Crespo-Camargo-al-500-(Scalabrini-Ortiz-y-Malabia))). Es una **calle secundaria** dentro de la zona comercial y de outlets de Villa Crespo, no una avenida. Que la propiedad ocupe tres números (514 a 522) sugiere un lote de mitad de cuadra con frente propio, **no esquina**.
+**Ubicación:** dos avisos de terceros sitúan **Camargo al 500 entre Malabia y Av. Scalabrini Ortiz, a una cuadra de Av. Corrientes y del subte B** ([Brick](https://www.brick.com.ar/ficha/1025678), [Filippo Propiedades](https://www.filippopropiedades.com.ar/p/7658416-Departamento-en-Venta-en-Villa-Crespo-Camargo-al-500-(Scalabrini-Ortiz-y-Malabia))). Es una **calle secundaria** dentro de la zona comercial y de outlets de Villa Crespo, no una avenida. Que la propiedad ocupe tres números (514 a 522) sugiere un lote de mitad de cuadra con frente propio, **no esquina**. *(Confirmado con datos oficiales en la sección 1-bis.)*
+
+---
+
+## 1-bis. Verificación con fuentes oficiales del GCBA
+
+Consultas hechas el 30/11/2026 a los servicios públicos de la Ciudad: normalizador y geocodificador USIG, API de catastro y Código Urbanístico (EPOK, la que usa Ciudad 3D), fotos de fachada de USIG y Mapa Interactivo de Buenos Aires. Las respuestas originales en JSON quedaron guardadas en `investigacion/evidencia/camargo-514-522/gcba-api/`.
+
+### Identificación de la parcela
+
+| Dato | Valor oficial | Fuente |
+|---|---|---|
+| Direcciones | Camargo 514, 518 y 522: **las tres son puertas oficiales de la misma parcela** | Catastro EPOK, puertas DGROC, actualización 09/10/2026 |
+| Sección-manzana-parcela (SMP) | **047-153-014** | USIG `geocoder/2.2/smp` y catastro EPOK |
+| Partida matriz (ABL/AGIP) | **225810** | Ídem |
+| Barrio / comuna | Villa Crespo / Comuna 15 | USIG `datos_utiles` |
+| Código postal | C1414AHL | USIG `datos_utiles` |
+| Tramo / esquina más cercana | Camargo 501-600. **A 33,0 m de la esquina con Av. Scalabrini Ortiz** | USIG `reversegeocoding` |
+| Coordenadas (WGS84) | −34.600418, −58.440246 | USIG `normalizar` |
+| Esquina | **No.** La esquina es la parcela lindera 047-153-013 (Camargo 502 / Scalabrini Ortiz 192) | Catastro EPOK |
+
+### Datos físicos y de propiedad
+
+| Dato | Valor | Comentario |
+|---|---|---|
+| **Superficie del terreno** | **100,00 m²** (la geometría oficial da 99,9 m²) | Lote chico y poco profundo |
+| **Frente** | **9,91 m** | Bueno para dos locales de unos 4 m de vidriera cada uno, más la puerta de acceso a la planta alta |
+| **Fondo** | **10,09 m** | Muy poco profundo: cada local tiene a lo sumo unos 10 m de fondo |
+| **Superficie cubierta** | **241,00 m²** (dato AGIP 2008) | Coincide con el dato que trajiste |
+| Pisos | **Planta baja + 1 piso alto**, sin subsuelo | |
+| Régimen | **Propiedad horizontal: Sí, 2 unidades funcionales** | |
+| Obras registradas / iniciadas / certificado urbanístico | Ninguno en el sistema | `cur3d/obras` vacío |
+| Afectaciones (riesgo hídrico, ensanche, apertura, LEP) | Ninguna | `cur3d/afectaciones` |
+
+**Consecuencia clave:** como el terreno tiene 100 m² y hay sólo dos plantas, **la planta baja comercial no puede superar unos 100 m²**. Los otros ~141 m² están en planta alta: unos 100 m² del primer piso y **~41 m² sin explicar** (puede ser un entrepiso en los locales, que es común en edificios antiguos de techos altos, una construcción en la azotea o un criterio de cómputo de AGIP). La versión 1 de este informe había valuado los 241 m² como superficie de local, y eso sobreestimaba el valor.
+
+### Normativa urbanística (Código Urbanístico)
+
+| Dato | Valor | Fuente |
+|---|---|---|
+| Altura máxima | **22,8 m**, con plano límite de 29,8 m (USAA, Unidad de Sustentabilidad de Altura Alta) | `cur3d/seccion_edificabilidad` |
+| Superficie edificable por planta | 99,85 m² | Ídem |
+| Catalogación patrimonial | **No catalogado**. Por ser anterior a 1941 está alcanzado por la Ley 3056; la CAAP lo evaluó y figura **"DESESTIMADO"** (estado "NOTA CAAP") | Ídem |
+| Enrase | No | `cur3d/parcelas_plausibles_a_enrase` |
+| Linderos | 047-153-015 (Camargo 524): **PB + 9 pisos, 17 UF**. 047-153-013: esquina, PB + 1. 047-153-012: Scalabrini Ortiz 178 | Catastro EPOK |
+
+**Valor del terreno como piso de control.** Con 22,8 m de altura, el lote admite un edificio de unos 7 a 8 niveles. Pero un terreno de 100 m² con 10 m de fondo rinde poco: escalera y ascensor se llevan buena parte de cada planta.
+- Mudafy informa una mediana de **USD 2.511/m² de terreno** para lotes en venta en Villa Crespo, con cierre unos 3,6% más abajo ([Mudafy terrenos VC](https://mudafy.com.ar/venta/terrenos/caba-villa-crespo)). Eso daría unos USD 242.000 para 100 m².
+- Por lo chico y poco eficiente del lote (−30% a −40%) y descontando la demolición (≈ USD 15.000 a 20.000), el **valor como terreno queda en unos USD 130.000 a 155.000**.
+- Es bastante menos que el valor del inmueble en uso (sección 4), así que **no condiciona la tasación**. Sólo funciona como piso absoluto.
+
+### Fotos oficiales de fachada (USIG / GCBA)
+
+El servicio de fotos de parcelas de la Ciudad tiene dos tomas oficiales de la SMP 047-153-014.
+
+**Foto 1: 03/05/2007 (proveedor GCBA)**
+
+![Fachada Camargo 514-522, foto oficial GCBA 03/05/2007](evidencia/camargo-514-522/fachada_GCBA_2007-05-03.jpg)
+
+**Foto 2: 22/10/1997 (proveedor Catrelsa, relevamiento catastral)**
+
+![Fachada Camargo 514-522, foto oficial 22/10/1997](evidencia/camargo-514-522/fachada_GCBA_1997-10-22_Catrelsa.jpg)
+
+Lo que muestran las fotos:
+- **Edificio de dos plantas** con fachada de estilo italianizante de principios del siglo XX: molduras sobre las ventanas, balcón corrido con balaustrada y pilastras. Es coherente con un edificio anterior a 1941, como indica la Ley 3056.
+- **Planta baja:** a la izquierda, una **puerta de madera alta de dos hojas**, probablemente el acceso independiente a la planta alta. A continuación hay **dos vidrieras comerciales con un frente continuo**.
+- **En 2007 el local exhibe el cartel "Leather Soft"**. Eso confirma el dato de directorio que asociaba ese comercio a Camargo 518 (sección 1). En 1997 había otro comercio, con un cartel parcialmente legible ("EL ARTE").
+- **Planta alta:** tres aberturas tipo balcón francés que dan al balcón corrido. Es el aspecto típico de una **vivienda** sobre los locales, no de un salón comercial.
+- **Estado de conservación en 2007:** fachada con desgaste, pintura descascarada y revoques manchados. **Estado regular**, sin daños estructurales visibles. **Son fotos de hace 19 y 29 años: no prueban el estado actual.**
+
+**Atribución:** fotos del servicio de fotos de parcelas USIG del Gobierno de la Ciudad de Buenos Aires (proveedores GCBA y Catrelsa). Para bajarlas: `https://fotos.usig.buenosaires.gob.ar/getFoto?smp=047-153-014&i=0` y `&i=1`.
+
+### Mapa Interactivo de Buenos Aires (captura del 30/11/2026)
+
+![Captura Mapa Interactivo GCBA, Camargo 514](evidencia/camargo-514-522/mapa-interactivo-GCBA_captura_2026-11-30.png)
+
+La captura ubica la dirección sobre Camargo al 500, entre Malabia y Av. Scalabrini Ortiz, cerca de la esquina con Scalabrini, a **unos 150 a 200 m de la estación Malabia – Osvaldo Pugliese de la línea B** sobre Av. Corrientes. Cartografía USIG (GCBA) © OpenStreetMap (ODbL). Para verla: [mapa.buenosaires.gob.ar](https://mapa.buenosaires.gob.ar/), buscando "Camargo 514".
+
+### Croquis de la parcela con sus linderas
+
+![Croquis parcela 047-153-014](evidencia/camargo-514-522/croquis-parcela_47-153-014.png)
+
+Lo dibujé a partir de la geometría oficial del catastro (EPOK, actualización 07/10/2026). **No es el croquis oficial de la Secretaría de Planeamiento**: ese PDF existe, pero su servidor sólo lo entrega por HTTP plano, que este entorno no permite. Se baja a mano desde `http://www.ssplan.buenosaires.gov.ar/croquis_parcela/imagenes/4/04/047-153-014_0000129404.pdf`. También hay un plano índice de la manzana en `http://ssplan.buenosaires.gob.ar/planos_indices/imagenes/pi/SECCION047/PI-047-153-V1.pdf`.
+
+### Google Street View: **no pude hacer la captura yo**
+
+La API de Street View de Google exige una clave propia **dentro de la URL** (probé pasarla como encabezado y la rechaza). Este entorno sólo puede usar credenciales que no queden a la vista, así que no puedo usarla, y descargar las imágenes por fuera de la API viola los términos de Google. **Tenés que hacer la captura vos, desde tu navegador.** Pasos:
+
+1. Abrí este link, que pone la cámara frente a la parcela mirando hacia la fachada (el frente da al noreste): `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-34.600418,-58.440246&heading=225&pitch=5&fov=80`
+2. Capturá la imagen actual con la **fecha de la toma visible**. Aparece arriba a la izquierda ("Fecha de captura de la imagen").
+3. Hacé clic en el reloj (**"Ver más fechas"**) y capturá **cada toma disponible**, sobre todo las cercanas a **julio de 2024** y las más recientes. Buscá carteles de "Vende" o "Alquila", los nombres de los comercios, persianas cerradas y el estado de la fachada.
+4. Guardá cada captura con nombre `streetview_AAAA-MM.png`, sin recortar la marca "Google" ni la fecha. Google permite usar capturas con atribución en informes.
+5. Las capturas sirven para tres cosas: actualizar el estado de conservación (supuesto 1 de la sección 6), ver si los locales están ocupados (supuesto 2) y fechar posibles avisos de venta o alquiler (sección 1).
 
 ---
 
@@ -188,20 +282,90 @@ El método de comparables es más directo para una venta libre de ocupantes. El 
 
 ---
 
-## 4. VALOR ESTIMADO HOY (noviembre de 2026)
+## 4. VALOR ESTIMADO HOY (noviembre de 2026), versión 2
 
-| | Comparables (60%) | Renta (40%) | **Valor conciliado** | USD/m² | Equivalente en ARS (BNA $1.625) |
+### Superficie que se valúa
+
+Según el catastro (sección 1-bis), los 241 m² se reparten así:
+
+| Componente | m² | Ponderación | m² homogeneizados | Supuesto |
+|---|---|---|---|---|
+| **Planta baja comercial** (dos locales de ~50 m² cada uno, frente total 9,91 m) | 100 | 1,00 | 100 | Ocupa todo el lote |
+| **Planta alta** (vivienda u oficina, acceso propio) | 100 | 1,00 sobre valor residencial | 100 | Como muestran las fotos |
+| **Superficie extra** (entrepiso, construcción en azotea o diferencia de cómputo) | 41 | 0,50 sobre valor residencial | 20,5 | Sin dato |
+
+### Método 1: comparables por componente
+
+**Planta baja (locales chicos en calle secundaria).** Las referencias más directas son los locales chicos de la misma calle y de calles secundarias del barrio:
+
+| Referencia | Sup. | USD | USD/m² | Link |
+|---|---|---|---|---|
+| Camargo al 500 (misma cuadra) | 45 m² | 135.000 | 3.000 | [Brick 1025678](https://www.brick.com.ar/ficha/1025678) |
+| Camargo 600 | 54 m² | 135.000 | 2.500 | [Buscainmueble 16826327](https://www.buscainmueble.com/local-en-venta-en-villa-crespo--16826327) |
+| Gurruchaga 400 | 74 m² cub. | 130.000 | 1.757 | [Argenprop 16062485](https://www.argenprop.com/local-en-venta-en-villa-crespo--16062485) |
+| Vera 600 (a estrenar) | 74 m² cub. | 139.900 | 1.890 | [Argenprop 17466906](https://www.argenprop.com/local-en-venta-en-villa-crespo--17466906) |
+
+A esto se suma la mediana ajustada de los locales de 150 a 350 m² de la sección 2 (USD 2.243/m²), que para unidades de ~50 m² sube alrededor de un 15%.
+
+| | USD/m² publicado | Brecha | USD/m² cierre | × 100 m² |
+|---|---|---|---|---|
+| Piso | 2.000 | 15% | 1.700 | 170.000 |
+| Base | 2.400 | 10% | 2.160 | 216.000 |
+| Techo | 2.800 | 5% | 2.660 | 266.000 |
+
+**Planta alta (vivienda antigua sobre locales).** Referencias de PH antiguos de ~100 m² en Villa Crespo:
+- Castillo 1500: 102 m², 60 años, USD 158.000 → **USD 1.549/m²** ([Argenprop, listado](https://www.argenprop.com/ph/venta/villa-crespo/dolares-hasta-200000)).
+- Aráoz 500: 96 m², 5 ambientes, USD 156.000 → **USD 1.625/m²** ([Zonaprop 59308179](https://www.zonaprop.com.ar/propiedades/clasificado/veclphin-ph-en-villa-crespo-59308179.html)).
+- Paysandú 2100: 30 años, **USD 2.000/m²** ([Mudafy 923063](https://mudafy.com.ar/ph/paysandu-2100-departamento-en-venta-923063)).
+
+Para viviendas la brecha de negociación es de ~5% (Índice M² Real).
+
+| | USD/m² cierre | × 120,5 m² homog. | Criterio |
+|---|---|---|---|
+| Piso | 1.000 | 120.500 | Si la planta alta es sólo **depósito u oficina accesoria** de los locales, o está en mal estado |
+| Base | 1.568 | 189.000 | Vivienda antigua habitable (USD 1.650 publicados − 5%) |
+| Techo | 1.900 | 229.000 | Vivienda en buen estado |
+
+**Total por comparables:** piso **USD 290.500**, base **USD 405.000**, techo **USD 495.000**.
+
+### Método 2: capitalización de renta por componente
+
+**Locales en planta baja (~100 m²).** En Camargo, los locales chicos se alquilan a USD 11 a 18/m² (Camargo y Serrano: 22 a 37 m²) y los de ~86 m² a USD 6 a 9/m² (Camargo 700); ver sección 3.
+
+| | USD/m²/mes | Renta anual | Tasa | Valor |
+|---|---|---|---|---|
+| Piso | 9 | 10.800 | 9,5% | 113.700 |
+| Base | 12 | 14.400 | 8,0% | 180.000 |
+| Techo | 15 | 18.000 | 7,0% | 257.100 |
+
+**Planta alta (vivienda de ~100 a 120 m²).** El alquiler promedio en Villa Crespo es de unos $970.000/mes, según [Roomix, oct-2026](https://roomix.ai/roomix-index/villa-crespo). La renta bruta de viviendas en CABA va de 4,5% a 6% ([Zonaprop](https://www.zonaprop.com.ar/blog/wp-content/uploads/2026/11/INDEX_CABA_REPORTE_2026-10.pdf), [La Nación](https://www.lanacion.com.ar/propiedades/inversiones/rentabilidad-de-alquileres-en-caba-cuales-son-los-barrios-que-mas-pagan-nid24052026/)).
+
+| | USD/mes | Renta anual | Tasa | Valor |
+|---|---|---|---|---|
+| Piso | 500 | 6.000 | 6,0% | 100.000 |
+| Base | 650 | 7.800 | 5,0% | 156.000 |
+| Techo | 800 | 9.600 | 4,5% | 213.300 |
+
+**Total por renta:** piso **USD 213.700**, base **USD 336.000**, techo **USD 470.500**. Con la composición real, los dos métodos se acercan: la diferencia en la base baja de 33% a 17%.
+
+### Valor conciliado (60% comparables y 40% renta)
+
+| | Comparables | Renta | **Valor conciliado** | USD/m² (sobre 241) | Equivalente en ARS (BNA $1.625, 27/11/2026) |
 |---|---|---|---|---|---|
-| **Piso** | 352.000 | 213.000 | **USD 300.000** (297k) | 1.231 | ≈ $482 millones |
-| **Base** | 486.000 | 325.000 | **USD 420.000** (422k) | 1.751 | ≈ $686 millones |
-| **Techo** | 581.000 | 496.000 | **USD 545.000** (547k) | 2.269 | ≈ $889 millones |
+| **Piso** | 290.500 | 213.700 | **USD 260.000** | 1.079 | ≈ $422 millones |
+| **Base** | 405.000 | 336.000 | **USD 375.000** | 1.556 | ≈ $609 millones |
+| **Techo** | 495.000 | 470.500 | **USD 485.000** | 2.012 | ≈ $788 millones |
 
 **Cómo se llega a cada número:**
-- **Piso:** cuartil inferior de los comparables ajustados, brecha de negociación alta (15%), y renta baja capitalizada a una tasa exigente.
-- **Base:** mediana de los comparables ajustados, brecha del 10%, y renta de USD 9/m² al 8%.
-- **Techo:** cuartil superior de los comparables, brecha baja (5%), y renta de USD 12/m² al 7%.
+- **Piso:** locales al cuartil bajo con brecha del 15%, planta alta tratada como accesoria, y rentas bajas a tasas exigentes.
+- **Base:** locales chicos de calle secundaria a USD 2.160/m² de cierre, planta alta como vivienda antigua habitable, y rentas medias.
+- **Techo:** locales a USD 2.660/m² de cierre, vivienda en buen estado, y rentas altas.
 
-Las tres cifras son valores de **cierre**, no de publicación. Si alguien publicara el inmueble hoy, el precio de lista razonable rondaría **USD 465.000 a 470.000**, es decir, la base dividida por 0,90.
+Las tres cifras son valores de **cierre**. El precio de publicación razonable hoy rondaría **USD 410.000 a 420.000**.
+
+**Control:** el valor como terreno para demoler y construir (USD 130.000 a 155.000) queda muy por debajo del piso, así que no lo condiciona.
+
+**Cambio respecto de la versión 1:** la base baja de USD 420.000 a **USD 375.000** (−11%). La causa es que sólo ~100 m² son locales a la calle; el resto es planta alta, que vale menos por m².
 
 ---
 
@@ -224,67 +388,83 @@ Corrección por el segmento comercial:
 - Piso: **0,92** (sólo Index Zonaprop).
 - Techo: **1,05** (cierre plano más el deterioro comercial).
 
-Control por renta: con los alquileres de calle secundaria a valores de 2024 (unos USD 9,5/m², sección 3), capitalizados al 8%, el valor da ≈ USD 343.000. Eso es un 5% más que el valor por renta de hoy y resulta coherente con el factor techo.
+Control por renta: los alquileres de locales en calles secundarias valían en 2024 unos USD 9 a 10/m² al dólar de entonces (sección 3), algo por encima de su equivalente en dólares de hoy. Eso apoya un factor igual o levemente mayor que 1 para la parte comercial.
 
-| | Hoy | Factor | **Julio 2024** | USD/m² | Equivalente en ARS (BNA $951,50, 31/07/2024) |
+| | Hoy (v2) | Factor | **Julio 2024** | USD/m² | Equivalente en ARS (BNA $951,50, 31/07/2024) |
 |---|---|---|---|---|---|
-| **Piso** | 297.000 | 0,92 | **USD 275.000** | 1.141 | ≈ $262 millones |
-| **Base** | 422.000 | 0,98 | **USD 415.000** | 1.722 | ≈ $395 millones |
-| **Techo** | 547.000 | 1,05 | **USD 575.000** | 2.386 | ≈ $547 millones |
+| **Piso** | 260.000 | 0,92 | **USD 240.000** | 996 | ≈ $228 millones |
+| **Base** | 377.000 | 0,98 | **USD 370.000** | 1.535 | ≈ $352 millones |
+| **Techo** | 485.000 | 1,05 | **USD 510.000** | 2.116 | ≈ $485 millones |
+
+*(En la versión 1 la tabla era USD 275.000 / 415.000 / 575.000. Queda superada por el dato catastral.)*
 
 **Conclusión:** en dólares, el valor de julio de 2024 es **prácticamente el mismo que hoy**. La diferencia está dentro del margen de error. Lo que sí cambió mucho es el equivalente en pesos: si el reclamo se expresa en pesos, la fecha de conversión importa mucho más que la fecha de tasación.
 
 ---
 
-## 6. Supuestos asumidos por falta de datos y su impacto
+## 6. Supuestos asumidos por falta de datos y su impacto (versión 2)
 
-Todos los impactos se miden sobre la **base de hoy, USD 420.000**.
+Todos los impactos se miden sobre la **base de hoy, USD 375.000**. Los datos que **ya se verificaron** con el GCBA están marcados.
 
 | # | Supuesto adoptado | Alternativa | Impacto en la base |
 |---|---|---|---|
-| 1 | **Estado regular a bueno**, usado de más de 40 años, operable sin obra mayor | **Estado malo**: reciclaje integral de instalaciones, cubierta, fachada y baños, a USD 350–500/m² × 241 m² = USD 84.000 a 120.000, más descuento por riesgo de obra | **−20% a −30%**, unos **USD 295.000 a 335.000** |
-| | | Reciclado reciente o muy buen estado | +8% a +12%, unos USD 455.000 a 470.000 |
-| 2 | **Libre de ocupantes** a la entrega | **Inquilino con contrato vigente a renta de mercado** | El comprador es un inversor y el valor converge al método de renta: unos **USD 325.000 a 400.000** (−5% a −23%) |
-| | | **Inquilino a renta baja**, por ejemplo 30% bajo mercado con 2 años de contrato | Valor actual del faltante de renta (≈ USD 15.000) más 5% a 10% por iliquidez: **−10% a −15%**, unos USD 355.000 a 380.000 |
+| ✔ | ~~Esquina~~ **Verificado: no es esquina** (33 m a Scalabrini Ortiz) | — | — |
+| ✔ | ~~Frente~~ **Verificado: 9,91 m, con dos vidrieras y una puerta de acceso a la planta alta** (fotos 1997 y 2007) | Que hoy un local haya perdido su vidriera | −5% a −10% |
+| 1 | **Estado regular**, como se veía en 2007; habitable y operable sin obra mayor | **Estado malo**: reciclaje integral de un edificio de principios del siglo XX, a USD 400–600/m² × 241 m² = USD 96.000 a 145.000, más riesgo de obra | **−25% a −35%**, unos **USD 245.000 a 280.000** |
+| | | Fachada y locales reciclados | +8% a +12% |
+| 2 | **Libre de ocupantes** | Locales alquilados a renta de mercado | Converge al método de renta: unos **USD 335.000 a 360.000** (−5% a −10%) |
+| | | Locales a renta baja con contrato largo | −10% a −15% |
+| | | Planta alta ocupada por un inquilino de vivienda (ley de alquileres) | −5% a −10% adicional |
 | | | Ocupante sin título o en litigio | −25% a −40% |
-| | Hay indicios de ocupación comercial actual (Misia Pancha en el 522, sección 1), así que el escenario "con inquilino" **es plausible** | | |
-| 3 | **Los 241 m² son superficie cubierta y comercial** | Incluyen **~20% de patio o áreas descubiertas** (≈ 48 m², ponderados al 25%): quedan ≈ 205 m² homogeneizados | **−15%**, unos USD 357.000 |
-| | | Incluyen **sótano o entrepiso** (~30%, ponderados al 50%) | **−15%**, unos USD 357.000 |
-| | | Incluyen una **vivienda** de ~60 m² (valuada como PH residencial usado, ~USD 1.500/m²) | −3% a −5% |
-| | | Son sólo la superficie comercial y hay **patio adicional** no computado | +3% a +5% |
-| 4 | **Sin esquina** | Esquina (improbable por la numeración) | +10% a +15% |
-| 5 | **Frente estándar con vidriera propia para cada local** | Un local sin frente propio (interno o por pasillo) | −10% a −15% |
-| | | Frente amplio (≥ 10 m de vidriera) | +5% |
-| 6 | **Venta en bloque** de los dos locales | Venta por separado de cada unidad funcional | +5% a +10% bruto (las unidades chicas valen más por m²), pero con más tiempo de venta |
-| 7 | **Brecha de negociación del 10%** | 5% / 15% | +5,6% / −5,6% |
-| 8 | **Tasa de capitalización del 8%** | 7% / 9,5% | +5,7% / −5% sobre el valor conciliado |
-| 9 | Ponderación 60/40 entre comparables y renta | Sólo comparables / sólo renta | USD 486.000 / USD 325.000 |
-| 10 | Uso comercial permitido por el Código Urbanístico sin restricciones especiales | Restricciones de rubro o de habilitación | No cuantificable sin consultar la parcela |
+| 3 | **Composición de los 241 m²:** 100 m² de locales en PB, 100 m² de planta alta como vivienda, 41 m² extra al 50% | **Planta alta sólo accesoria** (depósito u oficina de los locales, sin uso independiente) | −15% a −20%, unos USD 300.000 a 320.000 |
+| | | Los 41 m² extra son **entrepiso útil de los locales** (ponderado al 0,6 del valor comercial) | +3% a +5% |
+| | | Los 41 m² no existen físicamente (cómputo AGIP) | −4% |
+| 4 | **Cómo se reparten las 2 UF:** se valúa el edificio completo (las dos UF) | Si el reclamo es sobre **una sola UF** (por ejemplo, los dos locales sin la planta alta, o al revés) | Hay que valuar esa UF sola: **locales en PB solamente ≈ USD 200.000 a 235.000**; **planta alta sola ≈ USD 160.000 a 190.000** |
+| 5 | **Venta en bloque** | Venta separada de cada UF | +5% a +10% bruto, con más tiempo de venta |
+| 6 | **Brecha de negociación** del 10% en locales y 5% en vivienda | ±5 puntos | ±4% |
+| 7 | **Tasas de capitalización** de 8% (locales) y 5% (vivienda) | ±1 punto | ±5% sobre el valor conciliado |
+| 8 | Uso comercial permitido sin restricciones | Restricciones de rubro o de habilitación | No cuantificable |
 
-**Combinación desfavorable realista** (mal estado, con inquilino a renta baja y con patio dentro de los 241 m²): **USD 230.000 a 270.000**.
-**Combinación favorable** (buen estado, libre, 241 m² todos de planta comercial y dos frentes propios): **USD 500.000 a 560.000**.
+**Combinación desfavorable realista** (mal estado, planta alta sólo accesoria y locales alquilados a renta baja): **USD 200.000 a 240.000**. Queda cerca del valor del lote para demoler y reconstruir (USD 130.000 a 155.000).
+**Combinación favorable** (buen estado, libre, planta alta como vivienda independiente y entrepisos útiles): **USD 440.000 a 490.000**.
 
 ---
 
 ## 7. Nivel de confianza y qué dato la mejoraría más
 
-**Confianza: baja a media.** El rango razonable es **±25% a 30% alrededor de la base**. Las razones:
-- No hubo inspección ni plano.
-- Los comparables son valores de oferta, con fechas en general no visibles, y no los pude verificar en el portal.
-- No hay índice comercial específico para llevar el valor a julio de 2024.
-- Los dos métodos difieren en un 33%.
+**Confianza: media** (en la versión 1 era baja a media). El rango razonable queda en **±20% a 25% alrededor de la base**.
 
-**El dato que más mejoraría la estimación es el plano o el reglamento de copropiedad del PH con la superficie por unidad funcional y por destino** (cuánto de los 241 m² es salón de planta baja, cuánto fondo, patio, sótano o vivienda), **junto con el ancho de frente de cada local.** Resuelve a la vez los supuestos 3, 5 y 6, que mueven el valor entre −15% y +10%. Se consigue con un informe de dominio y una copia del reglamento en el Registro de la Propiedad Inmueble, o con la consulta de la parcela en Ciudad 3D del GCBA, que muestra frente y superficie del lote.
+Mejoró porque **el catastro oficial resolvió frente, fondo, terreno, cantidad de plantas, esquina, régimen de PH y normativa**, y las fotos oficiales muestran la tipología del edificio.
 
-**El segundo dato en importancia es el contrato de alquiler vigente, si existe.** Reemplaza la renta estimada por la real y define cuál de los dos métodos manda.
+Sigue sin resolverse:
+- El **estado actual**: las fotos oficiales son de 1997 y 2007.
+- **Cómo se reparten las dos UF** y qué son los 41 m² extra.
+- La **ocupación** actual.
+- Los comparables siguen siendo valores de oferta.
 
-**Para cerrar la búsqueda de avisos de la sección 1:**
-1. Buscar a mano en Zonaprop, Argenprop y Mercado Libre "Camargo 5" con filtro de locales en Villa Crespo, venta y alquiler, incluidos los avisos finalizados.
-2. Revisar el **historial de Google Street View** del frente de Camargo 514–522. Las tomas tienen fecha y suelen mostrar carteles de "Vende" o "Alquila" con el nombre de la inmobiliaria.
-3. Preguntar a las inmobiliarias de la cuadra.
+**El dato que más mejoraría la estimación es el reglamento de copropiedad o el plano de PH (o los informes de dominio de las 2 UF).** Dice qué superficie y qué porcentaje tiene cada unidad, y si la planta alta es una vivienda independiente o parte de los locales. Mueve el valor entre −20% y +5% y, sobre todo, define **qué se está reclamando**, si es una UF o las dos.
+
+**El segundo dato en importancia son las capturas de Street View con fecha** (instrucciones en la sección 1-bis). Actualizan el estado y la ocupación de la fachada a 2024–2026 sin necesidad de entrar.
+
+**Otras consultas útiles:**
+- El croquis oficial de parcela (link en la sección 1-bis).
+- Un informe de deuda de ABL con la partida 225810.
+- El contrato de alquiler, si existe.
+
+---
+
+### Valores de la versión 1 (superados, sólo como referencia)
+
+La versión 1 valuaba los 241 m² completos como superficie de local, antes de conocer el dato catastral:
+- **Hoy:** USD 300.000 / 420.000 / 545.000.
+- **Julio 2024:** USD 275.000 / 415.000 / 575.000.
+
+Los comparables y la grilla de ajustes de las secciones 2 y 3 siguen siendo válidos como datos de mercado.
 
 ---
 
 ## Anexo: cálculo reproducible
 
-El script `investigacion/evidencia/camargo-514-522_calculo.py` reproduce la grilla de ajustes, los cuartiles y los dos métodos. Para correrlo: `python3 investigacion/evidencia/camargo-514-522_calculo.py`.
+El script `investigacion/evidencia/camargo-514-522_calculo.py` reproduce la grilla de ajustes y los cálculos de la versión 1 y de la versión 2 (por componente). Para correrlo: `python3 investigacion/evidencia/camargo-514-522_calculo.py`.
+
+Evidencia de la verificación oficial: `investigacion/evidencia/camargo-514-522/`, con fotos de fachada, la captura del Mapa Interactivo, el croquis (PNG y SVG) y las respuestas JSON de las APIs del GCBA en `gcba-api/`.

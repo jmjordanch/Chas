@@ -35,3 +35,15 @@ for lab,u,g in [("piso",Q1,.15),("base",Q2,.10),("techo",Q3,.05)]:
 # income
 for lab,r,c in [("piso",7,.095),("base",9,.08),("techo",12,.07)]:
     R=r*S*12; print("inc",lab,r,c,round(R),round(R/c))
+
+# ---- Versión 2: valuación por componente (PB comercial 100 m2 + planta alta 100 m2 + 41 m2 al 50%) ----
+PB=100; UP=100+41*0.5
+pb={'piso':2000*0.85,'base':2400*0.90,'techo':2800*0.95}      # USD/m2 cierre locales chicos
+up={'piso':1000,'base':1650*0.95,'techo':1900}                 # USD/m2 cierre planta alta
+inc_pb={'piso':(9,.095),'base':(12,.08),'techo':(15,.07)}      # USD/m2/mes, tasa
+inc_up={'piso':(500,.06),'base':(650,.05),'techo':(800,.045)}  # USD/mes, tasa
+for k in ['piso','base','techo']:
+    c=pb[k]*PB+up[k]*UP
+    i=inc_pb[k][0]*PB*12/inc_pb[k][1]+inc_up[k][0]*12/inc_up[k][1]
+    v=.6*c+.4*i; f={'piso':.92,'base':.98,'techo':1.05}[k]
+    print(f"v2 {k}: comparables {c:,.0f} renta {i:,.0f} conciliado {v:,.0f} (USD/m2 {v/241:,.0f}) jul-2024 {v*f:,.0f}")
