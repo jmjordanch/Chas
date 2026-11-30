@@ -120,15 +120,20 @@ La captura ubica la dirección sobre Camargo al 500, entre Malabia y Av. Scalabr
 
 Lo dibujé a partir de la geometría oficial del catastro (EPOK, actualización 07/10/2026). **No es el croquis oficial de la Secretaría de Planeamiento**: ese PDF existe, pero su servidor sólo lo entrega por HTTP plano, que este entorno no permite. Se baja a mano desde `http://www.ssplan.buenosaires.gov.ar/croquis_parcela/imagenes/4/04/047-153-014_0000129404.pdf`. También hay un plano índice de la manzana en `http://ssplan.buenosaires.gob.ar/planos_indices/imagenes/pi/SECCION047/PI-047-153-V1.pdf`.
 
-### Google Street View: **no pude hacer la captura yo**
+### Google Street View, octubre de 2025 (captura aportada por el solicitante)
 
-La API de Street View de Google exige una clave propia **dentro de la URL** (probé pasarla como encabezado y la rechaza). Este entorno sólo puede usar credenciales que no queden a la vista, así que no puedo usarla, y descargar las imágenes por fuera de la API viola los términos de Google. **Tenés que hacer la captura vos, desde tu navegador.** Pasos:
+![Street View octubre 2025, Camargo 514-522](evidencia/camargo-514-522/streetview_2025-10_aportada.jpg)
 
-1. Abrí este link, que pone la cámara frente a la parcela mirando hacia la fachada (el frente da al noreste): `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-34.600418,-58.440246&heading=225&pitch=5&fov=80`
-2. Capturá la imagen actual con la **fecha de la toma visible**. Aparece arriba a la izquierda ("Fecha de captura de la imagen").
-3. Hacé clic en el reloj (**"Ver más fechas"**) y capturá **cada toma disponible**, sobre todo las cercanas a **julio de 2024** y las más recientes. Buscá carteles de "Vende" o "Alquila", los nombres de los comercios, persianas cerradas y el estado de la fachada.
-4. Guardá cada captura con nombre `streetview_AAAA-MM.png`, sin recortar la marca "Google" ni la fecha. Google permite usar capturas con atribución en informes.
-5. Las capturas sirven para tres cosas: actualizar el estado de conservación (supuesto 1 de la sección 6), ver si los locales están ocupados (supuesto 2) y fechar posibles avisos de venta o alquiler (sección 1).
+*Imagen © Google (Street View, "Fecha de la imagen: oct 2025"). La aportó el solicitante el 30/11/2026, porque desde este entorno no se puede usar la API de Street View.*
+
+Lo que muestra:
+- **Los dos locales funcionan.** A la izquierda hay una **óptica** (cartel azul), coherente con la óptica H&L registrada en Camargo 518. A la derecha está **Misia Pancha**, con maniquíes y la numeración **"520-522"** en el vidrio.
+- **Puerta independiente** a la izquierda (Camargo 514), que da acceso a las plantas altas.
+- **Primer piso habitado:** cortinas, persianas, plantas y aires acondicionados.
+- **Tercer nivel sobre la cornisa**, con ventanas y aires acondicionados, que **no aparece en la foto de 1997**. El catastro (AGIP 2008) registra sólo planta baja y un piso. Puede explicar los ~41 m² extra o ser una **ampliación posterior no empadronada**: hay que verificarlo con el plano registrado y la ABL de la partida 225810.
+- **Fachada pintada y mantenida.** Estado aparente regular a bueno, mejor que en 2007.
+
+**Consecuencia:** el inmueble está ocupado y lo más probable es que esté **alquilado**. Aplica el escenario "con inquilino" de la sección 6: −5% a −10% si la renta es de mercado. El riesgo de "estado malo" baja.
 
 ---
 
@@ -414,6 +419,7 @@ Todos los impactos se miden sobre la **base de hoy, USD 375.000**. Los datos que
 | | | Fachada y locales reciclados | +8% a +12% |
 | 2 | **Libre de ocupantes** | Locales alquilados a renta de mercado | Converge al método de renta: unos **USD 335.000 a 360.000** (−5% a −10%) |
 | | | Locales a renta baja con contrato largo | −10% a −15% |
+| | **Street View de oct-2025: los dos locales funcionan y la planta alta está habitada** → el escenario con inquilino es el más probable | | |
 | | | Planta alta ocupada por un inquilino de vivienda (ley de alquileres) | −5% a −10% adicional |
 | | | Ocupante sin título o en litigio | −25% a −40% |
 | 3 | **Composición de los 241 m²:** 100 m² de locales en PB, 100 m² de planta alta como vivienda, 41 m² extra al 50% | **Planta alta sólo accesoria** (depósito u oficina de los locales, sin uso independiente) | −15% a −20%, unos USD 300.000 a 320.000 |
@@ -460,6 +466,17 @@ La versión 1 valuaba los 241 m² completos como superficie de local, antes de c
 - **Julio 2024:** USD 275.000 / 415.000 / 575.000.
 
 Los comparables y la grilla de ajustes de las secciones 2 y 3 siguen siendo válidos como datos de mercado.
+
+---
+
+---
+
+## Valor de referencia de los locales (resumen)
+
+> ### **USD 100.000 por local · USD 200.000 los dos locales de planta baja (~100 m²)**
+> Rango: USD 150.000 a 260.000 los dos (USD 75.000 a 130.000 por local). Inmueble completo, con planta alta: **USD 375.000** (rango USD 260.000 a 485.000).
+>
+> <sub>Valor del m² de local en planta baja: **USD 2.000/m²** de cierre por método mixto (60% comparables a USD 2.160/m² y 40% renta a USD 1.800/m²); publicado: USD 2.400/m². Inmueble completo: USD 1.556/m² sobre 241 m². Julio 2024: ≈ USD 1.960/m² de local.</sub>
 
 ---
 
