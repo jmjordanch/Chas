@@ -133,3 +133,52 @@ Según el Drive (Cap. II, 12-repaso, dossier «Encontrando a Juan Rosa» y el ex
 - Fondo Enrique Udaondo, ANH: https://archivo.anh.org.ar/index.php/ar-anh-eu · https://archivo.anh.org.ar/downloads/ar-anh-eu.pdf
 - Udaondo, *Diccionario biográfico argentino* (1938), registros de catálogo: https://catalog.libraries.psu.edu/catalog/952789 · https://search.worldcat.org/title/Diccionario-biografico-argentino/oclc/250449169
 - Genealogía Familiar, Manuel de los Santos Jordán Cesio (I90579): https://www.genealogiafamiliar.net/getperson.php?personID=I90579&tree=BVCZ
+
+---
+
+## Adenda (3/12/2026): la Casa del Virrey es la de **Luján**. El Fondo Udaondo. ¿Julio Jordán, diputado?
+
+### A. Corrección de §3.2: la «Casa del Virrey» de 1889 está en Luján
+
+El usuario capturó la página de pulperia.ar («Sobremonte, Virrey en fuga», sección «¡No me digas!»). El texto literal es:
+
+> «En 1889, la Casa del Virrey fue habitada por **Julio Jordán**, a fines de desarrollar su actividad periodística. Lo cierto es que, sugestionado por el pasado de la residencia, hizo cavar los patios de la casa en búsqueda de un supuesto tesoro enterrado por Beresford. ¿El resultado? Nada por aquí, nada por allá.»
+> «El 12 de octubre de 1923 el museo quedó oficialmente inaugurado. ¿Las cinco salas de la Casa del Virrey? Prisioneros, Invasiones Inglesas, Don Muñiz, Juan Manuel de Rosas, Independencia y la Sala Capitular.»
+
+La bibliografía que da la página («¡Qué sé yo!») es Susana Dillon, *El Virrey que huyó con el tesoro*, Ediciones B Argentina, 2011.
+
+Esa casa es la **Casa del Virrey Sobremonte de Luján**, en Lezica y Torrezuri esquina Lavalle, junto al Cabildo. Forma parte del **Complejo Museográfico Provincial «Enrique Udaondo»**. No es la Casa de Liniers de Venezuela 469, así que **queda descartada la hipótesis Sarratea/Liniers**. Lo que dice Wikipedia («Casa del Virrey Sobremonte en Luján»):
+
+- Sobremonte se alojó allí en 1806 «dejando allí los tesoros del virreinato»; después estuvieron detenidos Beresford y otros oficiales ingleses.
+- «… no siendo el caso de los que adquirieron, en **1889**, la "Casa del Virrey", suponiendo que en ella hallarían enterrado el tesoro…». No da nombres.
+- «En **1894** se convirtió en imprenta, que fue llamada "**La Justicia**" y más tarde fue sede del Círculo Católico de Obreros.»
+- Compra provincial el 20/4/1918; apertura al público el 12/10/1923.
+
+**Encaje con el proyecto.** En 1889 Julio era escribano del Registro 1 de Luján (desde el 29/7/1886) y fundador del periódico ***La Verdad*** (1888-89; BN, microfilm 30572). La «actividad periodística» del texto de la Pulpería coincide con *La Verdad*. Y la Casa del Virrey quedaba a pasos de la casa familiar del cuartel 1.º.
+**Categoría: hipótesis fuerte** que Julio Jordán ocupó o compró la Casa del Virrey en 1889. Apoyo: la fecha coincide con la compra «buscando el tesoro» registrada por Wikipedia, y con su actividad periodística documentada. Falta la fuente primaria.
+**Pendiente:**
+1. Libro de Dillon (2011): ver qué fuente cita sobre Jordán.
+2. Escrituras de compraventa de la Casa del Virrey de 1889 (registros notariales de Luján; Dirección de Geodesia / Registro de la Propiedad de la Provincia).
+3. *La Verdad* 1888-89: el pie de imprenta, para saber si se imprimía en la Casa del Virrey. Verificar también si «La Justicia» de 1894 tuvo relación con Julio.
+4. Archivo del Complejo Museográfico de Luján: títulos de la casa reunidos para la compra de 1918. Allí debería figurar la cadena de dominio, con el nombre de Jordán si fue propietario.
+
+Este hallazgo **refuerza el vínculo Julio–Udaondo**: Udaondo dirigió el museo que funciona en esa misma casa. Hace todavía más probable que la memoria autógrafa, o una copia, haya pasado por el **Complejo Museográfico de Luján** además del Fondo de la ANH.
+
+### B. El Fondo Udaondo en la web
+
+- **Lo que hay en línea:** solo la descripción del fondo en el catálogo AtoM de la ANH (AR-ANH-EU) y un inventario en PDF. Son **113 unidades de conservación y 49.083 folios**, donados en septiembre de 1996 por el profesor M. Gelly y Obes. Contienen correspondencia privada, notas, fotografías, obras originales, documentación sobre la Iglesia, monumentos, museos y política local (Las Conchas/Tigre), discursos y conferencias, y «correspondencia varia enviada por Enrique Udaondo».
+- **No hay documentos digitalizados.** No encontré ninguna mención de Jordán ni de la memoria. **No pude leer el inventario PDF**: el sitio redirige a `archivo.anhistoria.org.ar`, un host no habilitado en esta sesión. Si el inventario tiene una serie de «materiales del *Diccionario biográfico argentino*» no quedó confirmado. Un resumen del buscador lo afirmó, otro no.
+- El AGN tiene un fondo Udaondo menor (EU01, una unidad, material militar y colonial de 1771-1865). Probabilidad baja.
+- **Conclusión:** la memoria **no está en la web**. Las dos tenencias plausibles son el Fondo de la ANH (correspondencia de 1936-38) y el Complejo Museográfico de Luján. Hay que pedirlas por escrito y presencialmente.
+
+### C. ¿Julio Jordán fue diputado?
+
+- **Web:** no encontré ningún Julio Jordán diputado nacional ni provincial bonaerense en Wikipedia, en los listados de la HCDN ni en otras fuentes indexadas. La *Nómina alfabética de diputados de la Nación 1854-1991* (HCDN, 1991; Google Books id `ylkPAAAAYAAJ`) no se pudo consultar desde esta sesión.
+- **Proyecto (12-repaso, 04-parte5):** el arco político de Julio es local. Protesta por el padrón falsificado (Luján, 10/6/1886), golpe municipal del 31/12/1886, fundación de *La Verdad* y **concejalía de Julio** en Luján. El proyecto **no registra que haya sido diputado**.
+- **Categoría: pendiente.** Puede ser una confusión entre concejal y diputado, o un cargo posterior todavía no documentado, del período de La Plata, Avellaneda o General Viamonte.
+- **Cómo verificarlo y ver sus proyectos:**
+  1. *Diputado nacional:* la *Nómina alfabética 1854-1991* (Biblioteca del Congreso; también en la Biblioteca de la ANH, sig. B 26-04-18). Si figura, sus proyectos están en los **Diarios de Sesiones** de la Cámara de Diputados de la Nación (Biblioteca del Congreso; los anteriores a 1983 no están en el buscador de proyectos de la HCDN).
+  2. *Diputado provincial:* Cámara de Diputados de la Provincia de Buenos Aires, Archivo y Biblioteca. Diarios de Sesiones en `intranet.hcdiputados-ba.gov.ar/diarios/`. Para 1853-1882 existe el *Índice de la Cámara de Diputados de la Provincia de Buenos Aires* (Archivo Histórico «Ricardo Levene», 1973).
+  3. *Concejal de Luján:* actas del Concejo Deliberante y de la Municipalidad de Luján, 1886-1890 (archivo municipal o Complejo Museográfico). Ahí estarían sus «proyectos» si su cargo fue municipal.
+
+**Fuentes de esta adenda:** captura de pulperia.ar del usuario; https://es.wikipedia.org/wiki/Casa_del_Virrey_Sobremonte_en_Luj%C3%A1n ; https://archivo.anh.org.ar/index.php/ar-anh-eu ; https://atom.mininterior.gob.ar/index.php/enrique-udaondo-2 ; https://books.google.com/books/about/?id=ylkPAAAAYAAJ ; https://buscador.unsam.edu.ar/Record/47852 ; Drive: 12-repaso.md (l. 27, 42, 54, 1252) y 04-parte5.md (l. 2420).
