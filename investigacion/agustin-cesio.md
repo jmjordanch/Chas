@@ -19,6 +19,8 @@
 2. En 1807 la pensión por su muerte la cobra su «hermana huérfana» Nicolasa Cesio.
 3. En 1808 Nicolasa Sesio es testigo de la boda de **Manuela San Martín**, hija del primer matrimonio de Agustina González. Es decir, media hermana de Bártola.
 
+4. *(Barrido 3, ver `sesio-fs-sucesiones.md`)* El árbol de Genealogía Familiar hace a Nicolasa hija de «Pedro Andrés Cepio y Agustina González». Es fuente secundaria, que aún no verifiqué contra la imagen.
+
 El apellido es rarísimo en Buenos Aires: en 1778 había solo dos hogares Sesio. Y Nicolasa aparece en un acto de la familia de Agustina. Con eso se cumplen las dos variables que pide la regla: parientes en el mismo acto y convivencia en el padrón.
 
 **Falta para darlo por PROBADO** cualquiera de estos documentos, que nombraría a los padres:
@@ -92,7 +94,8 @@ Las dos traen «Nicolasa Cesio, hermana huérfana de D. A. Cesio … 144». Vist
 
 **Posible antecedente de Pedro.** «SESIO, Pedro Andrés. Solicitud de hábito en 1752. [De "Génova"]».
 - Fuente: N. Siegrist de Gentile, «Hermanos de la Orden Tercera de San Francisco, siglos XVII-XX, letras N-S», *Boletín IACG* N.º 232 (2004). Las notas de esa página remiten al Archivo de la Orden Franciscana, «Solicitudes de Hábito, 1748-1754». Leí el texto.
-- Que sea el mismo Pedro es **HIPÓTESIS**: solo hay nombre y origen genovés.
+- Que sea el mismo Pedro era **HIPÓTESIS**: solo había nombre y origen genovés.
+- **Actualización (barrido 3): sube a HIPÓTESIS FUERTE.** El árbol de Genealogía Familiar llama «Pedro Andrés Cepio» al padre de Nicolasa y marido de Agustina González. Probablemente lo toma del bautismo de Candelaria Fernández (La Piedad, 5/2/1812). Ver `sesio-fs-sucesiones.md` §2.
 
 **Nicolás Sesio**, testigo de la boda de 1768, tenía en 1778 su propio hogar: «C. P. de d.n Nicolás Sesio», con hijos Juan Vicente y Josefa (DHA t. XI, p. 351). Que sea hermano de Pedro es **HIPÓTESIS**.
 
@@ -127,7 +130,9 @@ Fuente: C. Jáuregui Rueda, *Matrimonios de la Catedral de Buenos Aires 1747-182
 - **Sucesión de los dos cónyuges, abierta en 1884.** Edicto en *La Nación* del 10/2/1885, repetido el 12/2, el 28/2 y el 3/3/1885. Lo leí por OCR (Archive.org `BNA_S001197445_18850210N4352`):
   > «Por disposición de S. S. el Juez de 1.ª Instancia en lo Civil de la Capital de la República, Dr. D. Benjamín Basualdo, se cita, llama y emplaza por el término de 30 días … a todos los que se consideren con derecho á los bienes quedados por fallecimiento de los cónyuges D. MANUEL FERNÁNDEZ PUCHE y D.ª NICOLASA SESIO … Buenos Aires, Noviembre 24 de 1884. — Ceferino Luque, [secretario].»
   - **PROBADO** que el edicto existe. Las fechas de muerte de los dos son **PENDIENTE**.
-- Un «D. Manuel Fernández Puche» aparece en impresos de 1815-1818 sobre Montevideo y Artigas (Archive.org: *Historia de la República Oriental del Uruguay*; *El Protector nominal de los pueblos libres*, 1818). Solo hay nombre. **No identificado.**
+- Un «D. Manuel Fernández Puche» aparece en impresos de 1815-1818 sobre Montevideo y Artigas (Archive.org: *Historia de la República Oriental del Uruguay*; *El Protector nominal de los pueblos libres*, 1818). Solo hay nombre. ~~No identificado.~~
+  - **CORRECCIÓN (barrido 3).** Hay un oficial de ese nombre: teniente de Andaluces en 1806-1808, capitán de Granaderos de Patricios en 1812 y sargento mayor en 1818. Según Kraft, Alsina y el *Índice* de 1810, y el árbol de Genealogía Familiar lo hace andaluz.
+  - Que sea el marido de Nicolasa es **HIPÓTESIS FUERTE**. Ver `sesio-fs-sucesiones.md` §1.
 
 ### 2.7 Juana María Sesio: ¿Reyes o Villalba?
 
@@ -210,6 +215,8 @@ Medios hermanos San Martín González: Manuel (∞ Petrona Albira, en 1778) y Ma
 ---
 
 ## 6. Dónde seguir, offline
+
+> Los pasos en FamilySearch, con enlaces directos a las imágenes de La Piedad (1812) y San Telmo (1839), están en `sesio-fs-sucesiones.md` §3.
 
 Las signaturas del AGN salen de la guía oficial *Fondos documentales del Departamento Documentos Escritos. Período Colonial*, AGN 2011. Contactos y requisitos: ver `informe-reconquista.md` §8.
 
