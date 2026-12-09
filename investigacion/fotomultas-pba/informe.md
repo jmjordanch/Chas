@@ -16,7 +16,10 @@
    | **Que se declare prescripta la potestad de sancionar o la multa ya impuesta** | **Pretensión declarativa de certeza en el fuero Contencioso Administrativo** (Juzgado CA), contra quien tiene la potestad: la Provincia (Fiscalía de Estado y DPPSV) para actas "02-…" de rutas provinciales, o el Municipio para actas de su ejido. En subsidio, se pide administrativamente o se opone como excepción en el apremio. | SCBA *Gastaldi c/ Municipalidad de Bragado*, B 79.954, 12/02/2026. Cámara CA San Nicolás *Pereyra* (RS-128-2026) y *Palmero* (RS-129-2026). |
    | **Renovar la licencia sin pagar las multas** (el "libre deuda") | **Amparo** o **medida autosatisfactiva** en el fuero CA contra el Municipio y la Provincia (DPPSV). Se pide la inconstitucionalidad del art. 10 inc. 3, Anexo II, Decreto 532/09. | Cámara CA La Plata Salas I y II (doctrina consolidada), Mar del Plata y San Nicolás: a favor. Cámara CA San Martín: mayormente en contra. SCBA: cautelares concedidas en acciones originarias, sin fallo de fondo. |
 
-2. **Prescripción.** Es la vía más **firme y escalable**, si se usa el plazo correcto: **5 años** para faltas graves y para sanciones (art. 89, Ley 24.449). Exceso de velocidad y semáforo en rojo son faltas **graves**. La tesis de **2 años** (por analogía con el Código Penal, o declarando inconstitucional el art. 89) **no tiene respaldo firme**. Un juzgado CA de Junín la aplicó, pero la Cámara de San Nicolás la confirmó solo porque el Fisco no la apeló, y en otros casos revocó por otros motivos. **Usar 2 años para velocidad o semáforo expone al cliente a perder y a pagar costas.**
+2. **Prescripción.** Es la vía más **firme y escalable**, si se usa el plazo correcto: **5 años** para faltas graves y para sanciones (art. 89, Ley 24.449). Exceso de velocidad y semáforo en rojo son faltas **graves**.
+   - La tesis de **2 años** (declarar inconstitucional el plazo de 5 años del art. 89 y aplicar el Código Penal) hoy la aplica **un solo juzgado**: el **Juzgado CA N° 1 de Junín** (juez Bazzani), que lo hace en serie en 2026, con costas a la Provincia.
+   - La Cámara CA de San Nicolás la dejó firme **solo porque el Fisco no la apeló** (*Pereyra*), y la SCBA no se pronunció.
+   - **Fuera de ese juzgado, usar 2 años para velocidad o semáforo expone al cliente a perder y a pagar costas.**
 
 3. **Nulidad.** La jurisprudencia está **dividida por departamento judicial y hasta por sala**:
    - **A favor:**
@@ -44,10 +47,10 @@
 
 - **Fuentes**
   - **sentencias-camara.scba.gov.ar**: barrido completo de **todas** las cámaras (excepto Trabajo), entre 03/2025 y 12/2026 (el portal tiene datos desde aproximadamente abril de 2025). Se buscaron 16 frases en las Cámaras CA y penales ("fotomulta", "cinemómetro", "infracción de tránsito", "13.927", "Juzgado Administrativo de Infracciones", "licencia de conducir", entre otras) y 3 frases en las Cámaras civiles.
-  - **sentencias.scba.gov.ar** (primera instancia): barrido en curso al cierre. Ver §7.
+  - **sentencias.scba.gov.ar** (primera instancia): barrido completo de los Juzgados civiles y de los Juzgados CA, con las mismas frases.
   - **JUBA** (SCBA): sumarios y textos completos de la Suprema Corte.
   - Fuentes secundarias para el contexto normativo y de mercado.
-- **Volumen.** Más de 8.400 coincidencias. Se descargaron y clasificaron unas 2.600 resoluciones, de las cuales **452 son relevantes**. Están listadas en [`fallos_relevados.csv`](fallos_relevados.csv) con órgano, número de registro, carátula, **código de acceso** (para abrir el fallo en el portal), temas y parte dispositiva.
+- **Volumen.** Unas 12.500 coincidencias. Se descargaron y clasificaron más de 3.300 resoluciones, de las cuales unas **650 son relevantes**. Están listadas en [`fallos_relevados.csv`](fallos_relevados.csv) (645 fallos) con órgano, número de registro, carátula, **código de acceso** (para abrir el fallo en el portal), temas y parte dispositiva.
 - **Límites**
   - El portal no tiene fallos anteriores a 2025. Para esos años se usó JUBA.
   - Los fallos de los Juzgados Correccionales (primera instancia de la vía de faltas) no se publican en estos portales. Solo se conocen a través de las cámaras penales.
@@ -161,12 +164,17 @@ Abreviaturas usadas en las tablas: **CCA** = Cámara de Apelación en lo Contenc
 | CCA San Nicolás | Precedente *Gattelet* (expediente 4282-2023) | Rechazada una prescripción planteada contra varias jurisdicciones a la vez. |
 | **CAyG Penal Mar del Plata, Sala II** | **RS-33-2026** (24/11/2026, Cód. 5671589D) | **Declaró prescripta** la acción contravencional (falta de VTV del **8/06/2021**, Municipio de General Pueyrredon, plazo de 5 años) y absolvió. **La nueva falta solo interrumpe la prescripción si hay sentencia condenatoria firme**; no se le puede dar efecto retroactivo a una condena posterior. |
 | CCA Mar del Plata | *Cheli c/ Municipalidad de General Pueyrredon*, RS-319-2025 (Cód. 20BD8C2D) | En el **apremio** se puede oponer la prescripción (art. 6 inc. d, DL 9122). El reglamento del libre deuda obligaría a pagar multas prescriptas, y eso es irrazonable. |
+| **Juzgado CA N° 1 de Junín** | ***Arratibel c/ Chacabuco*, RS-15-2026** (12/03/2026, Cód. 8BFB2EC0); *Garavello*, RS-20-2026 y RS-131-2026 (Cód. BB924358); *Palmero*, RS-31-2026; *Pereyra*, RS-33-2026 (Cód. B569AB8E); ***Rossini*, RS-115-2026** (01/09/2026, Cód. D3816916); *Cariaca*, RS-125-2026 (Cód. E7C44CAD), **16 actas de varios municipios**; *Rossi*, RS-133-2026 (Cód. 3A4772F1) | **Línea en serie**: el plazo de 5 años del art. 89 inc. b es **inconstitucional** (arts. 5, 121 y 75 inc. 12 de la Constitución Nacional: materia local); se aplican los **2 años** del Código Penal (arts. 59, 62 y 63) y se declara prescripta la persecución. **Costas a la Provincia.** En *Rossini* prescribieron a 2 años actas de **2022 y 2024**. Es un **foro favorable** pero **aislado**, y depende de que el Fisco no apele. |
+| Juzgado CA Junín | *Petraglia c/ Provincia*, RR-442-2026 (Cód. 5193B729) | El mismo juzgado se declaró **incompetente** y envió el caso al Correccional cuando el amparo apuntaba a anular las multas, no a declararlas prescriptas. |
+| Juzgado CA Dolores | *Memoli c/ Municipalidad de General Madariaga*, RS-465-2026 (Cód. 454FACEF) | Pedido de prescripción a 2 años contra el Municipio: **falta de legitimación pasiva**, con costas al actor. |
+| Juzgado CA Dolores | *Falcone c/ Juzgado Municipal de Faltas de Dolores*, amparo por mora, RS-133-2026 (Cód. 2DDA3C58) | Tras el amparo por mora, **la propia Administración declaró prescriptas las causas por el art. 89 inc. b**. Cuestión abstracta; honorarios de 5 jus. **La vía administrativa más el amparo por mora funciona.** |
+| Juzgado CA N° 1 San Isidro | *Rial Antelo*, RR-219-2026 (01/12/2026, Cód. DE50F243) | Pretensión anulatoria que acumulaba prescripción, confianza legítima y falta de homologación de los cinemómetros: **incompetencia** (arts. 32, 33 y 40, Ley 13.927). Mezclar pretensiones lleva a perder el fuero CA. |
 | SCBA (JUBA) | P. 96.532 (2008) | La prescripción del art. 17 del DL 8751 se declara **de oficio**. |
 | SCBA (JUBA) | *Lessi*, C 92.257 (2009) | El recurso con efecto suspensivo frena el curso de la prescripción de la sanción. |
 
 **Lectura**
 - La prescripción a **5 años** sobre actas graves **viejas** (2017–2021) es **sólida**. Ya hay sentencia CA que ordena bajarlas del RUIT (*Pereyra*), con la vía habilitada por la SCBA (*Gastaldi*).
-- La de **2 años** para faltas graves es **una tesis**, no una regla. Hoy solo se sostiene cuando el Fisco no apela.
+- La de **2 años** para faltas graves es **una tesis**, no una regla. Hoy solo la aplica el Juzgado CA N° 1 de Junín, y en Cámara se sostiene únicamente si el Fisco no apela. Si la Fiscalía de Estado empieza a apelar ese punto, la Cámara de San Nicolás tendrá que pronunciarse. Es un riesgo concreto.
 - **El error típico** es demandar al Municipio por actas provinciales (prefijo **02-** = sistema provincial; el siguiente número identifica la jurisdicción de constatación). Resultado: falta de legitimación pasiva y costas.
 
 ### 4.4 Libre deuda y licencia de conducir (vía rápida, honorarios modestos)
@@ -192,6 +200,13 @@ Abreviaturas usadas en las tablas: **CCA** = Cámara de Apelación en lo Contenc
   - *Tancredi*, RS-468-2026 (Cód. B9872F55);
   - *Bustamante c/ Quilmes*, RS-456-2026.
 - **Costas.** Con frecuencia por su orden respecto del Municipio (actúa como "delegación" de la Provincia), y a cargo de la Provincia (por ejemplo, *Gassmann c/ Escobar*, RS-150-2025).
+
+**Primera instancia CA: mismo patrón.**
+- Juzgado CA **Campana**: cautelares que ordenan a Zárate, Escobar y la DPPSV destrabar la renovación en 5 días (*Seija*, RS-502-2026; *Muller*, RS-841-2026; *Ojeda*, RS-599-2026; *Di Bello*, RS-167-2026).
+- Juzgado CA **Mercedes**: *Andreoli*, RR-1103-2026.
+- Juzgado CA **Pergamino**: *Jaque*, RR-78-2026, con **caución real**.
+- Juzgado CA **Morón**: *Bolten c/ Hurlingham*, RS-587-2026.
+- Juzgados CA **La Plata**: *Barrientos*, N° 3, RS-2222-2026; *Valenti*, N° 1, RS-3887-2026.
 
 **CCA Mar del Plata: a favor.**
 - *Cheli*, RS-319-2025 (30 jus de honorarios); *Casareto c/ Mar Chiquita*, RS-1-2026; *Montoya c/ Madariaga*, RS-128-2026 (18 jus); *Cordero Rodríguez c/ Olavarría*, RS-566-2026.
@@ -260,7 +275,7 @@ Abreviaturas usadas en las tablas: **CCA** = Cámara de Apelación en lo Contenc
    - 02-003-00999421-9, del 14/07/2024;
    - 02-003-01005956-5, del 09/09/2024.
 
-   Si son de **velocidad o semáforo (faltas graves), el plazo es de 5 años** y esas actas **no prescriben en 2026**. Hay que reclasificar cada acta como leve o grave según el art. 77 de la Ley 24.449. El cobro de honorarios sobre una "prescripción" que después no se sostiene genera conflictos con el cliente.
+   Si son de **velocidad o semáforo (faltas graves), el plazo es de 5 años** y esas actas **no prescriben en 2026**. La única excepción práctica es litigar ante el Juzgado CA N° 1 de Junín (si corresponde por competencia territorial), que aplica 2 años. Aun ahí, el resultado depende de que el Fisco no apele: no conviene cobrar honorarios hasta que la sentencia quede firme. Hay que reclasificar cada acta como leve o grave según el art. 77 de la Ley 24.449. El cobro de honorarios sobre una "prescripción" que después no se sostiene genera conflictos con el cliente.
 2. **Nulidad INTI sobre semáforos.** La cartera mezcla velocidad ($23,7 M) y semáforo ($12,3 M). Según *Castaño* (Lomas de Zamora, Sala I), los equipos de semáforo **no son homologables por el INTI**: no sirve atacarlos por vencimiento de verificación. En esos equipos sí puede servir la falta de **autorización de la DPPSV** (art. 28) o la notificación tardía.
 3. **Prueba.** La nulidad INTI necesita el **certificado por número de serie** adjunto y pedido por oficio. Sin prueba, los tribunales rechazan el planteo por "conjetural" (La Plata, Sala II; La Matanza, Sala I). El dossier ya advierte que está "en validación documental": eso tiene que ser **requisito previo** para cobrar.
 4. **Vía y plazo.** La nulidad solo puede plantearse mientras el acta esté abierta (descargo) o dentro de los **5 días** del art. 40 contra la sanción. Sobre actas ya sancionadas y firmes, la "nulidad INTI" pierde casi todo su valor. Queda la prescripción.
@@ -281,6 +296,7 @@ Abreviaturas usadas en las tablas: **CCA** = Cámara de Apelación en lo Contenc
 
 | Línea de servicio | Solidez jurídica | Escala | Comentario |
 |---|---|---|---|
+| Prescripción a 2 años sobre graves (tesis del Juzgado CA Junín) | Baja-media (un solo juzgado; no confirmada por la Cámara con apelación del Fisco) | Media | Solo como apuesta acotada, con el cliente informado. |
 | Prescripción de actas graves de más de 5 años y leves de más de 2 | **Alta** | **Alta** (flotas, remiserías, logística) | Producto principal. Administrativo, luego amparo por mora, luego declarativa CA. Ya hay sentencia que ordena la baja en el RUIT. |
 | Libre deuda y licencia (amparo o autosatisfactiva) | Alta en La Plata, Mar del Plata y San Nicolás; baja en San Martín | Media (particulares) | Ingreso rápido por honorarios regulados (5 a 30 jus) y puerta de entrada de clientes. |
 | Nulidad por notificación tardía | Media (depende del departamento y la sala) | Alta (se prueba con fechas) | Atacar en el descargo y en el art. 40. Muy buena en La Matanza (Sala II) y San Martín (Sala III). |
@@ -294,7 +310,7 @@ Abreviaturas usadas en las tablas: **CCA** = Cámara de Apelación en lo Contenc
 
 ## 7. Pendientes y próximos pasos
 
-- **Primera instancia CA (Juzgados CA)**: el barrido de sentencias.scba.gov.ar seguía en curso al cerrar este informe. Interesa sobre todo la línea del **Juzgado CA de Junín** (inconstitucionalidad del art. 89, 2 años) y cualquier declarativa de prescripción posterior a *Gastaldi*. Se completará en una actualización.
+- **Primera instancia CA**: barrido completado (unas 2.780 coincidencias en Juzgados CA; se descargaron y clasificaron 672 de amparo, declarativa, cautelar, anulatoria y apremio). Resultados incorporados en §4.3 y §4.4. Conviene **seguir las apelaciones del Fisco** contra la línea de 2 años del Juzgado CA de Junín.
 - **Seguimiento**:
   - *Uribe* (recurso de inaplicabilidad de ley concedido ante la SCBA): fijará doctrina sobre el libre deuda o desbloqueo.
   - Las acciones originarias sobre el libre deuda.
