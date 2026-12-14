@@ -119,3 +119,26 @@ Al Club Social Unión de Pilar, que es una entidad privada: pedir permiso para c
 - [ ] Enviar el pedido 3 (Municipalidad de Pilar).
 - [ ] Anotar la fecha de presentación y el número de expediente; el plazo de respuesta es de 30 días hábiles.
 - [ ] En paralelo: buscar el decreto en el *Registro Oficial de la Provincia* (1890-1900) en la biblioteca de la Suprema Corte, de la Legislatura o de la Universidad Nacional de La Plata.
+
+---
+
+## Búsqueda en línea del decreto en el *Registro Oficial de la Provincia* (14/12/2026): resultado negativo
+
+**Qué se revisó:**
+- **archive.org:** solo tiene un tomo del *Registro Oficial de la Provincia de Buenos Aires*, el de 1821 (`registrooficial00triggoog`). No hay tomos de 1880-1930.
+- **Búsqueda de texto completo en archive.org:** *La Prensa*, *La Nación*, *El Argentino*, *La Época* y *Boletín Oficial*, con las variantes «Club Unión del Pilar», «Club Union de Pilar», «Club Social Unión», «personería», «estatutos». No apareció ningún decreto ni noticia de personería del club.
+  - Las únicas menciones son sociales (1884, 1885, 1887, 1888, 1921: citación a asamblea para renovar autoridades).
+  - Hay homónimos que no corresponden: clubes y comités de la **parroquia del Pilar** de la Capital, y el «Centro recreativo Unión del Pilar» de Recoleta.
+- **normas.gba.gob.ar** (base oficial de normas de la Provincia): no tiene ningún decreto anterior a 1920 cargado, y la búsqueda por frase no da resultados para el club. Los «Club Social Unión» que aparecen son de otros partidos: Florida, Saladillo, Magdalena, Lanús.
+- **HathiTrust** (403) y **Google Books** (429): bloqueados desde este entorno.
+
+**Conclusión:** el decreto, si existe, **no está digitalizado en ninguna fuente accesible**. Hay que consultarlo en papel.
+
+**Dónde consultar en papel:** el *Registro Oficial* trae un índice alfabético anual con entradas por «Personería jurídica» y por nombre de la entidad. Se puede revisar año por año, de 1884 a 1940, en:
+1. la Biblioteca de la Legislatura de la Provincia (La Plata);
+2. la Biblioteca Central de la Suprema Corte de Justicia de la Provincia (La Plata);
+3. la Biblioteca Pública de la Universidad Nacional de La Plata;
+4. el Archivo Histórico «Ricardo Levene» (La Plata);
+5. la Biblioteca del Congreso de la Nación y la Biblioteca Nacional (CABA).
+
+**Aviso:** es posible que el club nunca haya obtenido personería en el siglo XIX. Muchos clubes sociales funcionaban como asociaciones simples. En ese caso el decreto sería del siglo XX, y la DPPJ (pedido 1) es la vía más directa.
