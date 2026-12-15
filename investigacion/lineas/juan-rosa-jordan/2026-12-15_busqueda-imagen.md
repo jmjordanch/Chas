@@ -231,3 +231,35 @@ Sirven solo para buscarlo a ojo entre los vecinos. **Descartado:** el «almuerzo
    - legajo de matrícula de 1883.
 3. **Biblioteca Nacional:** sumar a ese mail los mismos números de la *Revista Notarial*, como alternativa al Colegio.
 4. **Parentesco de Julio M. Jordán (escribano en 1915) y de Gerardo Jordán (escribano en 1918):** pueden ser nietos de Juan Manuel I y tener fotos de familia.
+
+---
+
+## 9. Tercera ronda (15/12/2026): hemerotecas con las revistas notariales y fotos del Club Unión
+
+### 9.1. ¿Quién tiene la *Revista Notarial* antigua?
+
+- **Datos del título:** *Revista Notarial*, órgano del Colegio de Escribanos de la Provincia de Buenos Aires (La Plata), ISSN **0325-4607**. Empezó el 1/8/1894 y era mensual en sus primeros años.
+- **Versión digital:** solo los números modernos. colescba.org.ar tiene en PDF del n.º 973 en adelante. **No hay ningún número anterior a 1980 digitalizado** en ninguna hemeroteca encontrada.
+- **Catálogos con existencias:**
+  - Catálogo Colectivo CAICYT/CONICET: el título figura con existencias en la **Biblioteca Central de la Universidad Nacional de La Pampa**, sin el detalle de los años (https://ccpp.caicyt.gov.ar/cgi-bin/koha/opac-detail.pl?biblionumber=246770).
+  - Biblioteca «Enrique V. Galli» del Colegio de la Abogacía de La Plata: solo desde 1980.
+  - Catálogo de la Biblioteca Nacional (catalogo.bn.gov.ar): no respondió desde este entorno.
+  - Biblioteca «José A. Negri» del Colegio de Escribanos de la Ciudad (biblioteca.colegio-escribanos.org.ar) y HathiTrust: tienen filtros anti-robots que impiden la consulta automática.
+- **Conclusión:** la colección de 1894 a 1932 tiene que estar en papel en la **Biblioteca Jurídica Central «Dr. Dalmacio Vélez Sarsfield»** del propio Colegio (calle 13 n.º 770, La Plata; biblioteca@colescba.org.ar; tel. (0221) 412-1842). Probablemente también la tengan la Biblioteca «José A. Negri» (Capital), que canjeaba con La Plata, y la Biblioteca Nacional. Hay que pedirla por correo o consultarla en persona.
+
+### 9.2. Fotos del Club Social Unión del Pilar
+
+- **Lo único publicado en línea es una foto de 1935:** *Pilar a Diario*, serie «Pilar, un siglo en fotos», 19/6/2022, con el pie «Casamiento en el Club Social Unión de Pilar, inaugurado en 1890… las mujeres ingresaban al lugar solo en ocasiones especiales» (https://www.pilaradiario.com/locales/2022/6/19/pilar-un-siglo-en-fotos-120280.html).
+  - Es de cuatro años después de la muerte de Juan Rosa, así que no puede estar él.
+  - El sitio está bloqueado desde aquí y no se pudo ver la imagen.
+- **No confundir:** la foto de principios de la década de 1930 que cedió Jorge Vallier en *Pilar a Diario* («Entre guardavallas y centroforwards», 2017) y los «carnavales de invierno» de 2018 son del **Club Unión de Derqui** (fundado en 1928, en Rivadavia al 500), no del Club Social Unión de Pilar.
+- **Notas de aniversario** (Diario Resumen, 131.º y 135.º aniversario; *Pilar a Diario*, efemérides): repiten la fundación del 10/10/1890 con Tomás Márquez, pero no mencionan una galería de presidentes ni fotos de fundadores.
+- **Cuadernillos de historia de Pilar** de la UNIPE («Cápsula 1 – Pilar histórico» y «Cápsula 7 – Pilar de todos»): citan el club y a sus fundadores, pero no se pudieron leer porque el sitio está bloqueado. Se pidió habilitarlo y el servicio rechazó el cambio.
+- **Revistas** (unos 2.000 números leídos): no hay ninguna foto con epígrafe «Club Unión» de Pilar. Hay fotos de grupo de vecinos de Pilar sin nombres o con pocos nombres:
+  - *Caras y Caretas* n.º 346 (20/5/1905): romerías españolas, «la comisión de caballeros».
+  - *Caras y Caretas* n.º 544 (6/3/1909): concurrentes a las romerías.
+  - *PBT* n.º 416 (16/11/1912) y n.º 427 (1/2/1913), «Pilar (F. C. P.)»: el equipo de fútbol y la comisión organizadora de las fiestas.
+  - *Caras y Caretas* n.º 791 (29/11/1913): romerías españolas, con la comisión al centro.
+  - *Caras y Caretas* n.º 1003 (22/12/1917) y n.º 1033 (20/7/1918): bailes familiares.
+  - *Caras y Caretas* n.º 1032 (13/7/1918): «PILAR. Banquete efectuado en el Hotel Centenario, en honor del comisionado señor A. Caneto», con los señores Dr. A. Lapuente, **E. Torres**, A. Boaricabarozzi y P. Patiño. **Pendiente:** ¿E. Torres es pariente de Amelia Torres, la esposa de Juan Rosa?
+- **Conclusión:** las fotos antiguas del club, como un retrato de comisión o de ex presidentes, solo pueden estar en el **archivo del propio club** (Lorenzo López 588, Pilar), en el **Archivo Histórico Municipal** o en colecciones privadas como la de Aldo A. Beliera o la de la familia Vallier. Hay que sumarlo al pedido de cortesía al club que ya está redactado: fotos de comisiones directivas entre 1884 y 1931, galería de presidentes y libro de socios.
