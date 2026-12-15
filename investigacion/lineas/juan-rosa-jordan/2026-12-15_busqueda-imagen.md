@@ -19,6 +19,8 @@
 | 4 | Foto de grupo: «El prestigioso vecino señor Julio Jordán, con su familia, en cuya residencia se realizó una interesante fiesta social» | *Caras y Caretas* n.º 1531, 4/2/1928 | Julio y su familia | **Probado** el epígrafe |
 | 5 | «El señor Julio Jordán contestando al discurso pronunciado por el señor Jaureguiberry…» | *Fray Mocho* n.º 846 (1928) | Julio | **Probado** el epígrafe |
 | 6 | «Personas que asistieron al banquete con que fué festejado el cumpleaños de los señores Julio Jordán y Hugo E. Fornarien» | *Fray Mocho* n.º 766 (c. enero de 1927) | Julio, en grupo | **Probado** el epígrafe |
+| 7 | «Concurrentes a la demostración que le ofrecieron sus amigos al señor Julio Jordán, con motivo de ausentarse de la localidad» | *Caras y Caretas* n.º 1780, 12/11/1932 | Julio, en grupo (despedida de Quemú-Quemú) | **Probado** el epígrafe (segunda ronda, punto 8) |
+| 8 | Foto de grupo: «Banquete del Colegio de Escribanos de La Plata» (Rotisserie de Cucculo) | *Caras y Caretas* n.º 90, 23/6/1900 | Escribanos de la provincia; Juan Rosa **pudo** estar, sin nombres en el epígrafe | **Pendiente** (ver la foto) |
 
 ---
 
@@ -139,3 +141,93 @@ Por prioridad:
 - `RevistaFrayMocho_766`, `RevistaFrayMocho_832` y `RevistaFrayMocho_846`.
 - `Caras_y_Caretas_Buenos_Aires_1928-02-04_N_1531`.
 - `Boletin_Oficial_Republica_Argentina_1ra_seccion_1924-07-30`.
+
+---
+
+## 8. Segunda ronda (15/12/2026): revistas, escribanos de la provincia, Pilar y Club Unión
+
+**Pedido:** «más que nada en revistas del notariado o escribanos de la provincia de Buenos Aires en archive o hemerotecas, ahí aparecerán los nuevos escribanos o fiestas o fotos de ellos, y lo referente a Pilar, Unión del Pilar».
+
+### 8.1. Qué se rastreó
+
+- **Todas las revistas con «Jordán»:** 854 números de *Caras y Caretas*, *PBT*, *Fray Mocho*, *El Hogar*, *Mundo Argentino* y *Atlántida* en archive.org, leídos completos.
+- **Todas las revistas con «Pilar»:** unos 1.700 números de las mismas colecciones, leídos completos.
+  - Se buscó «Jordán», incluidas sus deformaciones de OCR («Jor- dán», «Jordau», «Jardán», «JORDAN»), cerca de Pilar, escribano, «Juan R.», Lavallén, Torres o Luján.
+  - Se buscaron también «Juan R. …» cerca de Pilar, y «escribano» cerca de «del Pilar».
+- **Búsquedas de texto completo por colección:** «Colegio de Escribanos», «Congreso Notarial», «escribanos de la provincia», «nuevos escribanos», «banquete» + escribanos, «Unión del Pilar», «Club Unión» + Pilar.
+- **Necrológica:** se leyeron *Caras y Caretas* n.º 1730 a 1736 (28/11/1931 a 9/1/1932) y *El Hogar* n.º 1157, 1158 y 1160 (diciembre de 1931 a enero de 1932).
+
+### 8.2. Resultado
+
+**No apareció ninguna foto nueva con el nombre de Juan Rosa.** El *PBT* de 1907 sigue siendo el único retrato candidato. Lo que sí apareció:
+
+**a) Fotos de grupo de escribanos de la provincia (sin nombres en el epígrafe).** Juan Rosa tenía matrícula desde 1883 y pudo estar en ellas. Hay que verlas a ojo y compararlas con el *PBT* de 1907 y con las fotos de Julio.
+
+| Evento | Fuente | Enlace |
+|---|---|---|
+| **Banquete del Colegio de Escribanos de La Plata** en la Rotisserie de Cucculo, en honor del presidente saliente Agustín López Camelo, al entregar la presidencia a J. M. Guezales | *Caras y Caretas* n.º 90, 23/6/1900 | https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1900-06-23_N_90?q=%22Colegio+de+escribanos%22 |
+| **Primer Congreso Notarial Argentino** (julio de 1917): sesión inaugural, la comisión (Insúa, Rolón, Allende, Wright, Corvalán, Puig Lómez y Lagos) y autógrafos de «varios escribanos que forman parte del Congreso» | *Caras y Caretas* n.º 983, 4/8/1917 | https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1917-08-04_N_983?q=%22Congreso+Notarial%22 |
+| Banquete del Colegio Nacional de Escribanos de la Capital a los delegados del Congreso del Notariado, en el Club del Progreso | *Caras y Caretas* n.º 981, 21/7/1917 | https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1917-07-21_N_981?q=%22Congreso+Notarial%22 |
+| Otros banquetes de escribanos | *Caras y Caretas* 24/9/1904 (n.º 312), 10/1/1914 (n.º 797), 15/8/1914 (n.º 828), 26/9/1936 (n.º 1982); *PBT* 24/9/1904, 2/9/1905, 26/9/1908 (n.º 202), 8/8/1914 (n.º 506) | búsqueda «escribanos» dentro de cada número |
+
+- El OCR de ninguno de ellos trae «Jordán» ni «Pilar». Si Juan Rosa está, solo se lo puede reconocer por la cara.
+- **Pista a confirmar:** ¿fue Juan Rosa delegado al Congreso Notarial de 1917? La nómina de congresistas debería estar en la *Revista Notarial* o en la *Revista del Notariado* de 1917.
+
+**b) Páginas de «nuevos escribanos».** Las revistas publicaban fotos de los egresados de cada año, pero ninguna es de la época de Juan Rosa:
+- *PBT* n.º 534 (20/2/1915): «Nuevos escribanos nacionales egresados de la Universidad de Buenos Aires… 3. Señor **Julio M. Jordán**». Parentesco desconocido. **Pendiente.**
+- *Mundo Argentino* n.º 456 (1918): «Los nuevos escribanos nacionales egresados del Curso de 1918… **Gerardo Jordán**». Parentesco desconocido. **Pendiente.**
+- *PBT* n.º 529 (16/1/1915), en el índice: «Nuevos escribanos de la provincia». Sin Jordán.
+- Juan Rosa se matriculó en 1883. En esa fecha no existían *Caras y Caretas* (1898) ni *PBT* (1904), así que no puede haber una foto suya de «nuevo escribano» en estas revistas.
+
+**c) Un homónimo que hay que tener en cuenta: Juan M. Jordán (hijo).** Es un hermano de Juan Rosa, hijo de Juan Manuel I, con su mismo nombre.
+- Fue secretario de la Cámara de Diputados y del Senado de la provincia entre 1875 y 1884, y profesor de Geografía e Historia (BO 1907-08).
+- Fue poeta, con firma «Juan Manuel Jordán (hijo)»: «Lo imposible» en *Caras y Caretas* n.º 252 (1903), una nota «feminista» en *Mundo Argentino* n.º 374 y el libro *Agua de fuente* (*Fray Mocho* n.º 752).
+- En 1913 vivía en Amenábar 2869, Belgrano (*Anuario Social*).
+- **No era escribano de Pilar.** Por eso el epígrafe del *PBT* de 1907 («Juan M. Jordán, escribano de Pilar») sigue apuntando a Juan Rosa, pero este homónimo explica por qué la «M.» puede ser un cruce de nombres del cronista. Se mantiene como **hipótesis fuerte**.
+
+**d) Julio, una foto más.** *Caras y Caretas* n.º 1780 (12/11/1932), «QUEMU QUEMU (Pampa Central). Concurrentes a la demostración que le ofrecieron sus amigos al señor Julio Jordán, con motivo de ausentarse de la localidad».
+- Fecha la salida de Julio de Quemú-Quemú a fines de 1932.
+- https://archive.org/details/Caras_y_Caretas_Buenos_Aires_1932-11-12_N_1780?q=%22Julio+Jord%C3%A1n%22
+
+**e) Enlace Menardi–Jordán.** *Caras y Caretas* n.º 1118 (6/3/1920) anuncia el enlace de «María Alcira Jordán con Oscar Menardi». Probablemente sean los padres de los Menardi Jordán que aparecen en *Fray Mocho* n.º 832. No se encontró la foto de la boda.
+
+**f) Pilar en las revistas.** Las notas de Pilar son fotos de actos sin nombres:
+- *Caras y Caretas* n.º 525 (24/10/1908): fiestas patronales, procesión del club «Aurora».
+- *Caras y Caretas* n.º 670 (5/8/1911): fiesta escolar en la escuela n.º 22.
+- *Caras y Caretas* n.º 678 (30/9/1911): manifestación del 20 de septiembre.
+- *Caras y Caretas* n.º 1683 (3/1/1931): alumnos del colegio n.º 1.
+
+Sirven solo para buscarlo a ojo entre los vecinos. **Descartado:** el «almuerzo criollo» a la «muchachada del Pilar» de Pedro O. Luro (*Caras y Caretas* n.º 702, 16/3/1912) es de la parroquia del Pilar, en la Capital (circunscripción 19.ª), no del pueblo.
+
+**g) Club Unión del Pilar.** «Unión del Pilar» no aparece en ninguna de las seis colecciones de revistas. Los aciertos de «Club Unión» con Pilar corresponden a otros pueblos. Las fotos del club tienen que buscarse en el propio club o en el Archivo Histórico de Pilar (punto 6.2).
+
+**h) Necrológica de 1931.** Ni *Caras y Caretas* ni *El Hogar* publicaron una nota fúnebre con foto de Juan Rosa (murió el 27/11/1931). Además, faltan en archive.org los números 1155, 1156 y 1159 de *El Hogar*.
+
+### 8.3. Revistas notariales: no están digitalizadas
+
+- **archive.org no tiene ningún número de la *Revista Notarial*** (Colegio de Escribanos de la Provincia, La Plata, desde 1894) **ni de la *Revista del Notariado*** (Capital, desde 1897). Se buscó por título, por colección y por texto completo.
+- El sitio del Colegio de Escribanos de la Ciudad solo tiene material moderno. Su página del centenario del Congreso Notarial de 1917 no trae fotos históricas.
+- **Número a pedir.** El BO de 1939 registra el depósito de la «Revista notarial. N.° 521 al 523. Octubre a diciembre de 1933», es decir, un número por mes. Contando hacia atrás:
+  - noviembre de 1931 ≈ **n.º 498**;
+  - diciembre de 1931 ≈ **n.º 499**;
+  - enero de 1932 ≈ **n.º 500**.
+  
+  La necrológica de Juan Rosa, que puede traer retrato, debería estar en esos números. Los de julio y agosto de 1917 deberían traer la nómina del Congreso Notarial. Las colecciones en papel están en la biblioteca del Colegio (La Plata), en la Biblioteca Nacional y en la Biblioteca del Congreso.
+
+### 8.4. Fuentes bloqueadas en esta ronda
+
+- **Hemeroteca Digital de la BNE:** tiene un desafío anti-robots que impide la lectura automática.
+- **Trapalanda (Biblioteca Nacional Mariano Moreno):** fuera de servicio (error 502).
+- **Google Books:** cuota diaria agotada.
+- **colescba.org.ar, revista-notariado.org.ar, pilaradiario.com, infomercury.com.ar** y la biblioteca digital del Instituto Ibero-Americano de Berlín: la solicitud para habilitarlos fue rechazada.
+- ***Hombres del día* (1917):** se leyó completo y no trae a ningún Jordán.
+
+### 8.5. Próximos pasos que agrega esta ronda
+
+1. **Ver a ojo** la foto del banquete de 1900 (*Caras y Caretas* n.º 90) y la de la comisión y los congresistas de 1917 (n.º 983), con el retrato del *PBT* de 1907 al lado.
+2. **Pedido escrito al Colegio de Escribanos de la Provincia** (biblioteca, La Plata):
+   - *Revista Notarial* n.º ~498 a 500 (noviembre de 1931 a enero de 1932): necrológica de Juan R. Jordán, escribano del Registro 1 de Pilar, y retrato si lo hubiera;
+   - números de julio y agosto de 1917: nómina de delegados al 1.º Congreso Notarial Argentino;
+   - legajo de matrícula de 1883.
+3. **Biblioteca Nacional:** sumar a ese mail los mismos números de la *Revista Notarial*, como alternativa al Colegio.
+4. **Parentesco de Julio M. Jordán (escribano en 1915) y de Gerardo Jordán (escribano en 1918):** pueden ser nietos de Juan Manuel I y tener fotos de familia.
