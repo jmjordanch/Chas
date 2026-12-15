@@ -151,7 +151,7 @@ Por prioridad:
 ### 8.1. Qué se rastreó
 
 - **Todas las revistas con «Jordán»:** 854 números de *Caras y Caretas*, *PBT*, *Fray Mocho*, *El Hogar*, *Mundo Argentino* y *Atlántida* en archive.org, leídos completos.
-- **Todas las revistas con «Pilar»:** unos 1.700 números de las mismas colecciones, leídos completos.
+- **Todas las revistas con «Pilar»:** 1.395 números de las mismas colecciones, leídos completos. En total se leyeron unos 2.000 números distintos.
   - Se buscó «Jordán», incluidas sus deformaciones de OCR («Jor- dán», «Jordau», «Jardán», «JORDAN»), cerca de Pilar, escribano, «Juan R.», Lavallén, Torres o Luján.
   - Se buscaron también «Juan R. …» cerca de Pilar, y «escribano» cerca de «del Pilar».
 - **Búsquedas de texto completo por colección:** «Colegio de Escribanos», «Congreso Notarial», «escribanos de la provincia», «nuevos escribanos», «banquete» + escribanos, «Unión del Pilar», «Club Unión» + Pilar.
