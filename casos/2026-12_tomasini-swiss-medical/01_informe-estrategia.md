@@ -30,7 +30,7 @@
 2. **Orden médica específica de internación.** La constancia actual dice "asistencia y vigilancia 24 hs", pero **no prescribe expresamente la internación geriátrica**. Ver § 5.
 3. **CUD.** No sabemos si lo tiene. Ver § 5.
 4. **Epicrisis de la internación por TVP** (de qué clínica, alta, indicaciones).
-5. **Institución elegida o donde ya está:** nombre, habilitación del Ministerio de Salud de la Provincia (Ley 14.263), presupuesto mensual, y si es prestador de Swiss Medical.
+5. **Institución elegida:** Residencia Dr. Cabot, Castelar (sedes Chivilcoy 1431 y Deán Funes 370), según WhatsApp del 16/12. Falta: razón social, habilitación del Ministerio de Salud de la Provincia (Ley 14.263), presupuesto mensual, y si es prestador de Swiss Medical.
 6. **Tipo de afiliación:** si es directa (paga la cuota) o deriva aportes desde una obra social (PAMI no; quizás una obra social de jubilados). **Esto afecta la competencia** (§ 3). Hacen falta la última factura de Swiss Medical y el recibo de haberes.
 7. **Grupo familiar:** quién la cuida, quién convive, por qué la familia no puede contenerla (trabajo, edad, salud de los hijos o del cónyuge) e ingresos. Es la base del "grupo familiar no continente" (art. 32 Ley 24.901) y del pedido de cobertura integral.
 8. **Quién firma** (§ 2): datos del familiar que va a actuar.
