@@ -63,7 +63,16 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
 > - **1892:** fundó un proyecto para cobrar sin multa la Contribución Directa y Patentes (3/5); habló por la Justicia de Paz rentada (5/8) y pidió votación nominal (9/9).
 > - **Licencia de diciembre de 1892:** «durante un mes», por tener que ausentarse de la capital.
 >
-> **Falta el tomo de 1893** (`51E7AQAAMAAJ`), que no estaba en la carpeta. Los dos archivos de 1892 son el mismo tomo escaneado dos veces.
+> Los dos archivos de 1892 son el mismo tomo escaneado dos veces.
+
+> **Actualización (cuarta pasada, 19/12/2026, noche): tomo de 1893 leído completo.**
+> - El PDF tiene 1.663 páginas, con las sesiones del 25/4 al 25/7/1893 y las de la Legislatura de 1894.
+> - **Jordan está entre los presentes de la última sesión, el 25/7/1893** (52 diputados al abrir). La declaración contra el decreto nacional que intervenía el **Banco de la Provincia** se aprobó «por 32 votos», sin votación nominal: su voto individual no consta.
+> - **La «licencia» de junio de 1893 no fue una licencia larga.** El 23/6/1893 pidió permiso para retirarse de esa sesión: «tengo necesidad de retirarme». Según Villamayor, eran «motivos privados, poderosos, que requieren su inmediata presencia en su casa».
+> - **Proyectos de 1893:** Hermanas de los Pobres de Luján (19/5/1893), que pasó a la Primera de Hacienda, su propia comisión, sin despacho antes del cierre; y contadores públicos (14/7/1893).
+> - **Votación nominal del 28/4/1893:** en el desempate por la presidencia provisoria votó por **Carbonell**, que perdió 20 a 10 con Villamayor.
+> - **1894:** no integra la Cámara elegida bajo la intervención. Los 13 electos de la 1.ª sección son otros.
+> - El detalle está en la sección 10.
 
 ### Qué quedó PROBADO
 
@@ -117,6 +126,7 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
     - proyecto sobre **contadores públicos** (1893);
     - licencias en 1892 (seis sesiones) y en junio de 1893;
     - presente en la Asamblea del 1/5/1893.
+    - **Tomo de 1893 completo** (sección 10): presente el 25/7/1893; la licencia de junio fue para retirarse de la sesión del 23/6; Hermanas de los Pobres (19/5) y contadores (14/7) sin sanción; voto por Carbonell el 28/4/1893; no integra la Cámara de 1894.
     - **Ampliado con los tomos completos de 1891 y 1892** (sección 9): comisiones de Reglamento (1891) y Segunda de Legislación (1892), texto del proyecto Collado–Jordán, discurso de estreno del 25/8/1891, voto por Roque Sáenz Peña en la Asamblea del 23/3/1892, proyecto de impuestos sin multa (3/5/1892), debate de Justicia de Paz (5/8/1892) y licencia de diciembre de 1892.
 12. **Identidad con el escribano de Luján: PROBADO por convergencia** (ver Bloque A).
     - El Diario de Sesiones de 1891 transcribe la exposición del Concejo de Luján («Lujan, Julio 29 de 1891»): «se presentó á la casa municipal el Diputado Provincial señor Julio Jordan».
@@ -124,7 +134,8 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
     - En 1928, *Fray Mocho* llama al escribano de Quemú-Quemú «ex-diputado provincial y decano de los escribanos públicos del Territorio».
 
 ### Qué NO quedó probado
-- **El voto de cada ley y todo 1893.** Las comisiones de 1891 y 1892 ya están resueltas (sección 9). Las votaciones de leyes fueron casi siempre económicas, «se vota y resulta afirmativa», sin nombres, así que el voto individual en general no consta. El tomo de 1893 (`51E7AQAAMAAJ`) sigue sin leer completo.
+- **El voto de cada ley.** Las votaciones fueron casi siempre por signos, «se vota y resulta afirmativa», sin nombres, así que el voto individual en general no consta. Esto incluye la declaración del 25/7/1893.
+- **El 16/8/1893 no está en el Diario de Sesiones.** El tomo salta del 25/7/1893 al 20/4/1894. Para esa reunión la única fuente sigue siendo *La Prensa*.
 - **Frente delicado: la condena de 1894.**
   - *La Prensa* del 14/8/1894 trae un «fallo condenando á Julio Jordan á la pena de un año de [ilegible]…», en la causa por la perforación de cédulas del Banco Hipotecario. La sentencia la dictó el juez del crimen Alcorta.
   - El condenado es «el escribano del Banco Hipotecario Sr. Julio Jordan», el mismo cargo que el PE había concedido al escribano Julio Jordan en septiembre de 1891.
@@ -252,11 +263,18 @@ Elementos independientes que concurren:
 
 - Por el Senado firman Víctor del Carril (vicegobernador), Guillermo Doll y una vez Carlos Arias.
 - **Lectura:** Wikipedia (Sáenz 1891-92, Villamayor 1892-93, Llanos 1893-94) acierta a grandes rasgos. Pero las firmas alternan, seguramente entre presidente y vicepresidentes en ejercicio, y en 1893 firma Sáenz y preside Carbonell.
-- La planilla oficial de autoridades está en el Diario de Sesiones (elección del 30/4/1891 y de cada mayo). **PENDIENTE.**
+- La planilla oficial de autoridades está en el Diario de Sesiones (elección del 30/4/1891 y de cada mayo). **1891 y 1892: PENDIENTE de transcribir.** En 1892 Villamayor fue electo presidente el 28/4 (ver C5).
+- **1893, PROBADO** (DS 1893, 28/4/1893, p. 15 impresa / PDF p. 20):
+  - presidente provisorio: Villamayor, 20 votos contra 10 de Carbonell;
+  - presidente: **Julio Llanos**, con 45 votos;
+  - vicepresidente 1.º: **Nicasio B. Carbonell**, con 44;
+  - vicepresidente 2.º: **Facundo B. Quiroga**, con 45.
+
+  Explica por qué Carbonell presidió la sesión del 25/7/1893.
 - **Composición política:** por el pacto, **33 diputados situacionistas y 24 cívicos** entre los electos en 1891. El bloque mayoritario del Partido Provincial de enero y marzo de 1892 se ve en las firmas del Bloque C3.
 
 **C2. Comisiones.**
-- **1893: PROBADO.** DS 1893 ([51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ)), integración de comisiones de mayo de 1893: «Primera de Hacienda — Presidente Sr. Alejandro Calvo. Secretario Dr. Domingo De María. Vocal Sr. Julio Jordan. Sebastian Pizarro. Tomas B. Pita». Verificado en el fragmento del buscador.
+- **1893: PROBADO.** DS 1893 ([51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ)), integración de comisiones de mayo de 1893: «Primera de Hacienda — Presidente Sr. Alejandro Calvo. Secretario Dr. Domingo De María. Vocal Sr. Julio Jordan. Sebastian Pizarro. Tomas B. Pita». Verificado en el fragmento del buscador y ahora en el tomo completo: la nómina se leyó el **5/5/1893** (p. 21 impresa / PDF p. 26; Jordán aparece primero) y se repitió con los cargos el 19/5/1893 (PDF p. 38).
 - **1891: PROBADO. Comisión de Reglamento.** DS 1891, sexta sesión ordinaria del 22/5/1891, p. 96 impresa (PDF p. 103). Tras la reforma del reglamento se dio cuenta de «la organizacion definitiva de las Comisiones». La de Reglamento la integran «Delfor del Valle, Máximo Portela, Eduardo Arana, Ireneo Collado y Julio Jordan». Jordan estaba ausente con aviso ese día (PDF p. 101).
 - **1892: PROBADO. Comisión Segunda de Legislación.** DS 1892, tercera sesión ordinaria del 10/5/1892, p. 22 impresa (PDF p. 29): «Eduardo Saenz, Horacio Calderón, Julio Jordan, Agustín Battilana, Leopoldo R. Casal».
   - Es la comisión que en 1891 había despachado su propio proyecto de escribanos, con Muzlera, Calderón, Ugalde y Basavilbaso.
@@ -284,9 +302,20 @@ Elementos independientes que concurren:
   - **30/12/1891, PROBADO. Pedido de sesiones extraordinarias.** Firma con otros senadores y diputados el pedido al presidente, «haciendo uso de la facultad que les confiere el artículo 81 de la Constitucion», para tratar el proyecto que prorroga «el plazo fijado en los artículos 11 y 18 de la Ley de Julio del corriente año sobre el Banco Hipotecario». Tercera sesión extraordinaria, p. 923 impresa (PDF p. 932). Firmas: «…Cutiellos - Pizarro - Jordan - Lacasa - Monsalve».
   - **3/5/1892, PROBADO. Impuestos sin multa.** Primera sesión ordinaria, presidida por Villamayor, pp. 13-15 impresas (PDF pp. 20-22). Sumario: proyecto «firmado tambien por varios y fundado por el señor Diputado Jordan para cobrar sin multa hasta fines del corriente mes los impuestos de Contribucion Directa y Patentes». Se rechazó tratarlo sobre tablas y pasó a comisión.
     - Jordan: «Hace un momento, cambiando ideas en antesalas, con algunos señores Diputados, indiqué la conveniencia de presentar el proyecto…».
-  - **1893, Hermanas de los Pobres, PROBADO.** Proyecto para acordar a la sociedad «Hermanas de los Pobres» de la ciudad de Luján «la suma de 10.000 pesos para la construccion de un hospital». Firmantes según el asistente: Jordan, Narciso Agüero, Luis Lacasa, José V. Martínez y Cornelio E. Romero (DS 1893, [51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ)). Resultado: PENDIENTE.
+  - **1893, Hermanas de los Pobres, PROBADO.** Proyecto para acordar a la sociedad «Hermanas de los Pobres» de la ciudad de Luján «la suma de 10.000 pesos para la construccion de un hospital». Firmantes, verificados en el tomo completo: Jordan, Narciso Agüero, Luis Lacasa, José V. Martínez y Cornelio E. Romero (DS 1893, [51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ)).
+    - **Tomo completo:** se presentó y fundó el **19/5/1893**, quinta sesión ordinaria, pp. 31-32 impresas (PDF pp. 36-37).
+      - Art. 1: «diez mil pesos moneda nacional, con destino á la construccion de un hospital», pagaderos en cuotas mensuales de dos mil pesos.
+      - Firmas: «Julio Jordan-Narciso Agüero-Luis Lacasa-José V. Martinez-Cornelio E. Romero».
+    - **El discurso:** «Lujan, declarado recientemente Ciudad por decreto del P. E., es una de las poblaciones mas importantes del Oeste de la Provincia. A un núcleo de casi 20.000 almas…». Cuenta que la sociedad es persona jurídica y «dueña… de una manzana de tierra que le ha sido donada expresamente para que construya allí un hos[pital]».
+    - **Destino:** pasó a la Comisión Primera de Hacienda, la suya.
+    - **Resultado: sin despacho.** No vuelve a aparecer en el tomo antes del 25/7/1893. Murió con el cierre de la Legislatura.
+    - **Ojo:** la manzana ya estaba donada en 1893. No encaja con «En 1896, don Julio Jordán donó una manzana» (Udaondo, abajo). O la donación de 1893 era de otro, o Udaondo fecha mal: a cotejar.
     - *Frente nuevo*: Udaondo, *Reseña histórica de la villa de Luján* (1939, [pLUJAQAAIAAJ](https://books.google.com/books?id=pLUJAQAAIAAJ), sin vista) dice: «En 1896, don Julio Jordán donó una manzana para edificar el hospital» de las Hermanas de los Pobres.
-  - **1893, contadores públicos, PROBADO según el asistente.** «Proyecto de los señores Jordan, Lacasa y otros sobre los contadores públicos» (DS 1893). No lo cotejé.
+  - **1893, contadores públicos, PROBADO** (cotejado en el tomo completo). Décima tercera sesión ordinaria del **14/7/1893**, pp. 179-180 impresas (PDF pp. 193-195). Sumario: «El señor diputado Jordan funda un proyecto determinando las funciones de los contadores públicos».
+    - Se apoya en el art. 3468 del Código Civil: las cuentas particionarias deben recaer en peritos, pero «son frecuentes los casos en que las cuentas particionarias son hechas por personas que no tienen título suficiente».
+    - Exige que los contadores tengan domicilio real en la provincia.
+    - Pasó a comisión («Apoyado»). No hay despacho antes del cierre.
+    - **Observación, sin juicio:** en el mismo discurso elogia las leyes «que impiden la acumulacion de empleos, que establecen la incompatibilidad de unas funciones con otras». Lo decía siendo a la vez diputado y escribano del Banco Hipotecario por concesión del PE (F4).
 - **Observación:** firma una y otra vez con **Luis Lacasa**, Agüero, Martínez y Romero, sus compañeros de la 1.ª sección.
 
 **C4. Intervenciones en el recinto.**
@@ -330,15 +359,24 @@ Elementos independientes que concurren:
   - **7/10/1892.** Séptima sesión de prórroga, p. 361 impresa (PDF p. 368): «Por respeto à la H. Cámara, hago mocion para que se levante la [sesión]».
   - **8/11/1892.** Primera sesión extraordinaria, p. 446 impresa (PDF p. 451). Propone cambiar el día de una sesión especial («podria ser el jueves porque el viernes es fiesta»). El ministro de Obras Públicas acepta la modificación.
 
-**C5. Votaciones nominales. 1891-1892: PROBADO; 1893: PENDIENTE.**
+- **1893 (tomo completo). PROBADO.**
+  - **16/5/1893.** Muere el senador Francisco Ramos Mejía. Hurtado mociona levantar la sesión; Jordan propone «que la Cámara se ponga de pié en señal de condolencia; que no levante la sesion». Se vota primero la de Hurtado, que se aprueba (PDF p. 33).
+  - **19/5/1893.** Funda el proyecto de las Hermanas de los Pobres (C3).
+  - **20/6/1893.** Debate de la ley de Justicia de Paz, p. 87 impresa (PDF p. 102). Se aprueba por 20 votos la moción de Sáenz de discutirla por capítulos. Lacasa pide que conste su voto en contra y Jordan agrega: «Pido igualmente que se haga constar tambien en contra, el mio». Por el orden del acta, la constancia se refiere a esa moción: HIPÓTESIS FUERTE.
+  - **23/6/1893.** Pide permiso para retirarse de la sesión (C6).
+  - **14/7/1893.** Funda el proyecto de contadores públicos (C3).
+
+**C5. Votaciones nominales. 1891-1893: PROBADO** (en los tres tomos completos).
 - En la Cámara casi todo se votaba por signos, «se vota y resulta afirmativa», sin nombres. En los dos tomos hay muy pocas votaciones nominales. Estas son las que nombran a Jordan o lo dejan afuera:
 
 | Fecha | Asunto | Voto de Jordan | Resultado | Fuente |
 |---|---|---|---|---|
 | 7/7/1891 | Minuta de comunicación del diputado Lamela tras la interpelación al ministro de Gobierno por abusos policiales. La Cámara se daba por satisfecha con las explicaciones; Llanos la llamó un «voto de aliento al Poder Ejecutivo» | **Afirmativa**, con la mayoría oficialista (Agüero, Muzlera, Llanos, Carbonell, Márquez, Villamayor…). En contra: Niño, Calderón, Botet, Obligado, Del Valle, Acevedo y otros | Sancionada, 39 contra 20 | DS 1891, pp. 291-292 impresas (PDF pp. 298-299) |
 | Noviembre de 1891 | Impuesto mobiliario, en general | **No figura** en ninguna de las dos listas: ausente | 26 contra 16 | DS 1891, PDF p. 889 |
-| 28/4/1892 | Elección de presidente de la Cámara | **Por Casimiro Villamayor (h.)**, que resultó electo | Villamayor electo; Eliseo Acevedo, candidato de la minoría | DS 1892, segunda sesión preparatoria (PDF p. 14) |
 | **23/3/1892** | **Asamblea Legislativa: elección de senador nacional en reemplazo de Dardo Rocha** | **Por Roque Sáenz Peña** | Roque Sáenz Peña, 51 votos; Mitre 8; José María Gutiérrez 4; Quintana 3; Lastra 1; del Valle 1; Rocha 1 | DS 1891, segunda sesión de Asamblea (PDF p. 995) |
+| 28/4/1892 | Elección de presidente de la Cámara | **Por Casimiro Villamayor (h.)**, que resultó electo | Villamayor electo; Eliseo Acevedo, candidato de la minoría | DS 1892, segunda sesión preparatoria (PDF p. 14) |
+| 28/4/1893 | Presidente provisorio de la Cámara | 1.ª vuelta: **por Romero**. Desempate: **por Carbonell**, igual que Lacasa, Pita, Ferrando, Muzlera y Basavilbaso | Villamayor, 20 votos; Carbonell, 10 | DS 1893, pp. 14-15 impresas (PDF pp. 18-20) |
+| 25/7/1893 | Declaración contra el decreto nacional del 20/7 que intervenía el Banco de la Provincia | **No consta**: votación por signos. Estaba presente al abrir | «afirmativa de 32 votos» | DS 1893, p. 213 impresa (PDF p. 228) |
 
 - **Sobre la fecha de la Asamblea.** La cabecera impresa dice «23 DE MARZO DE 1891». Es una errata, y la fecha real es 1892, por tres razones:
   - el acta está encuadernada después de la sesión del 15/2/1892;
@@ -352,7 +390,16 @@ Elementos independientes que concurren:
 - **Licencias, PROBADO.**
   - 1892: «Se concede licencia á los señores diputados Julio Jordan y Angel Leanes para faltar el primero á seis sesiones y á diez el segundo» (DS 1892, [2lA7AQAAMAAJ](https://books.google.com/books?id=2lA7AQAAMAAJ)).
   - Junio de 1893 (p. 107 según el asistente): «Retirado el señor Diputado Jordan ¿cuántos quedan? SR. PRESIDENTE—Cuarenta y un señores Diputados. Se va á votar si se acuerda la licencia pedida por el señor Diputado Jordan. —Así se hace, y resulta afirmativa» (DS 1893).
-  - Duración y motivo de la licencia de 1893: PENDIENTE. Es clave para saber si estuvo el 25/7. Falta el tomo de 1893 completo.
+  - **Resuelto con el tomo completo: fue un permiso para retirarse de esa sesión, no una licencia larga.** Sesión del 23/6/1893, pp. 105-107 impresas (PDF pp. 120-122), durante el debate de la ley de Justicia de Paz.
+    - Niño pide retirarse por indispuesto. Jordan: «Yo tambien pido licencia: tengo necesidad de retirarme». Lacasa alega enfermos en su casa. Ugalde anuncia que votará contra todas las licencias.
+    - Las licencias se votan y aprueban. Más adelante, Villamayor: «El señor Diputado Jordan… me ha dado los motivos que tuvo para solicitar licencia para ausentarse, motivos privados, poderosos, que requieren su inmediata presencia en su casa». Pide reconsiderar la votación, que se vuelve a aprobar.
+    - Por qué se votó dos veces no está claro en el texto: puede que la primera aprobación no se hubiera computado. Lo importante es que **la duración era el resto de esa sesión**.
+    - **Consecuencia:** el dato ya no sirve para suponer una ausencia en julio. De hecho estuvo presente el 11/7, el 14/7, el 21/7 y el **25/7/1893**.
+- **Asistencia de 1893, PROBADO** (listas de presentes y ausentes de las 20 sesiones del 25/4 al 25/7/1893):
+  - **Presente en 16:** 25/4, 28/4, 1/5, 9/5, 12/5, 16/5, 19/5, 30/5, 6/6, 16/6, 20/6, 23/6, 11/7, 14/7, 21/7 y **25/7**.
+  - **Ausente sin aviso en 3:** 5/5, 23/5 y 2/6.
+  - **Ausente con aviso en 1:** 4/7.
+  - Estar en la lista de presentes es estar al abrir la sesión, no hasta el final.
 - **Tomos completos de 1891 y 1892. PROBADO.**
   - **Licencia de diciembre de 1892.** Tercera sesión extraordinaria del 2/12/1892, presidida por Llanos (PDF p. 478). Se le concede faltar a seis sesiones, como dice la frase ya citada.
     - Su nota dice: «Teniendo necesidad de ausentarme de esta capital», pide licencia «durante un mes». El OCR lee la firma «Julho Jordan».
@@ -437,7 +484,15 @@ Elementos independientes que concurren:
   - Asistencia según el OCR: «80 diputados en la casa y 39 en el recinto», declarada por el presidente Carbonell. La primera cifra es dudosa. Habló Serantes.
   - Subtítulo: «Excitacion á la representación del Congreso».
   - Fuente: *La Prensa*, 26/7/1893.
-- **PROBADO como crónica:** después del 25/7 no hubo sesión válida.
+  - **Diario de Sesiones** (DS 1893, décima quinta sesión ordinaria del 25/7/1893, pp. 201-213 impresas / PDF pp. 216-228):
+    - presidencia de Carbonell; abre «con asistencia de cincuenta y dos señores Diputados»;
+    - sumario: «Discusion y aprobacion de un proyecto de declaracion, con motivo del decreto del Poder Ejecutivo Nacional, interviniendo al Banco de la Provincia»;
+    - Serantes propone excitar a los representantes en el Congreso a defender la autonomía o renunciar;
+    - se vota la declaración de Sáenz y otros. Considera «inconstitucional y atentatorio á los privilegios y derechos de la Provincia de Buenos Aires, el decreto de fecha 20 del corriente interviniendo el Banco de la Provincia», y vería con agrado que los representantes en el Congreso «defendiera[n] la autonomía de este Estado»;
+    - resultado: «afirmativa de 32 votos». Se levanta la sesión a las 4 y 40 p. m.
+  - **Precisión:** la «minuta contra los decretos del PEN» de la crónica era, concretamente, contra el **decreto del 20/7/1893 que intervino el Banco de la Provincia**.
+  - Es la **última sesión del tomo**: el siguiente acta es del 20/4/1894.
+- **PROBADO como crónica:** después del 25/7 no hubo sesión válida. El DS lo confirma: no registra ninguna reunión entre el 25/7/1893 y el 20/4/1894.
   - El 9/8 la Legislatura citada no se reunió: «la legislatura ni pensó en reunirse» (*La Prensa*, 10/8/1893).
   - El 16/8 la reunión fue impedida por el ejército (ver E3).
   - El 28/8 los decretos de Olivera declararon «tácitamente la caducidad de los poderes legislativo, ejecutivo y judicial» (*La Prensa*, 29/8/1893).
@@ -445,7 +500,9 @@ Elementos independientes que concurren:
 - **Texto exacto del acto:** los decretos de Olivera del 28/8/1893 en el *Registro Oficial* de 1893. **PENDIENTE.**
 
 **E3. Última sesión a la que asistió.**
-- **25/7/1893:** su asistencia es **PENDIENTE**. La lista de asistentes es ilegible en el OCR.
+- **25/7/1893: PRESENTE, PROBADO.** Figura en la columna de presentes del Diario de Sesiones, entre «HURTADO» y «JUSTO» (PDF p. 216, p. 201 impresa). No figura entre los ausentes con aviso (Frías, Monsalve, Ortiz de Rozas), los ausentes sin aviso ni los que tenían licencia (Pereyra, Márquez).
+  - Su voto en la declaración no consta, porque se votó por signos y sin nombres.
+  - Corrige el PENDIENTE anterior, que se debía a que el OCR de *La Prensa* no dejaba leer la lista.
 - **16/8/1893, PROBADO como crónica; cotejar el nombre.**
   - Un oficial comunicó a los presidentes del Senado y de Diputados, por orden del interventor transmitida al general Bosch, que «estaba prohibido celebrar sesion».
   - Los diputados se reunieron en el recinto. Sáenz pidió que constara en acta que la Cámara abandonaba el recinto «donde había sido traida por la voluntad del pueblo de la Provincia, cediendo á la intimacion del ejército de línea de la nacion, creado para sostener la Constitucion y las leyes y no para violarlas».
@@ -468,6 +525,10 @@ Elementos independientes que concurren:
   - Presidentes honorarios aclamados: Carlos Pellegrini y Santiago Luro.
   - Para el manifiesto fundacional de la Unión Provincial (Buenos Aires, 14/9/1893), ver *La Prensa*, 15/9/1893.
 - Que fuera **candidato en 1894: PENDIENTE (cero en web)**.
+- **No integró la Cámara de 1894: PROBADO.** El tomo de 1893 sigue con la Legislatura elegida bajo la intervención («Asamblea de Diputados electos», abril de 1894).
+  - Los electos por la 1.ª sección, por decreto del 23/4/1894, son: Matías Mackinlay Zapiola, Joaquín Castellanos, Carlos M. Reyna, Juan M. Videla, Luis Agote, Domingo Fernández, Salvador Curutchet, Martín F. Castilla, José M. Lozano Plomer, Ceferino M. Araujo, Ventura G. Coll, Sebastián Pizarro y Gregorio de Laferrère (PDF p. 255).
+  - Entre el 20/4/1894 y el final del tomo no hay **ningún** Jordán diputado. La única aparición de la cadena es una metáfora, «el Jordan que purifique á los partidos políticos» (10/10/1894).
+  - No revisé qué otros diputados de 1891-1893 siguieron en 1894.
 - **Juan R. Jordan**, comandante militar del Pilar, fue designado por el delegado de la intervención, Carlos Basavilbaso (*La Prensa* 27/8, 24/9 y 9/10/1893); el 4/10/1893 licenció a la guardia nacional. **Es otra persona.** Su parentesco con Julio es un frente nuevo.
 
 ### Bloque F — Vida paralela, 1891-1893
@@ -551,14 +612,18 @@ Elementos independientes que concurren:
 | 2/12/1892 | Licencia para faltar a seis sesiones; su nota pide «un mes» por tener que ausentarse de la capital | DS 1892, PDF p. 478 | PROBADO |
 | 1/11/1892 | «Telegrama de Adulación» a Costa (dato previo) | *El Tribuno* 1/11/1892 | Del proyecto (HIPÓTESIS FUERTE) |
 | 1/5/1893 | Presente en la Asamblea de apertura del período XL | DS Senado 1893 | PROBADO (según el asistente) |
-| 9/5/1893 c. | Vocal de la comisión Primera de Hacienda | DS 1893 | PROBADO |
-| 1893 | Proyectos sobre las Hermanas de los Pobres de Luján y sobre contadores públicos | DS 1893 | PROBADO |
+| 28/4/1893 | Votación nominal de presidente provisorio: vota por Romero y, en el desempate, por Carbonell (pierde 20 a 10 con Villamayor). Mesa: Llanos, Carbonell, Quiroga | DS 1893, pp. 14-15 | PROBADO |
+| 5/5/1893 | Vocal de la comisión Primera de Hacienda (nómina leída ese día; con cargos el 19/5) | DS 1893, p. 21 | PROBADO |
+| 16/5/1893 | Propone ponerse de pie, sin levantar la sesión, por la muerte del senador Ramos Mejía | DS 1893, PDF p. 33 | PROBADO |
+| 19/5/1893 | Funda el proyecto de 10.000 pesos para el hospital de las Hermanas de los Pobres de Luján; pasa a Primera de Hacienda | DS 1893, pp. 31-32 | PROBADO |
+| 20/6/1893 | Pide que conste su voto en contra de discutir por capítulos la ley de Justicia de Paz | DS 1893, p. 87 | PROBADO (alcance: HIPÓTESIS FUERTE) |
+| 23/6/1893 | Permiso para retirarse de la sesión por «motivos privados, poderosos» (no es una licencia larga) | DS 1893, pp. 105-107 | PROBADO |
+| 14/7/1893 | Funda el proyecto sobre contadores públicos | DS 1893, pp. 179-180 | PROBADO |
 | 29/5/1893 | Última ley sancionada antes de la caída (2495) | Leyes PBA | PROBADO |
-| junio de 1893 | Licencia votada («Retirado el señor Diputado Jordan…») | DS 1893, p. 107 | PROBADO |
 | 8/7/1893 | Decreto nacional de desarme de las fuerzas de Buenos Aires | *Colección leyes y decretos militares* t. 3, n.º 2537 | PROBADO |
 | 23/7/1893 | Decreto de Costa e Irigoyen: «El escribano Jordan dará cuenta…» de las escrituras de solares donados | *La Prensa* 23/7/1893 | PROBADO el texto; identidad HIPÓTESIS |
 | 24/7/1893 | El Senado provincial no se reúne por obstrucción | *La Prensa* 25/7/1893 | PROBADO (crónica) |
-| **25/7/1893** | **Última sesión regular de Diputados**: minuta contra los decretos del PEN; renuncia de Irigoyen a Hacienda | *La Prensa* 26/7/1893 | PROBADO |
+| **25/7/1893** | **Última sesión regular de Diputados**: declaración contra el decreto nacional del 20/7 que intervino el Banco de la Provincia (32 votos); renuncia de Irigoyen a Hacienda. **Jordan, presente** | *La Prensa* 26/7/1893; DS 1893, pp. 201-213 | PROBADO |
 | 29-30/7/1893 | Estalla la revolución radical en la provincia | Telegrama de Costa del 30/7 (*Oratoria argentina* IV, según el asistente; página a verificar) | PROBADO (hecho público) |
 | 5/8/1893 | Renuncia de Costa ante la Asamblea General | *Oratoria argentina* IV (según el asistente; página a verificar) | PROBADO (hecho público) |
 | 7/8/1893 | Juan Carlos Belgrano, gobernador provisorio radical | *La Prensa* 8/8/1893 | PROBADO |
@@ -573,6 +638,7 @@ Elementos independientes que concurren:
 | 24/11/1893 | Resolución de López que menciona al «escribano Julio Jordan» (Banco Hipotecario) | *La Prensa* 25/11/1893 | PROBADO el texto |
 | 10/12/1893 | Pilar: comité local de la Unión Provincial; delegados Julio Jordan y Vicente A. Merlo | *La Prensa* 11/12/1893 | PROBADO |
 | 3/8 y 14/8/1894 | Causa y fallo contra el «escribano del Banco Hipotecario Sr. Julio Jordan» (perforación de cédulas) | *La Prensa* 3/8 y 14/8/1894 | PROBADO el texto; identidad HIPÓTESIS FUERTE |
+| 23/4/1894 | Decreto que aprueba la elección de la 1.ª sección: Jordan no está entre los 13 electos | DS 1893 (Legislatura de 1894), PDF p. 255 | PROBADO |
 | 23/5/1894 | Fin de la intervención | Asistente, sobre *Intervenciones…* (1904) y el *Boletín Oficial* del 24/5/1894 | HIPÓTESIS FUERTE (fecha a verificar) |
 
 ---
@@ -686,13 +752,13 @@ Elementos independientes que concurren:
 
 | Comisión | Fecha de designación | Compañeros | Fuente | Estatus |
 |---|---|---|---|---|
-| Primera de Hacienda (vocal) | Mayo de 1893 | Alejandro Calvo (presidente), Domingo De María (secretario), Sebastián Pizarro, Tomás B. Pita | DS 1893, [51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ) | PROBADO |
+| Primera de Hacienda (vocal) | 5/5/1893 (con cargos, 19/5/1893) | Alejandro Calvo (presidente), Domingo De María (secretario), Sebastián Pizarro, Tomás B. Pita | DS 1893, [51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ) | PROBADO |
 | Reglamento | 22/5/1891 | Delfor del Valle, Máximo Portela, Eduardo Arana, Ireneo Collado | DS 1891, p. 96 impresa (PDF p. 103) | PROBADO |
 | Segunda de Legislación | 10/5/1892 | Eduardo Sáenz, Horacio Calderón, Agustín Battilana, Leopoldo R. Casal | DS 1892, p. 22 impresa (PDF p. 29) | PROBADO |
 
 - **Confirmado:** en 1891 Jordan **no** integraba la Comisión 2.ª de Legislación, que firmaron Muzlera, Calderón, Ugalde y Basavilbaso. Por eso defendió su proyecto **contra** el despacho.
 - En 1892 entró a esa misma comisión. En 1893 pasó a la Primera de Hacienda.
-- Con el tomo de 1893 completo habrá que ver si integró alguna otra.
+- El tomo de 1893 completo confirma que no integró ninguna otra comisión en 1893.
 
 ---
 
@@ -738,6 +804,12 @@ Sin acceso a los borradores, las formulo contra lo que trae el encargo.
     - por Roque Sáenz Peña (23/3/1892).
 
     El capítulo puede decir que Julio votaba con la mayoría del Partido Provincial.
+21. **CORRECCIÓN — La «licencia de junio de 1893».** Este informe decía que su duración era «clave para saber si estuvo el 25/7». Era un permiso para retirarse de la sesión del 23/6/1893, por motivos privados urgentes. No implica ninguna ausencia posterior.
+22. **CORRECCIÓN — Asistencia del 25/7/1893: de PENDIENTE a PROBADO.** Estuvo presente en la última sesión. El capítulo puede decir que estuvo en la última sesión regular de la Cámara, el 25/7, y en la reunión impedida del 16/8.
+23. **PRECISIÓN — Qué se votó el 25/7/1893.** Fue una declaración contra el decreto del Poder Ejecutivo Nacional del 20/7/1893 **que intervino el Banco de la Provincia**, no contra «los decretos del PEN» en general. Se aprobó por 32 votos, sin votación nominal: no se puede decir cómo votó Julio.
+24. **PRECISIÓN — Matiz en la línea de voto de 1893.** En la presidencia provisoria del 28/4/1893 votó por Carbonell contra Villamayor, en minoría con Lacasa, Pita, Muzlera y otros. En 1892 había votado por Villamayor. Sigue siendo del Partido Provincial, pero en 1893 no siempre votaba con el grupo de Villamayor.
+25. **AGREGADO — Sin reelección en 1894.** No integra la Cámara elegida bajo la intervención (abril de 1894). Su vida parlamentaria terminó con la Legislatura de 1893.
+26. **ALERTA — Hospital de Luján.** En 1893 la sociedad Hermanas de los Pobres ya era «dueña… de una manzana de tierra que le ha sido donada», según el propio Jordan. El dato de Udaondo, «en 1896, don Julio Jordán donó una manzana», hay que cotejarlo antes de usarlo.
 
 ---
 
@@ -881,6 +953,39 @@ Tras la habilitación de red se probaron los cinco sitios pendientes.
 
 ---
 
+## 10. Cuarta pasada (19/12/2026, noche): Diario de Sesiones de 1893 completo
+
+**Material.** «Diario_de_Sesiones (3).pdf» de la carpeta de Drive (id `1lSMvnnR…`, 162 MB, 1.663 pp.), escaneo de Google Books `51E7AQAAMAAJ`. El tomo trae dos Legislaturas:
+- PDF pp. 1-248: **período XL**, del 25/4/1893 al 25/7/1893, en 20 sesiones. Es todo lo que sesionó la Cámara de 1893.
+- PDF pp. 249-1663: **Legislatura de 1894**, elegida bajo la intervención, desde la primera sesión preparatoria del 20/4/1894.
+
+**Método.** El mismo de la sección 9:
+- `pdftotext` crudo y `-layout`;
+- índice de `Jord[aáà]n`: 40 apariciones, 39 en 1893 y 1 en 1894;
+- fecha de cada página por su cabecera;
+- relectura de cada cita en la página.
+
+**Resultado:**
+
+| Tema | Hallazgo | Dónde (impresa / PDF) | Estatus |
+|---|---|---|---|
+| Asistencia al cierre | **Presente el 25/7/1893** | p. 201 / 216 | PROBADO |
+| Qué se votó el 25/7 | Declaración contra el decreto nacional del 20/7 que intervino el Banco de la Provincia; «afirmativa de 32 votos» | pp. 201-213 / 216-228 | PROBADO |
+| Licencia de junio | Permiso para retirarse de la sesión del 23/6/1893, por «motivos privados, poderosos» | pp. 105-107 / 120-122 | PROBADO |
+| Asistencia de 1893 | Presente en 16 de 20 sesiones; 3 ausencias sin aviso (5/5, 23/5, 2/6) y 1 con aviso (4/7) | Listas de cada sesión | PROBADO |
+| Mesa de 1893 | Llanos presidente, Carbonell vicepresidente 1.º, Quiroga vicepresidente 2.º (28/4/1893) | p. 15 / 20 | PROBADO |
+| Votación nominal | Presidente provisorio, 28/4/1893: por Romero; en el desempate, por Carbonell | pp. 14-15 / 18-20 | PROBADO |
+| Comisión | Primera de Hacienda (5/5 y 19/5/1893) | p. 21 / 26; PDF p. 38 | PROBADO |
+| Proyecto propio | Hermanas de los Pobres de Luján, 10.000 pesos (19/5/1893); sin despacho | pp. 31-32 / 36-37 | PROBADO |
+| Proyecto propio | Contadores públicos (14/7/1893); sin despacho | pp. 179-180 / 193-195 | PROBADO |
+| Intervenciones | Condolencia por Ramos Mejía (16/5); constancia de voto sobre la ley de Justicia de Paz (20/6) | PDF pp. 33, 102 | PROBADO |
+| 16/8/1893 | No figura en el DS: el tomo salta al 20/4/1894 | — | Negativo |
+| 1894 | No está entre los 13 electos de la 1.ª sección ni en ninguna lista de la Cámara de 1894 | PDF p. 255 y siguientes | PROBADO (negativo) |
+
+**Extractos:** `fuentes/ds_diputados/DS1893_*.txt` (14 archivos) e `indice_menciones_Jordan_DS1893.txt`.
+
+---
+
 ## Anexo A — Resultados negativos y bloqueos
 
 ### A.1 Tabla de resultados negativos
@@ -909,7 +1014,11 @@ Tras la habilitación de red se probaron los cinco sitios pendientes.
 | DS Diputados PBA 1891, completo (1.029 pp.) | `Nolasco`, `escribanía del Banco Hipotecario`, `escribano del Banco`, `incompatib` | 1891-92 | 0 sobre la escribanía de Jordan en el Banco Hipotecario |
 | DS Diputados PBA 1891 y 1892, completos | `votacion nominal` / `verifica la votacion nominal` | 1891-93 | Solo 4 votaciones nominales pertinentes (C5). En la del impuesto mobiliario de noviembre de 1891 Jordan no figura en ninguna lista |
 | DS Diputados PBA 1891 y 1892 | `Jord[aá]n` (otros Jordán) | 1891-93 | Ningún otro Jordán diputado. Solo «Juan M. Jordan» en la lista de pensiones de 1891 |
-| Carpeta de Drive «Diputados PBA» | DS 1893 | 1893 | No está. Los dos PDF de 1892 son el mismo tomo |
+| Carpeta de Drive «Diputados PBA» | DS 1893 | 1893 | En la primera revisión no estaba; apareció después como «Diario_de_Sesiones (3).pdf». Los dos PDF de 1892 son el mismo tomo |
+| DS Diputados PBA 1893-1894, completo (1.663 pp.) | `Jord[aáà]n` en la Legislatura de 1894 (PDF pp. 249-1663) | 1894 | 0 diputados Jordán. Solo la metáfora «el Jordan que purifique…» (10/10/1894) |
+| DS Diputados PBA 1893 | Sesiones posteriores al 25/7/1893 | 1893 | 0: no hay acta del 16/8/1893 ni de ninguna otra reunión hasta el 20/4/1894 |
+| DS Diputados PBA 1893 | Despacho o sanción de los proyectos de las Hermanas de los Pobres y de los contadores | 1893 | 0: no vuelven a aparecer después de presentados |
+| DS Diputados PBA 1893 | Votación nominal de la declaración del 25/7/1893 | 1893 | No hubo: «afirmativa de 32 votos» |
 
 ### A.2 Repositorios bloqueados
 
@@ -931,7 +1040,7 @@ No cuentan como cero: hay que reintentarlos desde otra red o en persona.
 ## Anexo B — Próximos pasos, por prioridad
 
 ### Primero: web desde la PC del proyecto
-0. **Bajar en PDF los tomos de Google Books**, con un navegador común: hay que pasar un captcha. **Hecho para 1891 y 1892** (sección 9). **Falta el de 1893, [51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ): es ahora la prioridad número uno.** Con él se resuelven la licencia de junio de 1893, la sesión del 25/7/1893, las Hermanas de los Pobres y los contadores.
+0. **Bajar en PDF los tomos de Google Books**, con un navegador común: hay que pasar un captcha. **Hecho para 1891 y 1892** (sección 9). **Hecho también para 1893** (sección 10). Quedan los dos tomos del Senado, si hiciera falta.
    - Diputados: [C1E7AQAAMAAJ](https://books.google.com/books?id=C1E7AQAAMAAJ) (1891), [2lA7AQAAMAAJ](https://books.google.com/books?id=2lA7AQAAMAAJ) y [2oQ_AQAAMAAJ](https://books.google.com/books?id=2oQ_AQAAMAAJ) (1892), [51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ) (1893).
    - Senado: [Ul4lAQAAIAAJ](https://books.google.com/books?id=Ul4lAQAAIAAJ) y [314lAQAAIAAJ](https://books.google.com/books?id=314lAQAAIAAJ).
    - Registro Oficial: [xk0oAQAAMAAJ](https://books.google.com/books?id=xk0oAQAAMAAJ) (1891), [2FMoAQAAMAAJ](https://books.google.com/books?id=2FMoAQAAMAAJ) (1892) y [T1UoAQAAMAAJ](https://books.google.com/books?id=T1UoAQAAMAAJ) (1893).
@@ -952,7 +1061,7 @@ No cuentan como cero: hay que reintentarlos desde otra red o en persona.
    - Diario de Sesiones de la sesión del 28/4/1891 (dictamen de la Comisión de Poderes: los 13 electos de la 1.ª sección) y del 30/4/1891 (juramento y autoridades).
    - Sesión de integración de comisiones de mayo de 1891, 1892 y 1893.
    - ~~Sesiones del 4/8/1891, del 25/8/1891 y de septiembre de 1891~~: ya resueltas con el tomo de Google Books (sección 9). Se pueden sacar del pedido.
-   - Sesión del **25/7/1893** (minuta, asistencia y votación).
+   - ~~Sesión del 25/7/1893~~: resuelta con el tomo de Google Books (sección 10).
    - Acta o constancia de la reunión del **16/8/1893**.
    - Índice de oradores y de proyectos de 1891-1893, si existe.
 2. **Biblioteca del Senado PBA** (refbiblio@senado-ba.gov.ar): de qué fuente sacan «cese 25/7/1893 por intervención». ¿Ficha interna, Diario de Sesiones o compilación? Eso confirma o descarta la lectura de E2.
@@ -1013,6 +1122,7 @@ No cuentan como cero: hay que reintentarlos desde otra red o en persona.
 | Julio A. Costa, *Hojas de mi diario* | 1929 | https://archive.org/details/hojasdemidiariod00cost | Memoria tardía del rechazo de la intervención el 30/7 |
 | *Diario de Sesiones de la Cámara de Diputados de la Provincia de Buenos Aires*, 1891 (período XXXVIII) | 24/4/1891-15/2/1892 y Asamblea del 23/3/1892 | Google Books [C1E7AQAAMAAJ](https://books.google.com/books?id=C1E7AQAAMAAJ); PDF en el Drive del Capitán | Ver sección 9; extractos en `fuentes/ds_diputados/` |
 | *Diario de Sesiones de la Cámara de Diputados de la Provincia de Buenos Aires*, 1892 (período XXXIX) | 20/4/1892-31/1/1893 | Google Books [2lA7AQAAMAAJ](https://books.google.com/books?id=2lA7AQAAMAAJ) / [2oQ_AQAAMAAJ](https://books.google.com/books?id=2oQ_AQAAMAAJ); PDF en el Drive del Capitán | Ver sección 9 |
+| *Diario de Sesiones de la Cámara de Diputados de la Provincia de Buenos Aires*, 1893 (período XL) y 1894 | 25/4/1893-25/7/1893; Legislatura de 1894 desde el 20/4/1894 | Google Books [51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ); PDF en el Drive del Capitán | Ver sección 10 |
 | *Adhesiones á la venta de los ferro-carriles de la provincia* | La Plata, 1889 | https://archive.org/details/adhesioneslave00gonn | «Julio Jordán» firmando desde Luján a favor de Paz (fuera de período; HIPÓTESIS FUERTE) |
 
 ### Bibliografía secundaria consultada
@@ -1020,7 +1130,7 @@ No cuentan como cero: hay que reintentarlos desde otra red o en persona.
 - Barba, F. E., «Una constante en la política bonaerense: fraudes y componendas (1890-1906)», *Anuario IHA* 4 (2004), https://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.3246/pr.3246.pdf
 
 ### Huecos abiertos
-- Diario de Sesiones de Diputados 1893 completo. 1891 y 1892 ya están leídos.
+- Diario de Sesiones de Diputados: los tres tomos, 1891-1893, ya están leídos. Falta cotejar las citas largas con la imagen.
 - *Registro Oficial* 1891 y 1893.
 - Prensa de La Plata (*El Tribuno*, *El Día*) y de Luján.
 - *La Nación* 1891-1893: no se localizó digitalizada en un repositorio accesible.

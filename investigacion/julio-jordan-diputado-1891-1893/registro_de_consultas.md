@@ -240,3 +240,13 @@ Ver el Informe, Anexo A.2. Accesibles: www.hcdiputados-ba.gov.ar (página `libro
   - `satisfech` y `minuta` (sesión del 7/7/1891);
   - `SESION … DE 18..` para fechar cada página.
 - **Corrección de método:** el índice automático fechaba mal las páginas sin cabecera (por ejemplo, 26/8/1892 en lugar de 9/9/1892). Las fechas del informe se revisaron una por una contra la cabecera impresa.
+
+## 8. Cuarta pasada (19/12/2026, noche): DS 1893
+- **Drive:** listado de la carpeta con el conector (`parentId = …`). Apareció «Diario_de_Sesiones (3).pdf» (162 MB) y se bajó por `drive.usercontent.google.com`. Es el tomo `51E7AQAAMAAJ`, con 1.663 páginas: 1893 (pp. 1-248) y la Legislatura de 1894 (pp. 249-1663).
+- **Cadenas:**
+  - `Jord[aáà]n`: 40 apariciones (39 en 1893 y 1 en 1894, metafórica);
+  - `Hermanas de los Pobres` y `contadores públicos` (pp. 1-248);
+  - `afirmativa de 32`;
+  - `primera seccion electoral` y `Apruébanse las elecciones` (1894);
+  - nombres de los compañeros de sección en 1894.
+- **Verificación:** la presencia del 25/7/1893 se comprobó en la columna de presentes de la página en modo `-layout`, no solo en el índice.
