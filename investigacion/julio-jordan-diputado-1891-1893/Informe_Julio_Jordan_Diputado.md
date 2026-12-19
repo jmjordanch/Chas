@@ -416,6 +416,15 @@ Elementos independientes que concurren:
   - Identidad con el diputado: **HIPÓTESIS FUERTE**, porque es el mismo cargo concedido en septiembre de 1891.
   - Pena, apelación y resultado final: **PENDIENTE** (expediente; *Acuerdos y Sentencias* de la SCBA).
   - Puede explicar el silencio de 1894 y el traslado posterior al Territorio. No conviene escribirlo en el capítulo hasta ver el expediente.
+  - **Vista fiscal (*La Prensa*, 3/7/1894).** El fiscal del crimen Dr. Ortiz dictaminó en la causa de las cancelaciones de doña Rosa Perón de Hartiaos. Lectura de OCR, a cotejar:
+    - acusa que «se ha defraudado al Banco Hipotecario, introduciendo vales en lugar de las cédulas en que esas cancelaciones deben efectuarse»;
+    - el «procesado Jordan, en su carácter de escribano público, con registro en el Banco», estaba encargado por el art. 17 de la ley orgánica de «hacer las perforaciones ó inutilización de los valores que se entregaban al establecimiento para obtener las cancelaciones»;
+    - en los préstamos n.º 33.569 a 33.577 y 33.681 las cédulas «fueron sustituidas por el vale» de fs. 25, pero Jordan dejó constancia de haberse perforado las cédulas en su presencia;
+    - de fs. 115 a 128 corren cancelaciones del Banco Constructor de La Plata con la misma falsedad, contra un vale firmado por Eugenio de la Peña;
+    - en otros préstamos Jordan omite la fe de perforación y se contenta «con la simple anotacion de cancelado»;
+    - en indagatoria reconoció sus firmas, «confesando además no haber presenciado, ni menos inutilizado las cédulas»;
+    - su defensa, en un fragmento: que no era práctica del Banco que el escribano hiciera las perforaciones.
+  - Extractos en `fuentes/la-prensa_ocr/1894-07-03_…`, `1894-08-03_…`, `1894-08-14_…` y `1894-08-27_…`.
   - **Ojo con la incompatibilidad:** una escribanía de banco oficial por concesión del PE mientras era diputado. Hay que ver si la Cámara lo trató (Diario de Sesiones de septiembre de 1891).
 - **F5. Familia. PENDIENTE.** FamilySearch está bloqueado. Bautismos de hijos 1891-1893: buscar en las colecciones 1972912 (parroquias de Buenos Aires: Luján, La Plata) con sesión iniciada.
 
