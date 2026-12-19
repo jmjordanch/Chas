@@ -1,0 +1,656 @@
+# Julio Jordán, diputado provincial (1891-1893): informe OSINT
+
+**Proyecto:** *Dinastía Jordán — la historia en la sangre*, Capítulo IV (Julio Jordán)
+**Investigador:** Cacho
+**Para:** Dr. Juan Manuel Jordán Chelini
+**Fecha de la corrida:** 19/12/2026
+**Carpeta:** `investigacion/julio-jordan-diputado-1891-1893/`. Equivale a `D:\Dinastía JORDAN\Libro\Julio Jordan - Diputado 1891-1893\`.
+
+Estatus usados: **PROBADO / HIPÓTESIS FUERTE / HIPÓTESIS / PENDIENTE**.
+
+---
+
+## 0. Advertencias de método (leer antes que nada)
+
+### Dónde corrió esta pasada
+- Corrió en un contenedor en la nube, no en la PC del proyecto. No tuve acceso a `D:\`, a los ledgers ni a los borradores del Capítulo IV; tampoco los modifiqué.
+- La carpeta de entregables está en el repositorio. Para pasarla a la ruta de Windows hay que copiarla.
+
+### Accesos bloqueados por la red de la sesión
+- Bloqueados: el servidor `intranet.hcdiputados-ba.gov.ar`, `koha.senado-ba.gov.ar`, SEDICI, `cdsa.aacademica.org`, Ibero-Amerikanisches Institut, Trapalanda, Biblioteca del Congreso y Wikisource.
+- Respondieron 403: HathiTrust, FamilySearch y Hemeroteca Digital de la BNE.
+- La API de Google Books respondió 429.
+- En Internet Archive las **imágenes de página** están bloqueadas (servidores `ia8xxxx.us.archive.org`). Sí se lee el texto OCR.
+- La lista completa está en el Anexo A.2. Ningún bloqueo se registra como resultado negativo.
+
+### La fuente principal es OCR malo
+El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 está digitalizada en Internet Archive, colección `la-prensa`.
+- Se descargó el texto OCR de los **564 números** disponibles entre el 1/4/1891 y el 31/12/1893 y se los barrió completos.
+- Ese OCR mezcla columnas y deforma letras. Toda cita de *La Prensa* en este informe es **lectura de OCR normalizada**: entre corchetes va lo reconstruido o ilegible.
+- Por la regla 8, **ninguna cita de prensa debe ir al libro sin cotejarla con la imagen** (Internet Archive desde otra red, microfilm de la BNMM o colección del diario).
+- Los extractos en bruto están en `fuentes/la-prensa_ocr/`.
+- Cobertura: faltan muchos números. Marzo de 1893 no está, de junio de 1892 hay solo 3 números y de 1891-1892 hay entre 7 y 19 números por mes. Un cero en *La Prensa* vale solo para los números que existen.
+
+### Leyes provinciales
+- Las leyes 2380 a 2518 se tomaron de normas.gba.gob.ar.
+- El «texto original» de cada ley es el escaneo de *Leyes del Estado y Provincia de Buenos Aires*: páginas con la fórmula de sanción y las firmas de los presidentes de cada Cámara.
+- Se pasaron por OCR la primera y las dos últimas páginas de cada ley. La ley 2444 se pasó completa.
+- Escaneos y OCR de las leyes clave en `fuentes/leyes_pba/`; tabla completa en `fuentes/tabla_leyes_PBA_2403-2495.csv`.
+
+---
+
+## 1. Resumen de una página
+
+### Qué quedó PROBADO
+
+1. **Candidatura.** Un «Julio Jordan» fue candidato a diputado por la **1.ª sección electoral** el 29/3/1891.
+   - Iba en la **cuota del partido situacionista** (el del gobernador Julio A. Costa, también llamado Partido Provincial).
+   - Esa cuota estaba dentro de la **lista mixta** pactada con la Unión Cívica.
+   - Fuentes: *La Prensa*, 25/3/1891 y 29/3/1891.
+2. **Convocatoria y mandato.**
+   - La elección la convocó el decreto del 27/2/1891, bajo la **Ley 2399** (sancionada el 25/2/1891).
+   - La 1.ª sección elegía **13 diputados por tres años**.
+   - Esa sección incluía **Luján, Morón y Mercedes**, pero **no Pilar**, que estaba en la 2.ª.
+   - Constitución de 1889, art. 65: el cargo de diputado dura tres años y la Cámara se renueva por tercios.
+3. **Moción Niño (4/8/1891).** En la sesión de Diputados del 4/8/1891 el diputado Niño propuso que la Cámara pidiera explicaciones al **«diputado Jordan»**.
+   - La base era una exposición del **presidente de la municipalidad de Luján**: Jordan, con otras personas, habría intentado «obligar á los concejales á aprobar la eleccion municipal».
+   - Jordan contestó en el recinto y **la moción fue rechazada**.
+   - El episodio **ata la banca a Luján** y empuja la identidad con el escribano.
+4. **Ley de escribanos (25/8/1891).** En la sesión de Diputados del 25/8/1891, sobre el proyecto de escribanos, «el Sr. Jordan pronunció un extenso discurso» defendiendo artículos del proyecto originario que la comisión había suprimido.
+   - El proyecto se sancionó el **30/10/1891** como **Ley 2444**, sobre el título de escribano público.
+   - Que sea el mismo proyecto es HIPÓTESIS FUERTE.
+5. **Banco Hipotecario (septiembre de 1891).** El PE concedió **«al escribano don Julio Jordan»** la escribanía que regenteaba en el **Banco Hipotecario** Pedro Nolasco Blanco (*La Prensa*, 17/9/1891). Es un cargo paralelo a la banca.
+   - En noviembre de 1893 un «escribano Julio Jordan» sigue actuando en operaciones del Banco Hipotecario (*La Prensa*, 25/11/1893).
+6. **Bloque político.** Julio Jordan firma con la mayoría del **Partido Provincial** de la Cámara:
+   - el ultimátum al diputado Tomás M. Márquez para que renuncie a la banca (La Plata, 30/1/1892);
+   - las felicitaciones a **Roque Sáenz Peña** por su elección de senador nacional, contestadas por él (24/3/1892).
+7. **Las firmas de las leyes corrigen a Wikipedia.** Por Diputados firmaron:
+   - **Eduardo Sáenz**: mayo de 1891 a febrero de 1892, y otra vez en mayo de 1893;
+   - **Casimiro Villamayor (h.)**: junio de 1892 a enero de 1893;
+   - **Julio Llanos**: julio de 1892 y diciembre de 1892 a febrero de 1893;
+   - **Benjamín C. González** y **Nicasio V. Carbonell**: ocasionalmente.
+
+   En **1893 se sancionó una sola ley antes de la caída**: la 2495, sancionada el 29/5/1893. Después, ninguna hasta la 2496, promulgada el 2/6/1894.
+8. **La tensión del 25 de julio de 1893 queda resuelta.**
+   - Ese día **no hubo ningún acto de intervención**. El decreto nacional de desarme de Buenos Aires es del 8/7/1893.
+   - El **25/7/1893 la Cámara de Diputados sesionó** por última vez en forma regular: debate político y «minuta de declaracion sancionada» contra los decretos del PE Nacional (*La Prensa*, 26/7/1893).
+   - La **Ley nacional 2947** de intervención se sancionó el 10/8/1893 y se promulgó el 14/8/1893.
+   - El interventor Olivera, por decretos del 28/8/1893, declaró «tácitamente la caducidad de los poderes legislativo, ejecutivo y judicial».
+   - La fecha del Senado es, por tanto, la de la **última sesión**, y «por intervención» indica la **causa jurídica**. Es HIPÓTESIS FUERTE.
+9. **El 16/8/1893 la Cámara fue impedida de sesionar.** Por orden del interventor, transmitida por el general Bosch, se prohibió a la Cámara reunirse.
+   - Los diputados se juntaron igual en el recinto.
+   - Aprobaron que constara en acta que lo abandonaban «cediendo á la intimacion del ejército de línea de la nacion».
+   - Entre los presentes figura **«J[uli]o Jordan»** (*La Prensa*, 17/8/1893; OCR «Julia Jordan»).
+10. **Unión Provincial del Pilar (10/12/1893).** En casa de **Juan R. Jordan** se instaló el comité local de la **Unión Provincial**.
+    - Fueron delegados ante el comité central **«Julio Jordan y Vicente A. Merlo»**; Merlo era secretario del Senado provincial.
+    - Fuente: *La Prensa*, 11/12/1893. Confirma el dato del proyecto, ahora con fuente exacta.
+
+### Qué NO quedó probado
+- **La identidad formal del diputado con el escribano de Luján.** Sube a **HIPÓTESIS FUERTE, casi probado** (ver Bloque A). Falta un documento que junte diputado + escribano o Luján.
+  - El nombre del diputado en el dictamen de la Comisión de Poderes (28/4/1891) se lee como «Julodordas» en el OCR, casi seguro «Julio Jordan». Hay que cotejarlo con la imagen.
+- **Comisiones que integró, proyectos que firmó y votaciones nominales.** No hay nada legible en el corpus web. Requiere el Diario de Sesiones.
+- **Qué hizo durante la revolución (29/7 a 25/8/1893)**: sin datos.
+- **Dónde se imprimía *La Verdad* en 1891-1893, quién atendió el Registro N.º 1 de Luján, domicilio en La Plata y bautismos de hijos**: sin datos web.
+
+---
+
+## 2. Bloques A a F, pregunta por pregunta
+
+### Bloque A — Identidad
+
+**A1. ¿El diputado es el escribano de Luján?**
+
+**Estatus: HIPÓTESIS FUERTE, casi probado.** Elementos independientes que concurren:
+
+| # | Elemento | Fuente | Estatus del elemento |
+|---|---|---|---|
+| 0 | El dictamen de la Comisión de Poderes aprueba la elección de la 1.ª sección; entre los electos se lee «Julodordas» (OCR, = Julio Jordan). | *La Prensa* 28/4/1891 | HIPÓTESIS FUERTE (lectura de OCR) |
+| 1 | Candidato y diputado por la **1.ª sección**, que incluía **Luján** (Ley 2399). | *La Prensa* 25/3 y 29/3/1891; Ley 2399 | PROBADO |
+| 2 | «Jullo Jordan de Lujan» en la lista de pasajeros del Hotel de Roma, el 18/5/1891, durante el primer período de sesiones. | *La Prensa* 19/5/1891 | PROBADO que hay un Julio Jordan de Luján en ese momento |
+| 3 | La moción Niño: el «diputado Jordan» acusado por el **presidente de la municipalidad de Luján** de presionar al Concejo por la elección municipal. Lo prueba cargo + lugar. | *La Prensa* 5/8/1891 | PROBADO que el diputado Jordan actuaba en la política de Luján |
+| 4 | El diputado Jordan interviene con un discurso largo en el debate de la **ley de escribanos**. | *La Prensa* 26/8/1891 | PROBADO el discurso; indica oficio |
+| 5 | «Escribano don Julio Jordan» recibe del PE la escribanía del Banco Hipotecario. | *La Prensa* 17/9/1891 | PROBADO que hay un escribano Julio Jordan con favor del gobierno provincial |
+| 6 | «Julio Jordan» en la comisión ejecutiva de vecinos de **Luján** a favor de la candidatura Sáenz Peña (17/1/1892), y firmante como diputado del Partido Provincial (30/1/1892). | *La Prensa* 18/1/1892 y 31/1/1892 | PROBADO cada asiento por separado |
+
+- **Qué falta para PROBADO:** un documento que diga juntas las tres cosas (diputado + Julio + escribano o Luján). Candidatos: el diploma, el dictamen de la Comisión de Poderes, la nómina de la Cámara con domicilios o el Diario de Sesiones.
+- **Edad:** no apareció ningún dato. La discrepancia c. 1860 / clase 1863 sigue abierta. La edad mínima para ser diputado según la Constitución de 1889 queda **PENDIENTE** de verificar en el texto.
+- **¿Hubo dos Jordán en la Legislatura a la vez?** En el corpus no aparece ningún otro Jordán diputado ni senador entre 1891 y 1893.
+  - «Pastor Jordán» es senador en 1898 (Barba, *Anuario IHA* 4). **No es Julio.**
+  - En 1891-1893 **no aparece «Juan M. Jordán»** en contextos legislativos de *La Prensa*.
+  - Ninguna mención de «el señor Jordan» de este informe se asignó a Julio sin contexto. El «Sr. Jordan» del 4/8/1891 está fijado por la frase «el diputado Jordan» de la moción; el del 25/8/1891 está dentro de la crónica de Diputados.
+
+### Bloque B — La elección del 29/3/1891
+
+**B1. Convocatoria. PROBADO.**
+- Decreto «La Plata, Febrero 27 de 1891», firmado por Julio A. Costa (*La Prensa*, 28/2/1891).
+- Texto: «Convócase al pueblo de la provincia para el domingo 29 de Marzo próximo», «…la primera Seccion, trece diputados por tres años». Se elegían senadores y diputados, sin electores.
+- Original para pedir: *Registro Oficial de la Provincia de Buenos Aires* 1891, decreto del 27/2/1891.
+
+**B2. Composición de la 1.ª sección según la ley de 1891. PROBADO.**
+- Ley 2399, «Secciones electorales y aumento de representaciones legislativas»: sancionada el 25/2/1891, promulgada el 26/2/1891. *Leyes del Estado y Provincia de Buenos Aires*, Período Legislativo XXXVII, pp. 205-208. Escaneo en `fuentes/leyes_pba/1891-02-25_LeyPBA-2399_secciones-electorales.pdf`; ficha https://normas.gba.gob.ar/ar-b/ley/1891/2399/13979
+- 1.ª sección: «San Isidro, San Martín, Matanza, San Fernando, Las Conchas, Morón, Merlo, Moreno, Marcos Paz, General Rodríguez, Las Heras, Campana, Luján, Navarro, Mercedes, Suipacha y General Sarmiento».
+- 2.ª sección: «Pilar, Zárate, Exaltación de la Cruz, San Antonio de Areco, Baradero, San Pedro, Arrecifes, Ramallo, San Nicolás y Pergamino».
+- **Respuesta: Luján, Morón y Mercedes sí estaban en la 1.ª; Pilar no.**
+- La ley mantiene vigente la ley de elecciones del 23/10/1876 (n.º 1067).
+
+**B3. Listas y partidos. PROBADO.**
+- **El acuerdo (*La Prensa*, 24/3/1891).** Los comités provinciales de la Unión Cívica y del partido situacionista acordaron una lista única: «los situacionistas están representados por 33 diputados y 14 senadores, y la Union Cívica por 24 diputados y 7 senadores». Mediaron David Fernández, Emilio Mitre y Vedia y el Dr. Udaondo.
+- **La lista situacionista modificada (*La Prensa*, 25/3/1891).** Diputados de la 1.ª sección: «Sebastian Pizarro, Juan E. Chiloteguy, Luis M. Doyhenard, Eduardo Saenz, Julio Jord[á]n, Cornelio E. Romero, Narciso Agüero, Tomás Ezcurra, Mariano Machado».
+  - El mismo número trae la lista mixta por secciones: «1ª Seccion: Senadores—R. Arauz y doctor Enrique S. Quintana. Diputados—Sebastian Pizarro, Juan J. Castro, J. E. Chiloteguy, L. M. Doyhenard, E. Saenz, J. Jordan, C. E. Romero, N. Agüero…».
+- **La lista mixta del día de la elección (*La Prensa*, 29/3/1891).** Trece nombres para trece bancas: Pizarro, Castro, A. B. Obligado, Chiloteguy, Doyhenard, Sáenz, [Juli]o Jordan, Romero, Agüero, Ezcurra, Gabino Cueli, Horacio Calderón y Mariano Machado.
+- **Compañeros de banca.**
+  - De la cuota situacionista: Pizarro, Chiloteguy, Doyhenard, Eduardo Sáenz (futuro presidente de la Cámara), Romero, Agüero, Ezcurra y Machado.
+  - De la cuota cívica: Castro, Obligado, Cueli y Calderón.
+- **Qué prueba:** Julio Jordan era un **candidato del gobierno de Costa**, no de la Unión Cívica.
+
+**B4. Escrutinio, fraude y protestas. PROBADO como crónica.**
+- *La Prensa*, 31/3/1891: «han triunfado [unánimemente] las listas mixtas, menos en La Plata y Quilmes».
+- También: «en algunos partidos de la 1ª, 3ª y 4ª secciones ha sido alterada la lista por los comités locales gubernistas».
+- En **Morón** hubo un enfrentamiento con muertos y heridos, y «como cuarenta» presos. Detalle a cotejar con la imagen.
+- No hay cifras de la 1.ª sección: el OCR de esa línea está destruido. **PENDIENTE.**
+
+**B5. Diplomas. PROBADO el dictamen; el nombre de Julio, HIPÓTESIS FUERTE por lectura de OCR.**
+- *La Prensa*, 28/4/1891: la Comisión de Poderes aconsejó aprobar «las elecciones practicadas en la primera sección electoral el día 29 de Marzo ppdo.».
+- Diputados electos del proyecto de resolución, art. 1: Eduardo Sáenz, Juan J. Castro, Sebastián Pizarro, Antonio Obligado, Luis M. Doyhenard, Horacio Calderón, Gabino Cueli, Cornelio E. Romero, Tomás Ezcurra, José V. Martínez, **«Julodordas»** y **«Marco Ag0er»** (OCR).
+  - Lo último es, con toda probabilidad, **«Julio Jordan y Narciso Agüero»**.
+  - Falta un nombre, que sería el decimotercero.
+- **Sustituciones.** El dictamen explica que la elección dio por resultado que fueran electos por la 1.ª sección «Señores José V. Martinez y Luis Lava[…]» «en vez de los Sres. Juan E. Chiloteguy» y otro nombre perdido.
+  - Es decir: dos candidatos de la lista mixta fueron reemplazados, por las alteraciones de los comités locales que cuenta *La Prensa* del 31/3.
+  - **Julio Jordan no fue uno de los reemplazados: sobrevivió a la alteración.**
+- Extracto con números de línea en `fuentes/la-prensa_ocr/1891-04-28_LaPrensa_comision-de-poderes.txt` (líneas 5466-5476 y 5624-5646).
+- La noche anterior habían «cesado en su mandato 26 diputados».
+- El juramento y la elección de autoridades estaban previstos para el 30/4 (*La Prensa*, 30/4/1891).
+- La Biblioteca del Senado da la incorporación el 28/4/1891. El desfase con el 30/4 es **PENDIENTE**: puede ser aprobación de diplomas el 28 y juramento el 30.
+- Hay una protesta sobre actas de Morón y otros partidos, ilegible.
+
+**B6. Mandato. PROBADO, con cálculo HIPÓTESIS FUERTE.**
+- Ley 2399, art. 4: la 1.ª sección elige diputados «por tres años».
+- Constitución de 1889, art. 65: «El cargo de diputado durará tres años, pero la cámara se renovará por terceras partes cada año». Fuente: *Constitución nacional y constituciones provinciales vigentes*, 1898, pp. 44-47, https://archive.org/details/constitucinnaci00argegoog
+- Las elecciones eran el último domingo de marzo (art. 78) y las sesiones ordinarias iban del 1/5 al 31/8 (art. 79).
+- **Sin intervención, el mandato vencía con la renovación de 1894**: elección de fines de marzo e incorporación de los sucesores hacia fines de abril de 1894. **El cese del 25/7/1893 se anticipó unos nueve meses.**
+
+### Bloque C — Dentro de la Cámara (28/4/1891 a 25/7/1893)
+
+**Numeración de períodos. Corrección de una hipótesis del encargo.**
+- La regla «período = año − 1872» **es falsa para el siglo XIX**:
+  - la compilación oficial titula «PERIODO LEGISLATIVO XXXVII — AÑO 1890-1891»;
+  - las leyes de prórroga de sesiones son la 2419 (período **XXXVIII**, 1891) y la 2467 (período **XXXIX**, 1892);
+  - la 2508 (período XLI) es de 1894.
+- Por lo tanto **1891 = XXXVIII, 1892 = XXXIX y 1893 = XL**, con numeración que arranca en 1854.
+- En el sitio de la Cámara, 1946 es el período 90 y 1991 el 119. La numeración del siglo XX salta por los cierres de la Legislatura, así que no sirve proyectarla hacia atrás.
+- **No se pudo probar ninguna URL** del tipo `diario19NN.pdf` / `diario38NN.pdf`: el servidor `intranet.hcdiputados-ba.gov.ar` está bloqueado en esta red.
+- El listado público de la página `libros` (1.403 diarios) **empieza el 8/5/1946**. 1891-1893 no está en línea, como ya había dicho la Dirección de Información Legislativa.
+
+**C1. Autoridades. PROBADO por las firmas de las leyes; los cargos exactos, PENDIENTE.**
+
+| Período | Quién firma por Diputados (n.º de leyes) | Observaciones |
+|---|---|---|
+| Hasta abril de 1891 | Máximo Portela | *La Prensa* 28/4/1891: «actual presidente» |
+| 1891 (desde mayo) | Benjamín C. González (2403, del 15/5; y 2423-2426, de septiembre) y **Eduardo Sáenz** (2404 en adelante) | Sáenz firma de forma continuada desde el 19/5/1891 |
+| Verano 1891-92 | Eduardo Sáenz | Hasta la 2453 (3/2/1892) |
+| 1892 | **Casimiro Villamayor (h.)** (2457-2458 de junio, 2467-2481 de agosto a diciembre); Nicasio V. Carbonell (2463, sanción del 30/5/1892); **Julio Llanos** (2459, julio; 2482-2483, diciembre) | |
+| Verano 1892-93 | Villamayor (2485, 2488) y Julio Llanos (2489-2494) | |
+| 1893 | Eduardo Sáenz (2495, sanción del 29/5/1893) | *La Prensa* 24/7/1893: «El presidente de la Cámara señor Llanos». *La Prensa* 26/7/1893: la sesión del 25/7 la preside «el señor Carbonell» |
+
+- Por el Senado firman Víctor del Carril (vicegobernador), Guillermo Doll y una vez Carlos Arias.
+- **Lectura:** Wikipedia (Sáenz 1891-92, Villamayor 1892-93, Llanos 1893-94) acierta a grandes rasgos. Pero las firmas alternan, seguramente entre presidente y vicepresidentes en ejercicio, y en 1893 firma Sáenz y preside Carbonell.
+- La planilla oficial de autoridades está en el Diario de Sesiones (elección del 30/4/1891 y de cada mayo). **PENDIENTE.**
+- **Composición política:** por el pacto, **33 diputados situacionistas y 24 cívicos** entre los electos en 1891. El bloque mayoritario del Partido Provincial de enero y marzo de 1892 se ve en las firmas del Bloque C3.
+
+**C2. Comisiones. PENDIENTE (cero en web).**
+- En los 564 números de *La Prensa* no hay ninguna nómina de comisiones de Diputados legible con Jordan.
+- Las crónicas de mayo de 1891, 1892 y 1893 están muy incompletas: hay 10, 12 y 21 números de esos meses.
+- Se resuelve con el Diario de Sesiones de la sesión de integración de comisiones de cada mayo.
+
+**C3. Proyectos y documentos que firmó.**
+- **30/1/1892, PROBADO.** Ultimátum colectivo de la mayoría de la Cámara al diputado **Tomás M. Márquez**, que se había separado del Partido Provincial: «Esa renuncia implica á nuestro juicio el deber moral de abandonar la [representación]…». Firman Casimiro Villamayor (h.), Benjamín C. González, Cornelio E. Romero, Liborio Muzlera, **Julio Jordan**, L. M. Doyhenard y otros (*La Prensa*, 31/1/1892).
+- **24/3/1892, PROBADO.** Felicitación a **Roque Sáenz Peña** por su elección de senador nacional por la Asamblea Legislativa, y respuesta de él a «Señores Eduardo Saenz, Nicasio [V.] Carbonell, Cornelio E. Romero, Casimiro Villamayor (hijo), Cárlos Monsalve, Benjamin C. Gonzalez… **Julio Jordan**, Liborio Muzlera…». La carta dice «de cuyo honorable cuerpo son ustedes dignos representantes» (*La Prensa*, 25/3/1892).
+- Proyectos de ley con su firma: **PENDIENTE** (Diario de Sesiones).
+
+**C4. Intervenciones en el recinto.**
+- **4/8/1891, moción Niño. PROBADO como crónica; cotejar.**
+  - Sesión presidida por Sáenz, con los ministros Ortiz de Rozas y Acuña (*La Prensa*, 5/8/1891).
+  - Niño leyó en la Cámara «en un diario de Lujan y en otro de la capital federal, una exposicion presentada por el presidente de la municipalidad de aquel partido al comisario local». De esa exposición surgía que «el diputado Jordan, en compañía de otras personas, trató de obligar á los concejales á aprobar la eleccion municipal últimamente verificada, cuando el Concejo había resuelto aplazar por 24 horas su aprobacion, de acuerdo con la ley orgánica».
+  - **Jordan:** «Voy á esperar el resultado de la votacion: si la cámara cree que debo dar explicaciones las daré con muchísimo gusto; si, por el contrario, resuelve que no, y el señor [diputado] lo desea también, tendré verdadero placer en dárselas».
+  - Villamayor: «Pero no aquí». Hablaron Botet y Muzlera; Muzlera anunció su voto en contra.
+  - Titular: «MOCION DEL SEÑOR NIÑO Y RECHAZO».
+  - Otro fragmento, cortado por el OCR: «…[dip]utado Jordan iba á un acto legal…».
+  - **Frente nuevo:** la elección municipal de Luján de 1891 y la exposición del presidente municipal al comisario. Ver Anexo B.
+- **25/8/1891, ley de escribanos. PROBADO el discurso; el contenido exacto, a cotejar.**
+  - Crónica de Diputados, sesión presidida por Sáenz (*La Prensa*, 26/8/1891).
+  - El miembro informante, Calderón, sostuvo que era «incompatible con la responsabilidad de la profesion el establecimiento de escribanos volantes».
+  - «El Sr. Jordan pronunció un extenso discurso sosteniendo [los artículos] del proyecto originario, suprimidos por la comision, y por los que se establece que los escribanos de la Provincia podrán ejercer libremente su profesion y que la rúbrica de los jueces de subalternos será sustituida…».
+  - En el mismo número aparece «Los concursados ó fallidos no rehabi[litados]», que coincide con el texto del art. 8 de la Ley 2444.
+  - **Qué prueba:** Julio intervino en defensa del ejercicio libre de la profesión. Hay que leer el discurso entero para entender su posición; llama la atención en el titular de un registro.
+
+**C5. Votaciones nominales. PENDIENTE (Diario de Sesiones).**
+
+**C6. Asistencia y licencias.**
+- Presente el 4/8/1891, el 25/8/1891 y el **16/8/1893** (ver E3).
+- Licencias: no apareció ninguna. **PENDIENTE.**
+
+**C7. Temas de su interés.**
+- Luján: la moción Niño.
+- Notariado: Ley 2444.
+- Registro de la Propiedad: leyes 2425, 2446 y 2494.
+- Legisladores: Ley 2404, que excluye de beneficios de la ley de 1882 los cargos de hasta tres años.
+- Mercedes: Ley 2407, terreno escolar.
+- Su papel en estas leyes, salvo la 2444, es **PENDIENTE**.
+
+### Bloque D — Las leyes del período
+
+**D1. Nómina completa. PROBADO, salvo lecturas de fecha marcadas como OCR.**
+- Entre el 28/4/1891 y el 25/7/1893 la Legislatura sancionó **93 leyes: de la 2403 a la 2495**.
+- La 2401 y la 2402 se promulgaron el 18/4/1891, antes de su incorporación.
+- La 2496 se promulgó el 2/6/1894, con otra Legislatura.
+- Tabla completa en la sección 4 y en `fuentes/tabla_leyes_PBA_2403-2495.csv`.
+- **Por año:** 47 leyes en 1891 (2403-2450), 34 en 1892 (2451-2484) y 11 en 1893 (2485-2495). De las de 1893, **diez se sancionaron en enero y febrero, en sesiones de prórroga o extraordinarias, y solo una, la 2495 (29/5/1893), en el período ordinario de 1893**.
+- **Corrección importante para el capítulo:** la Legislatura de 1893 estuvo prácticamente paralizada desde mayo. Las crónicas de julio de 1893 hablan de obstrucción en el Senado provincial.
+
+**D2. Las de mayor peso.** Temas confirmados en la fuente; el resto de la lista orientativa del encargo no se confirmó.
+- **Crisis bancaria:**
+  - 2435, promulgada el 17/10/1891: «Aceptación de las bases de la ley nacional 2789 y nuevo régimen del Banco de la Provincia».
+  - Banco Hipotecario: 2406, 2413, 2431, 2440 y 2490. La 2490, del 3/2/1893, trata el pago en bonos de servicios adeudados y la cancelación de la deuda con el Banco de la Provincia.
+- **Presupuesto y supresión de partidas** (ajuste de la crisis): 2412, 2443, 2454-2456, 2457-2458, 2484 y 2487.
+- **Impuestos:** contribución directa, patentes, papel sellado, renta de títulos y plazos (2408, 2418, 2433, 2448-2453).
+- **Municipios y nuevos partidos:** General Belgrano (2416), Saavedra (2421), General Paz (2427), General Alvarado (2428), General Pinto (2437), Pehuajó (2460) y Colón (2474).
+- **Régimen electoral:** reapertura del padrón (2426, 2469) y padrón de extranjeros (2429).
+- **Justicia:** feria judicial (2430) y supresión del fiscal de Cámaras con creación de juzgados (2462).
+- **Educación:** escuelas de agricultura (2470), Escuela Normal (2492) y aumento a docentes (2493).
+- **Langosta:** 2442 y 2481.
+- **Ferrocarriles:** rescisión de Gianolla (2472).
+- **Papel de Julio en cada una:** **PENDIENTE**, salvo la 2444.
+
+**D3. Escribanos y registros. PROBADO el texto de la ley; su papel, HIPÓTESIS FUERTE.**
+- **Ley 2444.** Sancionada el 30/10/1891 («a los treinta días del mes de octubre de mil ochocientos noventa y uno») y promulgada el 17/11/1891. Firman Guillermo Doll y Eduardo Sáenz; refrenda el ministro Juan N. Acuña.
+- Contenido:
+  - art. 1: título de escribano para ciudadanos de 22 años con tres años de práctica;
+  - arts. 2-6: matrícula y examen ante la Suprema Corte;
+  - art. 7: los abogados obtienen el título sin examen;
+  - art. 8: inhabilidades;
+  - art. 9: encadenamiento de escrituras por número de orden;
+  - art. 10: sello con nombre y profesión;
+  - **art. 11**: «Los escribanos de registro que actúen fuera del Departamento Judicial de la [Capital?], remitirán anualmente al Archivo General de los Tribunales… copia simple y autorizada… de los protocolos del año anterior».
+- **El art. 11 tocaba directamente al Registro N.º 1 de Luján.**
+- Escaneo y OCR completo: `fuentes/leyes_pba/1891-10-30_LeyPBA-2444_titulo-escribano*`.
+- *La Prensa* del 4/6/1891 menciona un despacho de «la comision primera de [legi]slacion de la Cámara de diputados, relativa á los proyectos presentados ante ella sobre nombramiento y honorarios de los escribanos». Es el antecedente del trámite.
+- Leyes 2425, 2446 y 2494, sobre el Registro de la Propiedad (Ley 2378): en el oficio de Julio. Papel **PENDIENTE**.
+
+**D4. Juicios políticos, interpelaciones y conflictos con Costa.**
+- El conflicto mayor de 1893 es entre el gobernador y el gobierno nacional, no entre la Cámara y Costa.
+- El 25/7/1893 la Cámara sancionó una minuta de «excitación á la representación del Congreso» contra los decretos del PE Nacional.
+- En 1891 los ministros asistían a la Cámara (4/8/1891). No apareció ningún juicio político con Jordan.
+- Texto de la minuta y votación: **PENDIENTE**.
+
+### Bloque E — El final: julio de 1893
+
+**E1. Cronología.** Está en la sección 3, con fuentes.
+- La reconstruyó un asistente sobre el *Boletín Oficial*, *Intervenciones del Gobierno Federal en las provincias* (1904), la *Colección de leyes y decretos militares* t. 3, *Oratoria argentina* t. IV y *La Prensa*.
+- Verifiqué yo la Ley 2947 y el decreto de nombramiento de Olivera en el texto de 1904, pp. 462-464.
+
+**E2. ¿Qué acto produjo el cese del 25/7/1893? HIPÓTESIS FUERTE, con un PROBADO negativo.**
+- **PROBADO:** no hay ningún acto nacional sobre Buenos Aires fechado el 25/7/1893.
+  - El desarme de Buenos Aires es del 8/7/1893: *Colección…*, t. 3, n.º 2537, pp. 530-531: «Procédase, inmediatamente, al desarme de los mencionados Cuerpos».
+  - El acuerdo de desarme del 25/7 es para **Corrientes** (n.º 2547).
+  - La Ley 2947 se sancionó el 10/8/1893 y se promulgó el 14/8/1893: «Declárase intervenida la Provincia de Buenos Aires, á efecto de organizar sus Poderes Públicos».
+- **PROBADO:** el 25/7/1893 la Cámara sesionó.
+  - «Todo el movimiento político ha estado ayer por el lado de la Cámara de Diputados… En las antesalas de la Cámara eran vivamente comentados los decretos del P. E. Nacional, en los que cada diputado veía un avance contra la autonomía provincial».
+  - Asistencia según el OCR: «80 diputados en la casa y 39 en el recinto», declarada por el presidente Carbonell. La primera cifra es dudosa. Habló Serantes.
+  - Subtítulo: «Excitacion á la representación del Congreso».
+  - Fuente: *La Prensa*, 26/7/1893.
+- **PROBADO como crónica:** después del 25/7 no hubo sesión válida.
+  - El 9/8 la Legislatura citada no se reunió: «la legislatura ni pensó en reunirse» (*La Prensa*, 10/8/1893).
+  - El 16/8 la reunión fue impedida por el ejército (ver E3).
+  - El 28/8 los decretos de Olivera declararon «tácitamente la caducidad de los poderes legislativo, ejecutivo y judicial» (*La Prensa*, 29/8/1893).
+- **Conclusión, HIPÓTESIS FUERTE:** el registro del Senado fecha el cese en la última sesión regular (25/7/1893) e imputa la causa a la intervención, cuya caducidad formal es de agosto.
+- **Texto exacto del acto:** los decretos de Olivera del 28/8/1893 en el *Registro Oficial* de 1893. **PENDIENTE.**
+
+**E3. Última sesión a la que asistió.**
+- **25/7/1893:** su asistencia es **PENDIENTE**. La lista de asistentes es ilegible en el OCR.
+- **16/8/1893, PROBADO como crónica; cotejar el nombre.**
+  - Un oficial comunicó a los presidentes del Senado y de Diputados, por orden del interventor transmitida al general Bosch, que «estaba prohibido celebrar sesion».
+  - Los diputados se reunieron en el recinto. Sáenz pidió que constara en acta que la Cámara abandonaba el recinto «donde había sido traida por la voluntad del pueblo de la Provincia, cediendo á la intimacion del ejército de línea de la nacion, creado para sostener la Constitucion y las leyes y no para violarlas».
+  - Serantes propuso que la Cámara hiciera suya la declaración y se aprobó.
+  - Siguen los nombres de «los diputados» presentes, y entre ellos se lee «Julia Jordan» (OCR), con toda probabilidad «Julio Jordan».
+  - Fuente: *La Prensa*, 17/8/1893; extracto en `fuentes/la-prensa_ocr/1893-08-17_LaPrensa_legislatura-desalojada.txt`.
+  - **Qué prueba:** Julio estuvo en el último acto colectivo de la Cámara, **después** de la fecha oficial de cese.
+
+**E4. Qué hizo durante la revolución. PENDIENTE (cero).**
+- Entre el 29/7 y el 25/8/1893 no aparece su nombre en *La Prensa* ni en el *Boletín Oficial*.
+- Indicios indirectos:
+  - en agosto de 1893 está con la Legislatura del régimen de Costa;
+  - el 23/7/1893 un decreto de Costa e Irigoyen encarga al «escribano Jordan» las escrituras de donación de solares (HIPÓTESIS que sea Julio);
+  - en diciembre se suma a la Unión Provincial, el partido de los hacendados y de Pellegrini.
+- **No hay base para ubicarlo con los radicales ni con los cívicos.**
+
+**E5. Elecciones de 1894.**
+- **PROBADO:** el 10/12/1893, en Pilar, en casa de Juan R. Jordan, se instaló el comité local de la Unión Provincial. Fuente: *La Prensa*, 11/12/1893.
+  - «delegados ante el comité central: Julio Jordan y Vicente A. Merlo».
+  - Presidentes honorarios aclamados: Carlos Pellegrini y Santiago Luro.
+  - Para el manifiesto fundacional de la Unión Provincial (Buenos Aires, 14/9/1893), ver *La Prensa*, 15/9/1893.
+- Que fuera **candidato en 1894: PENDIENTE (cero en web)**.
+- **Juan R. Jordan**, comandante militar del Pilar, fue designado por el delegado de la intervención, Carlos Basavilbaso (*La Prensa* 27/8, 24/9 y 9/10/1893); el 4/10/1893 licenció a la guardia nacional. **Es otra persona.** Su parentesco con Julio es un frente nuevo.
+
+### Bloque F — Vida paralela, 1891-1893
+
+- **F1. *La Verdad*. PENDIENTE (cero).** Sin datos de imprenta en el corpus. Ver la sección del barrido nominal.
+- **F2. Registro N.º 1 de Luján. PENDIENTE.**
+  - No apareció la regencia ni la licencia.
+  - La Ley 2444 (art. 11) le imponía remitir copia anual de protocolos.
+  - Hay que pedir los protocolos de 1891-1893 en el Archivo General de Tribunales (Departamento Judicial de Mercedes) o en el Colegio de Escribanos y ver quién firma.
+- **F3. Domicilio en La Plata. PENDIENTE.**
+  - El 18/5/1891 figura como «Julio Jordan de Lujan» entre los pasajeros llegados a los hoteles «de esta capital» (Hotel de Roma) (*La Prensa*, 19/5/1891): todavía se lo identifica por Luján.
+- **F4. Cargos simultáneos.**
+  - **PROBADO:** el PE le concedió la escribanía del Banco Hipotecario. *La Prensa*, 17/9/1891: «Al escribano don Julio Jordan le ha sido concedida por el P. E. la escribanía que regenteaba en el Banco Hipotecario el escribano señor Pedro Nolasco Blanco, y de la que hizo renuncia». El contexto de la noticia (visita de Sáenz Peña, Museo de La Plata) sugiere el **Banco Hipotecario de la Provincia**: HIPÓTESIS FUERTE.
+  - **PROBADO:** «escribano Julio Jordan» en una resolución de la intervención (López), «La Plata, Noviembre 24 de 1893», sobre cédulas del Banco Hipotecario y el centro agrícola «La Media Luna» (*La Prensa*, 25/11/1893). Identidad: HIPÓTESIS FUERTE.
+  - **HIPÓTESIS:** el «escribano Jordan» del decreto de Costa e Irigoyen sobre donación de solares (*La Prensa*, 23/7/1893).
+  - **Ojo con la incompatibilidad:** una escribanía de banco oficial por concesión del PE mientras era diputado. Hay que ver si la Cámara lo trató (Diario de Sesiones de septiembre de 1891).
+- **F5. Familia. PENDIENTE.** FamilySearch está bloqueado. Bautismos de hijos 1891-1893: buscar en las colecciones 1972912 (parroquias de Buenos Aires: Luján, La Plata) con sesión iniciada.
+
+---
+
+## 3. Cronología 1891-1893
+
+| Fecha | Hecho | Fuente | Estatus |
+|---|---|---|---|
+| 25/2/1891 | Ley 2399, secciones electorales: Luján en la 1.ª, Pilar en la 2.ª | Leyes PBA, período XXXVII, pp. 205-208 | PROBADO |
+| 27/2/1891 | Decreto de convocatoria para el 29/3 | *La Prensa* 28/2/1891 | PROBADO |
+| 24/3/1891 | Acuerdo de lista única entre situacionistas y cívicos (33 + 24 diputados) | *La Prensa* 24/3/1891 | PROBADO |
+| 25/3/1891 | Julio Jordán en la lista situacionista y en la mixta de la 1.ª sección | *La Prensa* 25/3/1891 | PROBADO |
+| 29/3/1891 | Elección; triunfo de la lista mixta; incidentes en Morón | *La Prensa* 29/3 y 31/3/1891 | PROBADO |
+| 27-28/4/1891 | Cese de 26 diputados; dictamen de la Comisión de Poderes: Martínez y «Luis Lava…» reemplazan a Chiloteguy y otro; «Julodordas» (Julio Jordan) entre los electos | *La Prensa* 28/4/1891 | PROBADO el dictamen; nombre de Jordán HIPÓTESIS FUERTE (OCR) |
+| 28/4/1891 | Incorporación de Julio Jordán | Biblioteca del Senado, mail del 17/12/2026 | PROBADO (fuente institucional) |
+| 30/4/1891 | Juramento y elección de autoridades, previstos | *La Prensa* 30/4/1891 | PROBADO (resultado: PENDIENTE) |
+| 18/5/1891 | «Julio Jordan de Lujan» en el Hotel de Roma | *La Prensa* 19/5/1891 | PROBADO |
+| 4/8/1891 | Moción Niño contra el «diputado Jordan» por la elección municipal de Luján; rechazada | *La Prensa* 5/8/1891 | PROBADO (cotejar) |
+| 25/8/1891 | Discurso de Jordan en el debate de la ley de escribanos | *La Prensa* 26/8/1891 | PROBADO (cotejar) |
+| 16/9/1891 c. | El PE le concede la escribanía del Banco Hipotecario | *La Prensa* 17/9/1891 | PROBADO |
+| 30/10/1891 | Sanción de la Ley 2444 (título de escribano) | Leyes PBA | PROBADO |
+| 17/1/1892 | Luján: comisión de vecinos a favor de la candidatura Sáenz Peña, con Julio Jordan | *La Prensa* 18/1/1892 | PROBADO |
+| 30/1/1892 | Ultimátum de la mayoría provincial al diputado Márquez, firmado por Julio Jordan | *La Prensa* 31/1/1892 | PROBADO |
+| 24/3/1892 | Respuesta de Roque Sáenz Peña a los diputados, entre ellos Julio Jordan | *La Prensa* 25/3/1892 | PROBADO |
+| 6/10/1892 | *La Verdad* reaparece tras una suspensión (dato previo del proyecto) | *El Tribuno* 6/10/1892 | Del proyecto |
+| 1/11/1892 | «Telegrama de Adulación» a Costa (dato previo) | *El Tribuno* 1/11/1892 | Del proyecto (HIPÓTESIS FUERTE) |
+| 29/5/1893 | Última ley sancionada antes de la caída (2495) | Leyes PBA | PROBADO |
+| 8/7/1893 | Decreto nacional de desarme de las fuerzas de Buenos Aires | *Colección leyes y decretos militares* t. 3, n.º 2537 | PROBADO |
+| 23/7/1893 | Decreto de Costa e Irigoyen: «El escribano Jordan dará cuenta…» de las escrituras de solares donados | *La Prensa* 23/7/1893 | PROBADO el texto; identidad HIPÓTESIS |
+| 24/7/1893 | El Senado provincial no se reúne por obstrucción | *La Prensa* 25/7/1893 | PROBADO (crónica) |
+| **25/7/1893** | **Última sesión regular de Diputados**: minuta contra los decretos del PEN; renuncia de Irigoyen a Hacienda | *La Prensa* 26/7/1893 | PROBADO |
+| 29-30/7/1893 | Estalla la revolución radical en la provincia | Telegrama de Costa del 30/7 (*Oratoria argentina* IV, según el asistente; página a verificar) | PROBADO (hecho público) |
+| 5/8/1893 | Renuncia de Costa ante la Asamblea General | *Oratoria argentina* IV (según el asistente; página a verificar) | PROBADO (hecho público) |
+| 7/8/1893 | Juan Carlos Belgrano, gobernador provisorio radical | *La Prensa* 8/8/1893 | PROBADO |
+| 9/8/1893 | La Legislatura citada no se reúne | *La Prensa* 10/8/1893 | PROBADO (crónica) |
+| 10/8/1893 | El Congreso sanciona la intervención (Ley 2947) | *Boletín Oficial* 11/8/1893 | PROBADO |
+| 14/8/1893 | Promulgación de la Ley 2947; Eduardo Olivera, interventor | *Intervenciones…* (1904) t. I, pp. 462-464 | PROBADO (verificado) |
+| 16/8/1893 | Se prohíbe sesionar; los diputados protestan y dejan el recinto; «J[uli]o Jordan» presente | *La Prensa* 17/8/1893 | PROBADO (cotejar nombre) |
+| 18/8/1893 | Olivera asume en La Plata | *La Prensa* 19/8/1893 | PROBADO |
+| 28/8/1893 | Decretos de Olivera: caducidad tácita de los poderes provinciales | *La Prensa* 29/8/1893 | PROBADO (crónica; texto PENDIENTE) |
+| 14/9/1893 | Manifiesto de la Unión Provincial | *La Prensa* 15/9/1893 | PROBADO |
+| 20/9/1893 | Lucio V. López reemplaza a Olivera como interventor | *Intervenciones…* (1904) t. I (según el asistente; página a verificar) | PROBADO (hecho público) |
+| 24/11/1893 | Resolución de López que menciona al «escribano Julio Jordan» (Banco Hipotecario) | *La Prensa* 25/11/1893 | PROBADO el texto |
+| 10/12/1893 | Pilar: comité local de la Unión Provincial; delegados Julio Jordan y Vicente A. Merlo | *La Prensa* 11/12/1893 | PROBADO |
+| 23/5/1894 | Fin de la intervención | Asistente, sobre *Intervenciones…* (1904) y el *Boletín Oficial* del 24/5/1894 | HIPÓTESIS FUERTE (fecha a verificar) |
+
+---
+
+## 4. Tabla de leyes del período (2403 a 2495)
+
+- **Sanción:** fecha del pie de cada ley, leída por OCR del escaneo de normas.gba.gob.ar; si quedó ilegible, ver el PDF.
+- **Promulgación y materia:** de la ficha de normas.gba.
+- **Firma por Diputados:** apellido que firma por la Cámara, sin indicar cargo.
+- **Papel de Julio:** sin el Diario de Sesiones solo se puede marcar la 2444; en el resto, «No consta».
+
+| Ley | Sanción (pie de la ley, OCR) | Promulgación | Materia (resumen oficial) | Firma por Diputados | Papel de Julio |
+|---|---|---|---|---|---|
+| [2403](https://normas.gba.gob.ar/ar-b/ley/1891/2403/14045) | 15/05/1891 | 16/05/1891 | Incorporando la partida recaudacion del puerto al presupuesto. | Benjamín C. González | No consta |
+| [2404](https://normas.gba.gob.ar/ar-b/ley/1891/2404/14061) | 19/05/1891 | 30/05/1891 | Declarando que los miembros del poder legislativo y demas funcionarios que desempeñen un cargo que no dure mas de tres años, no se encuentran comprendidos en los beneficios de la ley 1511 -entrega de casas para los empleados publicos en la nueva capital. | Eduardo Sáenz | Lo alcanza en lo personal: excluye de los beneficios de «la ley de 12 de agosto de 1882» (n.º 1511) a los cargos de no más de tres años, como el suyo. La compilación titula «jubilación» y normas.gba resume «entrega de casas»: discrepancia a resolver. Voto: PENDIENTE. |
+| [2405](https://normas.gba.gob.ar/ar-b/ley/1891/2405/14077) | ilegible en OCR | 08/06/1891 | Dieta correspondiente al aumento de la representación legislativa. | Eduardo Sáenz | No consta |
+| [2406](https://normas.gba.gob.ar/ar-b/ley/1891/2406/14093) | 16/06/1891 | 17/06/1891 | Servicio de anualidades vencidas del banco hipotecario. | Eduardo Sáenz | No consta |
+| [2407](https://normas.gba.gob.ar/ar-b/ley/1891/2407/14110) | 11/06/1891 | 18/06/1891 | Venta de un terreno escolar en mercedes y construccion de un edificio para escuela rural. | Eduardo Sáenz | No consta |
+| [2408](https://normas.gba.gob.ar/ar-b/ley/1891/2408/14126) | 23/06/1891 | 25/06/1891 | Plazo para pago de impuesto. | Eduardo Sáenz | No consta |
+| [2409](https://normas.gba.gob.ar/ar-b/ley/1891/2409/14143) | 06/07/1891 | 08/07/1891 | Licencia a las pensionistas dolores y esther de la vega para residir en buenos aires. | Eduardo Sáenz | No consta |
+| [2410](https://normas.gba.gob.ar/ar-b/ley/1891/2410/14160) | ilegible en OCR | 08/07/1891 | Licencia al jubilado pedro lacabanne para residir en buenos aires. | ilegible en OCR | No consta |
+| [2411](https://normas.gba.gob.ar/ar-b/ley/1891/2411/14176) | ilegible en OCR | 08/07/1891 | Derogacion de la ley 1666 sobre empedrado en los municipios. | ilegible en OCR | No consta |
+| [2412](https://normas.gba.gob.ar/ar-b/ley/1891/2412/14193) | ilegible en OCR | 10/07/1891 | Supresion de partidas del presupuesto de 1891. | ilegible en OCR | No consta |
+| [2413](https://normas.gba.gob.ar/ar-b/ley/1891/2413/14209) | 14/07/1891 | 14/07/1891 | Servicio de cedulas del banco hipotecario. | Eduardo Sáenz | No consta |
+| [2414](https://normas.gba.gob.ar/ar-b/ley/1891/2414/14226) | 29/05/1891 | 29/05/1891 | Derogacion de los articulos 163 y 168 de la ley 2337 sobre contabilidad. | Eduardo Sáenz | No consta |
+| [2415](https://normas.gba.gob.ar/ar-b/ley/1891/2415/14242) | 31/07/1891 | 01/08/1891 | Restablecimiento de las costas de actuacion. | Eduardo Sáenz | No consta |
+| [2416](https://normas.gba.gob.ar/ar-b/ley/1891/2416/14259) | 31/07/1891 | 01/08/1891 | Creacion del partido de general belgrano. | Eduardo Sáenz | No consta |
+| [2417](https://normas.gba.gob.ar/ar-b/ley/1891/2417/14276) | 03/08/1891 | 04/08/1891 | Tarifa portuaria de la plata para 1891. | Eduardo Sáenz | No consta |
+| [2418](https://normas.gba.gob.ar/ar-b/ley/1891/2418/14292) | 20/08/1891 | 22/08/1891 | Plazo para pago de contribucion directa y patentes. | Eduardo Sáenz | No consta |
+| [2419](https://normas.gba.gob.ar/ar-b/ley/1891/2419/14308) | 28/08/1891 | 01/09/1891 | Prorroga de sesiones legislativas periodo xxxviii. | Eduardo Sáenz | No consta |
+| [2420](https://normas.gba.gob.ar/ar-b/ley/1891/2420/14324) | ilegible en OCR | 01/09/1891 | Subsidio a la sociedad de beneficencia de la plata. | Eduardo Sáenz | No consta |
+| [2421](https://normas.gba.gob.ar/ar-b/ley/1891/2421/14342) | 04/09/1891 | 10/09/1891 | Creacion del partido de saavedra. | Eduardo Sáenz | No consta |
+| [2422](https://normas.gba.gob.ar/ar-b/ley/1891/2422/14359) | 04/09/1891 | 12/09/1891 | Subsidio a la viuda e hijos de guillermo ball. | Eduardo Sáenz | No consta |
+| [2423](https://normas.gba.gob.ar/ar-b/ley/1891/2423/14376) | 10/09/1891 | 15/09/1891 | Fija los límites del partido de florencio varela. | Benjamín C. González | No consta |
+| [2424](https://normas.gba.gob.ar/ar-b/ley/1891/2424/14393) | 10/09/1891 | — | Subvencion al instituto de sordomudos de la plata. | Benjamín C. González | No consta |
+| [2425](https://normas.gba.gob.ar/ar-b/ley/1891/2425/14410) | 17/09/1891 | 18/09/1891 | Modificacion del articulo 16 de la ley 2378 sobre registro de la propiedad. | Benjamín C. González | Materia de su oficio (Registro de la Propiedad). Voto: PENDIENTE. |
+| [2426](https://normas.gba.gob.ar/ar-b/ley/1891/2426/14428) | 19/09/1891 | 19/09/1891 | Reapertura del padron electoral. | Benjamín C. González | No consta |
+| [2427](https://normas.gba.gob.ar/ar-b/ley/1891/2427/14447) | ilegible en OCR | 29/09/1891 | Denominacion de general paz al partido de ranchos. | ilegible en OCR | No consta |
+| [2428](https://normas.gba.gob.ar/ar-b/ley/1891/2428/14465) | ilegible en OCR | 29/09/1891 | Creacion del partido de general alvarado. | ilegible en OCR | No consta |
+| [2429](https://normas.gba.gob.ar/ar-b/ley/1891/2429/14483) | 05/11/1891 | 06/10/1891 | Formacion del padron de extranjeros. | Eduardo Sáenz | No consta |
+| [2430](https://normas.gba.gob.ar/ar-b/ley/1891/2430/14504) | 05/11/1891 | 06/10/1891 | Restablecimiento de la feria judicial. | Eduardo Sáenz | No consta |
+| [2431](https://normas.gba.gob.ar/ar-b/ley/1891/2431/14521) | ilegible en OCR | 06/10/1891 | Prorrogando el plazo establecido por el articulo 11 de la ley 2413 sobre pago de interes punitorio al banco hipotecario. | ilegible en OCR | No consta |
+| [2432](https://normas.gba.gob.ar/ar-b/ley/1891/2432/14539) | ilegible en OCR | 06/10/1891 | Licencia a la pensionista faustina sarmiento de belin para residir en buenos aires. | Eduardo Sáenz | No consta |
+| [2433](https://normas.gba.gob.ar/ar-b/ley/1891/2433/14557) | 05/11/1891 | 08/10/1891 | Plazo para pago de contribucion directa. | Eduardo Sáenz | No consta |
+| [2434](https://normas.gba.gob.ar/ar-b/ley/1891/2434/14576) | ilegible en OCR | 08/10/1891 | Plazo para inscripcion de titulos de propiedad. | Eduardo Sáenz | No consta |
+| [2435](https://normas.gba.gob.ar/ar-b/ley/1891/2435/14593) | ilegible en OCR | 17/10/1891 | Aceptacion de las bases de la ley nacional 2789 y nuevo regimen del banco de la provincia. | ilegible en OCR | No consta |
+| [2436](https://normas.gba.gob.ar/ar-b/ley/1891/2436/14611) | 12/11/1891 | 17/10/1891 | Licencia a la jubilada carmen arneaud para residir fuera de la provincia. | Eduardo Sáenz | No consta |
+| [2437](https://normas.gba.gob.ar/ar-b/ley/1891/2437/14629) | 19/11/1891 | 22/10/1891 | Creacion del partido de general pinto y denominando general lavalle al partido de ajo. | Eduardo Sáenz | No consta |
+| [2438](https://normas.gba.gob.ar/ar-b/ley/1891/2438/14647) | 19/11/1891 | 23/10/1891 | Aumento de presupuesto para estudios y amojonamiento de caminos. | Eduardo Sáenz | No consta |
+| [2439](https://normas.gba.gob.ar/ar-b/ley/1891/2439/14665) | ilegible en OCR | 26/10/1891 | Se autoriza la venta de un terreno escolar en maipu y un edificio perteneciente al consejo escolar. | ilegible en OCR | No consta |
+| [2440](https://normas.gba.gob.ar/ar-b/ley/1891/2440/14683) | 26/11/1891 | 28/10/1891 | Admision de cedulas para cancelacion de hipotecas. | Eduardo Sáenz | No consta |
+| [2441](https://normas.gba.gob.ar/ar-b/ley/1891/2441/14703) | 26/11/1891 | 28/10/1891 | Licencia al jubilado manuel escobar para residir fuera de la capital. | Eduardo Sáenz | No consta |
+| [2442](https://normas.gba.gob.ar/ar-b/ley/1891/2442/14721) | 29/11/1891 | 31/10/1891 | Gastos para combatir la invasion de langosta. | Eduardo Sáenz | No consta |
+| [2443](https://normas.gba.gob.ar/ar-b/ley/1891/2443/14739) | ilegible en OCR | 31/10/1891 | Suspension de sueldos y partidas del presupuesto de 1891. | ilegible en OCR | No consta |
+| [2444](https://normas.gba.gob.ar/ar-b/ley/1891/2444/14756) | 30/11/1891 | 17/11/1891 | Requisitos para optar al titulo de escribano publico. | Eduardo Sáenz | Intervino en el debate en Diputados (crónica de *La Prensa*, 26/8/1891): defendió artículos del proyecto originario. HIPÓTESIS FUERTE de que es el mismo proyecto. |
+| [2445](https://normas.gba.gob.ar/ar-b/ley/1891/2445/14772) | ilegible en OCR | 04/11/1891 | Cesion de chacras baldias a la municipalidad de lincoln. | ilegible en OCR | No consta |
+| [2446](https://normas.gba.gob.ar/ar-b/ley/1891/2446/14788) | 04/12/1891 | 06/11/1891 | Remuneracion al personal del registro de la propiedad y derogacion del articulo 28 de la ley 2378 sobre creacion de oficinas del mismo. | Eduardo Sáenz | Materia de su oficio (Registro de la Propiedad). Voto: PENDIENTE. |
+| [2447](https://normas.gba.gob.ar/ar-b/ley/1891/2447/14804) | 30/11/1891 | 06/11/1891 | Licencia al jubilado mariano ruiz huidobro para residir fuera de la capital. | Eduardo Sáenz | No consta |
+| [2448](https://normas.gba.gob.ar/ar-b/ley/1891/2448/14820) | [OCR: doce de novjenire] | 20/11/1891 | Patentes para 1892 | Benjamín C. González | No consta |
+| [2449](https://normas.gba.gob.ar/ar-b/ley/1891/2449/14837) | 12/12/1891 | 20/11/1891 | Derecho de puerto y muelles de la plata para 1892. | Benjamín C. González | No consta |
+| [2450](https://normas.gba.gob.ar/ar-b/ley/1891/2450/14853) | 30/13/1891 | 31/12/1891 | Papel sellado para 1892. | Eduardo Sáenz | No consta |
+| [2451](https://normas.gba.gob.ar/ar-b/ley/1892/2451/14869) | 03/02/1892 | 05/02/1892 | Impuesto sobre la renta de titulos. | Eduardo Sáenz | No consta |
+| [2452](https://normas.gba.gob.ar/ar-b/ley/1892/2452/14885) | ilegible en OCR | 05/02/1892 | Refuerzo de partidas, presupuesto de 1891. | ilegible en OCR | No consta |
+| [2453](https://normas.gba.gob.ar/ar-b/ley/1892/2453/14902) | 03/02/1892 | 06/02/1892 | Contribucion directa para 1892. | Eduardo Sáenz | No consta |
+| [2454](https://normas.gba.gob.ar/ar-b/ley/1892/2454/14919) | ilegible en OCR | 08/02/1892 | Presupuesto general para 1892. | ilegible en OCR | No consta |
+| [2455](https://normas.gba.gob.ar/ar-b/ley/1892/2455/14935) | ilegible en OCR | 08/02/1892 | Presupuesto legislativo para 1892. | ilegible en OCR | No consta |
+| [2456](https://normas.gba.gob.ar/ar-b/ley/1892/2456/14951) | ilegible en OCR | 08/02/1892 | Presupuesto escolar para 1892. | ilegible en OCR | No consta |
+| [2457](https://normas.gba.gob.ar/ar-b/ley/1892/2457/14967) | 09/06/1892 | 14/06/1892 | Supresion de partidas del presupuesto de 1892. | Casimiro Villamayor (h.) | No consta |
+| [2458](https://normas.gba.gob.ar/ar-b/ley/1892/2458/14984) | 09/06/1892 | 14/06/1892 | Supresion de partidas del presupuesto de 1892. | Casimiro Villamayor (h.) | No consta |
+| [2459](https://normas.gba.gob.ar/ar-b/ley/1892/2459/15000) | ilegible en OCR | 02/07/1892 | Creditos suplementarios, presupuesto legislativo de 1892. | Julio Llanos | No consta |
+| [2460](https://normas.gba.gob.ar/ar-b/ley/1892/2460/15016) | ilegible en OCR | 15/07/1892 | Creacion del partido de pehuajo y fundacion de la colonia del mismo nombre. | ilegible en OCR | No consta |
+| [2461](https://normas.gba.gob.ar/ar-b/ley/1892/2461/15032) | ilegible en OCR | 05/08/1892 | Donacion de tierras a la sociedad de beneficencia de la plata. | ilegible en OCR | No consta |
+| [2462](https://normas.gba.gob.ar/ar-b/ley/1892/2462/15048) | ilegible en OCR | 05/08/1892 | Supresion del fiscal de camaras y creacion de juzgados y puestos en el departamento de la capital. | ilegible en OCR | No consta |
+| [2463](https://normas.gba.gob.ar/ar-b/ley/1892/2463/15065) | 30/05/1892 | 11/08/1892 | Aumento de subvencion a la sociedad de beneficencia de la plata (presupuesto de 1892). | Nicasio V. Carbonell | No consta |
+| [2464](https://normas.gba.gob.ar/ar-b/ley/1892/2464/15081) | ilegible en OCR | 12/08/1892 | Contribucion mensual para creacion y sostenimiento de la escuela normal de la provincia. becas. | ilegible en OCR | No consta |
+| [2465](https://normas.gba.gob.ar/ar-b/ley/1892/2465/15098) | ilegible en OCR | 17/08/1892 | Licencia al jubilado tomas isla para residir en la capital federal. | ilegible en OCR | No consta |
+| [2466](https://normas.gba.gob.ar/ar-b/ley/1892/2466/15114) | ilegible en OCR | 23/08/1892 | Contribucion para construccion de un puente sobre el rio colorado. | ilegible en OCR | No consta |
+| [2467](https://normas.gba.gob.ar/ar-b/ley/1892/2467/15130) | [OCR: diecinueye de agosto] | 23/08/1892 | Prorroga de sesiones legislativas periodo xxxix. | Casimiro Villamayor (h.) | No consta |
+| [2468](https://normas.gba.gob.ar/ar-b/ley/1892/2468/15146) | 20/08/1892 | 27/08/1892 | Derechos de entrada y estadia por exportacion de hacienda por el puerto de la plata. | Casimiro Villamayor (h.) | No consta |
+| [2469](https://normas.gba.gob.ar/ar-b/ley/1892/2469/15163) | ilegible en OCR | 06/09/1892 | Reapertura del padron para 1892. | ilegible en OCR | No consta |
+| [2470](https://normas.gba.gob.ar/ar-b/ley/1892/2470/15179) | ilegible en OCR | 15/09/1892 | Establecimientos para escuelas practicas de agricultura y ganaderia. | ilegible en OCR | No consta |
+| [2471](https://normas.gba.gob.ar/ar-b/ley/1892/2471/15195) | 22/09/1892 | 18/10/1892 | Subvencion al hospital de san nicolas. | Casimiro Villamayor (h.) | No consta |
+| [2472](https://normas.gba.gob.ar/ar-b/ley/1892/2472/15211) | 25/11/1892 | 27/10/1892 | Rescision del contrato con jorge gianolla sobre ferrocarril de saladillo a sierras bayas. | Casimiro Villamayor (h.) | No consta |
+| [2473](https://normas.gba.gob.ar/ar-b/ley/1892/2473/15227) | ilegible en OCR | 28/10/1892 | Derogacion del articulo 60 de la ley 2450 sobre papel sellado y articulo 18 de la ley 2454 de presupuesto. | ilegible en OCR | No consta |
+| [2474](https://normas.gba.gob.ar/ar-b/ley/1892/2474/15243) | 27/11/1892 | 31/10/1892 | Creacion del partido de colon. | Casimiro Villamayor (h.) | No consta |
+| [2475](https://normas.gba.gob.ar/ar-b/ley/1892/2475/15260) | 27/11/1892 | 31/10/1892 | Licencia al jubilado clemente b. mendizabal para residir en la capital federal. | Casimiro Villamayor (h.) | No consta |
+| [2476](https://normas.gba.gob.ar/ar-b/ley/1892/2476/15277) | ilegible en OCR | 31/10/1892 | Licencia al jubilado juan sustaita para residir fuera de la provincia. | Casimiro Villamayor (h.) | No consta |
+| [2477](https://normas.gba.gob.ar/ar-b/ley/1892/2477/15294) | 27/11/1892 | 31/10/1892 | Licencia a la jubilada carolina lavalle de del campo para residir fuera de la provincia. | Casimiro Villamayor (h.) | No consta |
+| [2478](https://normas.gba.gob.ar/ar-b/ley/1892/2478/15311) | ilegible en OCR | 04/11/1892 | Licencia a la pensionista cecilia fernandez para residir fuera de la provincia. | ilegible en OCR | No consta |
+| [2479](https://normas.gba.gob.ar/ar-b/ley/1892/2479/15329) | ilegible en OCR | 03/11/1892 | Plazo para inscripcion de titulos de propiedad. | Casimiro Villamayor (h.) | No consta |
+| [2480](https://normas.gba.gob.ar/ar-b/ley/1892/2480/15346) | [OCR: veintian de novismbre] | 23/11/1892 | Credito suplementario de 1172500 pesos, presupuesto de 1892, para reforzar partidas. | Casimiro Villamayor (h.) | No consta |
+| [2481](https://normas.gba.gob.ar/ar-b/ley/1892/2481/15363) | 05/13/1892 | 06/12/1892 | Obligacion de extinguir la langosta. | Casimiro Villamayor (h.) | No consta |
+| [2482](https://normas.gba.gob.ar/ar-b/ley/1892/2482/15380) | 20/13/1892 | 22/12/1892 | Pago de personal y gastos autorizados por la ley 2462, sobre juzgados de la capital. | Julio Llanos | No consta |
+| [2483](https://normas.gba.gob.ar/ar-b/ley/1892/2483/15396) | 20/13/1892 | 22/12/1892 | Venta de tierras a justo p. hernandez en olavarria. | Julio Llanos | No consta |
+| [2484](https://normas.gba.gob.ar/ar-b/ley/1892/2484/15412) | ilegible en OCR | 29/12/1892 | Presupuesto e impuestos para 1893. | ilegible en OCR | No consta |
+| [2485](https://normas.gba.gob.ar/ar-b/ley/1893/2485/15428) | ilegible en OCR | 04/01/1893 | Credito suplementario de 12.000 pesos, al presupuesto legislativo de 1892 para pagos de publicaciones de sesiones. | Casimiro Villamayor (h.) | No consta |
+| [2486](https://normas.gba.gob.ar/ar-b/ley/1893/2486/15445) | ilegible en OCR | 17/01/1893 | (ley 2722 deroga disposiciones de la presente con excepciones) obras de desagüe en el sud de la provincia. | ilegible en OCR | No consta |
+| [2487](https://normas.gba.gob.ar/ar-b/ley/1893/2487/15462) | ilegible en OCR | 19/01/1893 | Presupuesto legislativo para 1893. | ilegible en OCR | No consta |
+| [2488](https://normas.gba.gob.ar/ar-b/ley/1893/2488/15479) | ilegible en OCR | 24/01/1893 | Aprobacion del decreto restableciendo el funcionamiento de los talleres de la imprenta del museo. | Casimiro Villamayor (h.) | No consta |
+| [2489](https://normas.gba.gob.ar/ar-b/ley/1893/2489/15496) | [OCR: treinta y un de ener] | 03/02/1893 | Credito suplementario de 99.690,70 pesos, para pago de deudas al ferrocarril sud. | Julio Llanos | No consta |
+| [2490](https://normas.gba.gob.ar/ar-b/ley/1893/2490/15512) | ilegible en OCR | 03/02/1893 | Pago en bonos o cupones de los servicios adeudados al banco hipotecario, hasta el 14 de julio de 1891. cancelacion de su deuda con el banco de la provincia. arreglos con los deudores, etc. | ilegible en OCR | No consta |
+| [2491](https://normas.gba.gob.ar/ar-b/ley/1893/2491/15528) | 31/01/1893 | 03/02/1893 | Organizacion de la oficina de asuntos legales del banco de la provincia. | Julio Llanos | No consta |
+| [2492](https://normas.gba.gob.ar/ar-b/ley/1893/2492/15545) | 09/02/1893 | 16/02/1893 | Presupuesto de la escuela normal. | Julio Llanos | No consta |
+| [2493](https://normas.gba.gob.ar/ar-b/ley/1893/2493/15561) | ilegible en OCR | 01/03/1893 | Aumento de sueldo a los docentes de la provincia. | ilegible en OCR | No consta |
+| [2494](https://normas.gba.gob.ar/ar-b/ley/1893/2494/15578) | 27/02/1893 | 01/03/1893 | Personal y gastos autorizados por ley 2378, sobre registro de la propiedad. | Julio Llanos | Materia de su oficio (Registro de la Propiedad). Voto: PENDIENTE. |
+| [2495](https://normas.gba.gob.ar/ar-b/ley/1893/2495/15595) | 29/05/1893 | 31/05/1893 | Aumento de subvencion a la sociedad de beneficencia de la plata. (presupuesto de 1893). | Eduardo Sáenz | No consta |
+
+---
+
+## 5. Tabla de comisiones integradas
+
+| Comisión | Fecha de designación | Compañeros | Fuente | Estatus |
+|---|---|---|---|---|
+| — | — | — | — | **PENDIENTE.** Cero en 564 números de *La Prensa*. Requiere el Diario de Sesiones (sesiones de integración de comisiones de mayo de 1891, 1892 y 1893) |
+
+Indicio indirecto: en el debate de la ley de escribanos (25/8/1891) el miembro informante fue Calderón y Jordan habló **contra** el despacho de la comisión. No parece que integrara la comisión que lo firmó.
+
+---
+
+## 6. Correcciones a lo ya escrito del Capítulo IV
+
+Sin acceso a los borradores, las formulo contra lo que trae el encargo.
+
+1. **CORRECCIÓN — Pilar no era parte de la 1.ª sección en 1891.**
+   - Por la Ley 2399, Pilar estaba en la 2.ª. Julio fue electo por la 1.ª, la de Luján.
+   - Toda frase que diga que representó a Pilar, o que la 1.ª sección incluía Pilar, hay que corregirla.
+   - La delegación del Pilar ante la Unión Provincial (diciembre de 1893) es otra cosa y sigue en pie.
+2. **CORRECCIÓN — El cese del 25/7/1893 no fue por un acto de intervención de ese día.**
+   - Ese día no hubo intervención: la Cámara sesionó y sancionó una minuta contra el gobierno nacional.
+   - La intervención es la Ley 2947 (10/14 de agosto) y la caducidad, los decretos de Olivera (28/8).
+   - Redacción sugerida: «su mandato terminó de hecho con la última sesión del 25 de julio de 1893, y de derecho con la caducidad de los poderes provinciales que trajo la intervención nacional».
+3. **AGREGADO que matiza el cese — Julio estuvo en la Cámara el 16/8/1893.** Si el capítulo dice que dejó la banca el 25 de julio, hay que agregar que tres semanas después estuvo entre los diputados que dejaron el recinto bajo la intimación del ejército.
+4. **CORRECCIÓN — La hipótesis «período = año − 1872» es falsa.** 1891 es el período XXXVIII, 1892 el XXXIX y 1893 el XL.
+5. **PRECISIÓN — Presidentes de la Cámara.** No conviene copiar la lista de Wikipedia sin matices (ver C1). Sáenz firma también en mayo de 1893 y la sesión del 25/7/1893 la presidió Carbonell.
+6. **PRECISIÓN — Filiación política en 1891-1893.** Julio entra como candidato **situacionista** (Partido Provincial de Costa) dentro de la lista mixta, firma con la mayoría provincial en 1892 y termina en la **Unión Provincial** en diciembre de 1893. Esto refuerza el «Telegrama de Adulación» del 1/11/1892 como de Julio I.
+7. **AGREGADO — Escribano del Banco Hipotecario desde septiembre de 1891.** Cargo nuevo, que no estaba en el perfil.
+8. **ADVERTENCIA — El artículo de Barba y Mamblona sobre la «anulación de las elecciones del 29 de marzo»** (*Anuario IHA* 1, 2000) se refiere a **1908**, no a 1891. No usarlo.
+
+---
+
+## Anexo A — Resultados negativos y bloqueos
+
+### A.1 Tabla de resultados negativos
+
+| Corpus | Cadena | Años | Resultado |
+|---|---|---|---|
+| *La Prensa*, 564 números (1/4/1891-31/12/1893, Internet Archive) | `Jord[aáà]n`, `Jordau`, `Jordon`, `Iordan`, `Yordan`, `Jordun`, `Jordao`, `Jord..n`, con guiones de fin de línea unidos | 1891-1893 | 106 coincidencias. Las de Julio están en el informe. Las demás son el R. P. Camilo Jordán, López Jordán, Juan Manuel Jordán (contador, avisos), Juan R. Jordán (Pilar), Pastor Jordán, Vicente R. Jordán y otros |
+| *La Prensa*, mismo corpus | Jordan dentro de nóminas de comisiones (`Comision de Legislacion/Hacienda/Peticiones/Poderes…`, `comisiones permanentes`) | 1891-1893 | 0 |
+| *La Prensa*, julio a octubre de 1893 | «Julio Jordan» (lectura del asistente) | 1893 | 0. Corrección propia: el 17/8/1893 aparece «Julia Jordan» (OCR) en la lista de diputados |
+| *La Prensa*, 28/4/1891 | `Jord` y variantes | 1891 | 0 por la búsqueda automática. **Corrección:** la lectura manual encontró «Julodordas» (= Julio Jordan) en el art. 1 del dictamen. Moraleja: el cero de una búsqueda por cadena en este OCR no es concluyente |
+| *La Prensa*, 20/3/1891 (lista del Partido Provincial) | `Jord` | 1891 | 0 (OCR ilegible) |
+| *La Prensa*, sesión del 25/7/1893 | `Jord` | 1893 | 0 (lista de asistentes ilegible) |
+| *La Prensa* | `La Verdad` + Luján / imprenta | 1891-1893 | 0 pertinente |
+| *Boletín Oficial* de la Nación, 58 números (6/7-3/10/1893) | `Jordan`, `Jordau`, `Iordan` | 1893 | Solo causas judiciales de la Capital y el R. P. Camilo Jordán |
+| Búsqueda de texto completo de Internet Archive | `"Julio Jordan"`, `"Julio Jordán"`, `"diputado Jordan"`, `"escribano Jordan"` | todos | Ruido: «Julio Jordán» es el nombre del Detective Marciano en historietas traducidas. Nada de 1891-1893 |
+| Búsqueda de texto completo de Internet Archive | `"diputado Jordan"` | todos | 21 resultados, ninguno de Buenos Aires 1891-1893 |
+| Búsqueda de texto completo de Internet Archive | `"Gabino Cueli" "Horacio Calderon" Jordan` | todos | 0 |
+| Metadatos de Internet Archive | *Registro Oficial* / *Memoria de Gobierno* de Buenos Aires | 1889-1895 | 0 |
+| hcdiputados-ba.gov.ar, página `libros` | Diarios de Sesiones anteriores a 1946 | 1891-1893 | 0: el listado empieza el 8/5/1946 (período 90) |
+| hcdiputados-ba.gov.ar | Nóminas históricas de presidentes | — | No existen en el sitio |
+| normas.gba.gob.ar | Leyes con sanción entre el 1/6/1893 y el 1/6/1894 | 1893-94 | 0 (de la 2495 se salta a la 2496, promulgada el 2/6/1894) |
+| Búsqueda web estándar y ampliada | `"Julio Jordan" diputado provincial Buenos Aires 1891` | — | 0 |
+| Búsqueda web | `elecciones 29 de marzo de 1891 provincia de Buenos Aires diputados "primera sección"` | — | 0 directo (solo leyes posteriores y el artículo de 1908) |
+| Búsqueda web | Cucchi y Rojkind, *Prohistoria* 38 | — | 0 (no localizado) |
+| Sommariva, *Historia de las intervenciones federales*, v. 1 | Buenos Aires 1893 | — | No cubre 1893 |
+
+### A.2 Repositorios bloqueados
+
+No cuentan como cero: hay que reintentarlos desde otra red o en persona.
+
+- `intranet.hcdiputados-ba.gov.ar`: no se pudieron probar URLs de diarios antiguos.
+- `koha.senado-ba.gov.ar`: catálogo de la Biblioteca del Senado.
+- `sedici.unlp.edu.ar`: incluye «La ciudad de La Plata y los hechos revolucionarios de 1893».
+- `cdsa.aacademica.org`: «Gobernabilidad… 1880-1904».
+- `trabajosycomunicaciones.fahce.unlp.edu.ar` y `congresos.fahce.unlp.edu.ar`: Hirsch, sobre elecciones de 1890-1898.
+- `www3.hcdn.gob.ar` y `bcn.gob.ar`.
+- `digital.iai.spk-berlin.de`: *Caras y Caretas*, *PBT*, *Fray Mocho*.
+- `trapalanda.bn.gov.ar` y `catalogo.bn.gov.ar`.
+- HathiTrust (403), FamilySearch (403), Hemeroteca Digital de la BNE (403), Redalyc (403), Dialnet (503) y API de Google Books (429).
+- Imágenes de página de Internet Archive (`ia8xxxx.us.archive.org`).
+- Wikisource y en.wikipedia.
+- OldNews: la portada responde, pero no se buscó (requiere sesión). Rige la regla de fechas.
+
+---
+
+## Anexo B — Próximos pasos, por prioridad
+
+### Por correo
+1. **Dirección de Información Legislativa** (infoleg@hcdiputados-ba.gov.ar), ya en curso. Pedido concreto, en este orden:
+   - Diario de Sesiones de la sesión del 28/4/1891 (dictamen de la Comisión de Poderes: los 13 electos de la 1.ª sección) y del 30/4/1891 (juramento y autoridades).
+   - Sesión de integración de comisiones de mayo de 1891, 1892 y 1893.
+   - Sesión del **4/8/1891** (moción Niño, con el texto de la exposición del presidente municipal de Luján).
+   - Sesión del **25/8/1891** (discurso de Jordan sobre los escribanos).
+   - Sesión de **septiembre de 1891**, por si se trató la escribanía del Banco Hipotecario.
+   - Sesión del **25/7/1893** (minuta, asistencia y votación).
+   - Acta o constancia de la reunión del **16/8/1893**.
+   - Índice de oradores y de proyectos de 1891-1893, si existe.
+2. **Biblioteca del Senado PBA** (refbiblio@senado-ba.gov.ar): de qué fuente sacan «cese 25/7/1893 por intervención». ¿Ficha interna, Diario de Sesiones o compilación? Eso confirma o descarta la lectura de E2.
+3. **Archivo Histórico de la Provincia (AHPBA, La Plata):**
+   - *Registro Oficial* 1891: decreto del 27/2/1891.
+   - *Registro Oficial* 1893: decreto de Costa e Irigoyen sobre solares, decretos de Olivera del 28/8/1893 y resolución de López del 24/11/1893.
+   - Expediente de concesión de la escribanía del Banco Hipotecario (septiembre de 1891).
+4. **Museo y Archivo de Luján / Municipalidad de Luján:** actas del Concejo Deliberante de julio de 1891, por la elección municipal y la exposición del presidente municipal al comisario. Prensa de Luján de 1891: ¿el «diario de Lujan» citado por Niño es *La Verdad* u otro?
+5. **Colegio de Escribanos de la PBA y Archivo de Tribunales de Mercedes:** protocolos del Registro N.º 1 de Luján, 1891-1893. Quién firma y si hay regente.
+
+### En persona en La Plata
+6. **Dirección de Información Legislativa:** consulta sin turno, en diciembre de 8 a 20 h y en enero de 9 a 15 h. Llevar la lista del punto 1 y fotografiar:
+   - las páginas de la sesión del 4/8/1891;
+   - las páginas de la sesión del 25/8/1891;
+   - las nóminas de comisiones.
+7. **Biblioteca del Senado:** Diarios de Sesiones impresos (mismo listado) y *Leyes del Estado y Provincia de Buenos Aires*, períodos XXXVIII-XL.
+8. **AHPBA:** ver el punto 3.
+
+### Por web, desde una red sin bloqueos
+9. **Internet Archive desde la PC del proyecto: imágenes de *La Prensa*** para cotejar las citas. Prioridad: 25/3, 29/3 y 28/4/1891; 5/8, 26/8 y 17/9/1891; 31/1 y 25/3/1892; 23/7, 26/7 y 17/8/1893; 25/11 y 11/12/1893. URL: `https://archive.org/details/LaPrensa_BuenosAires_AAAAMMDD`.
+10. **HathiTrust y Google Books:** *Leyes del Estado y Provincia de Buenos Aires* y *Registro Oficial* 1891-1893; Navarro Viola, *Anuario de la prensa argentina* (1896), por la imprenta de *La Verdad*.
+11. **IAI Berlín:** *Caras y Caretas* y *Fray Mocho*, para la retrospectiva («ex-diputado provincial»).
+12. **SEDICI y cdsa.aacademica:** las dos piezas sobre 1893 y la de Hirsch sobre elecciones.
+13. **FamilySearch con sesión:** bautismos de hijos de Julio Jordán y Josefa Cano, 1891-1893 (Luján y La Plata).
+14. **Hemeroteca de la BNMM:** *El Día* y *La Mañana* de La Plata, 26/7 y 17/8/1893. Son una segunda fuente para la sesión del 25/7 y la protesta del 16/8.
+
+### Frentes nuevos que abrió esta corrida
+- Elección municipal de Luján de 1891 y el choque con el presidente municipal.
+- Escribanía del Banco Hipotecario (1891-1893): ¿hasta cuándo?
+- Decreto del 23/7/1893 sobre donación de solares: ¿qué pueblo era?
+- Juan R. Jordan, comandante militar del Pilar en 1893: ¿parentesco?
+- Vicente A. Merlo, secretario del Senado y co-delegado de Julio en la Unión Provincial.
+- La candidatura Sáenz Peña en Luján (enero de 1892).
+
+---
+
+## Anexo C — Fuentes
+
+### Fuentes primarias usadas
+
+| Fuente | Fecha del documento | Repositorio y signatura o enlace | Qué se usó |
+|---|---|---|---|
+| Biblioteca del Senado PBA, Referencia | Mail del 17/12/2026 | Gmail del Capitán | Elección, incorporación y cese |
+| Dirección de Información Legislativa, Diputados PBA | Mail del 18/12/2026 | Gmail del Capitán | Diarios no digitalizados; consulta presencial |
+| *La Prensa* (Buenos Aires) | 28/2/1891-11/12/1893 | Internet Archive, colección `la-prensa`, `LaPrensa_BuenosAires_AAAAMMDD` | Ver las fechas en el cuerpo y en `fuentes/la-prensa_ocr/` |
+| *Leyes del Estado y Provincia de Buenos Aires*, períodos XXXVII-XLI | 1890-1894 | Escaneos en normas.gba.gob.ar (fichas en la tabla de la sección 4) | Leyes 2399 y 2403-2496, firmas y fechas |
+| Constitución de la Provincia de Buenos Aires (1889) | Edición de 1898 | https://archive.org/details/constitucinnaci00argegoog | Arts. 65, 73, 78, 79 y 82 |
+| *Intervenciones del Gobierno Federal en las provincias* (Ministerio del Interior) | 1904, t. I | https://archive.org/details/intervencionesd00integoog | Ley 2947 y decreto de Olivera (pp. 462-464, verificado). Lo demás, según el asistente |
+| *Colección de leyes y decretos militares*, t. 3 | 1898 | https://archive.org/details/coleccindeleye03domiuoft | Decretos de desarme del 8/7 y 25/7/1893 |
+| *Boletín Oficial* de la República Argentina | Julio a octubre de 1893 | Internet Archive, `Boletin_Oficial_Republica_Argentina_1ra_seccion_AAAA-MM-DD` | Debate y sanción de la intervención |
+| *Oratoria argentina*, t. IV (N. Carranza) | — | https://archive.org/details/oratoriaargenti01carrgoog | Telegrama de Costa del 30/7 y renuncia del 5/8/1893 |
+| Julio A. Costa, *Hojas de mi diario* | 1929 | https://archive.org/details/hojasdemidiariod00cost | Memoria tardía del rechazo de la intervención el 30/7 |
+| *Adhesiones á la venta de los ferro-carriles de la provincia* | La Plata, 1889 | https://archive.org/details/adhesioneslave00gonn | «Julio Jordán» firmando desde Luján a favor de Paz (fuera de período; HIPÓTESIS FUERTE) |
+
+### Bibliografía secundaria consultada
+- Barba, F. E. y Mamblona, M. del C., «El gobierno de Ignacio D. Irigoyen…», *Anuario IHA* 1 (2000), https://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.2909/pr.2909.pdf. Trata 1908: no aplica.
+- Barba, F. E., «Una constante en la política bonaerense: fraudes y componendas (1890-1906)», *Anuario IHA* 4 (2004), https://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.3246/pr.3246.pdf
+
+### Huecos abiertos
+- Diario de Sesiones de Diputados 1891-1893: completo.
+- *Registro Oficial* 1891 y 1893.
+- Prensa de La Plata (*El Tribuno*, *El Día*) y de Luján.
+- *La Nación* 1891-1893: no se localizó digitalizada en un repositorio accesible.
+- Cucchi y Rojkind (*Prohistoria* 38).
+- Hirsch, sobre elecciones de 1890-1898.
+
+---
+
+## Anexo D — Registro de consultas
+Está en `registro_de_consultas.md`, en esta misma carpeta.
