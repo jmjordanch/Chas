@@ -1,0 +1,92 @@
+Diario de Sesiones de la Cámara de Diputados de la Provincia de Buenos Aires, 1891 (período XXXVIII). Escaneo Google Books C1E7AQAAMAAJ, PDF bajado por el usuario a Drive (Diario_de_Sesiones.pdf, 1029 pp.).
+Páginas del PDF: 811-811. Texto: capa de texto del PDF (pdftotext -layout), sin corregir; las columnas pueden salir entrelazadas.
+La fecha del nombre del archivo sale de la cabecera de la sesión en el propio diario (ver nota en el informe para la Asamblea del 23/3, cuya cabecera impresa dice «1891»).
+
+===== PDF p. 811 =====
+  802                       CAMARA DE DIPUTADOS DE LA PROVINCIA
+
+
+
+Catalina Rodriguez, ley 25 de Setiem-              Ignacio Escobar,       ley 12 de Octubre
+  bre 1876 ....                               21     de 1887 ...                                             30
+Teodora Ferreyra, ley 25 de Setiembre              Eduardo Gigena, ley 27 de Julio de 1875
+  de 1876 ..                                  41     y 12 de Octubre de 1887 .....                          220
+Viuda de Estanislao Palacios, ley 25 de            Marcelino O. Aravena, ley 3 de Noviem-
+   Setiembre de 1889                         160     bre de 1887 ..                                         300
+Marcelina R. de Galiano, ley 8 de Noviem-          Ramon Hermida, ley 3 de Noviembre
+  bre de 1889 .                               70     de 1887 ..              ....
+                                                                                           .......           80
+Viuda é hijas solteras de Pedro Goyena,             Florencio Gallardo, ley 27 de Octubre
+  ley 8 de Noviembre de 1889 ...   .......   450     de 1887 ..                                             200
+Eufemia A. de Zamorano, ley 8 de No-                Conrado Uzal, ley 27 de Noviembre
+  viembre de 1889 ...                         62      de 1887                                               350
+Mamerta y Paula Serantes, á ps. 75, ley            Macedonio Diaz, ley 7 de Noviembre
+  8 de Noviembre de 1889 .....               150      de 1887 ......                                        200
+Viuda de Avelino Alvarez, ley 8 de No-             German Khur, ley 27 de Agosto de 1887 . 351
+  viembre de 1889 ..                          35   José Molist , ley 25 de Julio de 1887 ...... 75
+Catalina Damiani, ley 8 de Noviembre               Carmelo Alvarez, ley 8 de Octubre de 1887 54
+  de 1889 ...                                100
+                                                   Cecilia Fernandez, ley 3 de Setiembre
+Maria Rivadavia, ley 8 de Noviembre                  de 1887       ...                                 ..    54
+  de 1889 ....                               200   Eugenio Lambin, ley 14 de Octubre
+Hijas y nietos del General Sarmiento, ley            de 1887 ..                                        ..    75
+  8 de Noviembre de 1889 ..                  300
+                                                   Maria C. de Canaveri, ley 1º de Octubre
+Viuda é hijas de M. Perez del Cerro , ley            de 1887 .                                               75
+  8 de Noviembre de 1889 ...                 150   Pedro N. Quevedo, ley 14 de Octubre
+Viuda de Augusto Ferreyra, ley 8 de No-              de 1887                               ...               83
+  viembre de 1889                            100   Francisco Juldain, ley 23 de Setiembre
+Viuda é hijos del doctor Pedro Uriburu ,             de 1887 ...                                       ..    75
+  ley 8 de Noviembre de 1889 ...        ..   413   Eduardo Rexach, ley 10 de Julio de 1888                  200
+Genoveva Viera, ley 8 de Noviembre                 Vicente Liendo , ley 12 de Junio de 1888 .                40
+  de 1889 ..                                  33   Mariano Castellanos, ley 12 de Junio
+Concepcion Cabral, ley 6 de Noviembre                de 1888 ...                                            620
+  de 1875..                                   60   Pedro Bernet, ley 18 de Junio de 1887 .. 331
+                                                   Manuel Escobar, ley 5 de Julio de 1888 .. 620
+                       ITEM 3°                     Luis P. Lucena, ley 5 de Julio de 1888 .... 62
+                                                   Jacoba N. de Gonzalez, ley 12 de Junio
+                  Jubilaciones                       de 1888 ...                                             54
+                                                   Rodolfo Griman, ley 8 de Junio de 1888 ..                 37
+Miguel Garcia Fernandez, ley 10 de No-             José S. Ceballos, ley 5 de Julio de 1888 .               620
+  viembre de 1873 ......                     268   Flora de la Sota del Mármol, ley 5 de Ju-
+Saturnino Salas, ley 7de Octubre de 1873 251          lio de 1888                                            75
+Mariano Beascochea , ley 28 de Octubre             Pedro Passo, ley 30 de Mayo de 1888 ....                 703
+  de 1870 .                             ..   234   Martin Quintana, ley 24 de Agosto
+Pedro R. Rodriguez, ley 28 de Octubre                de 1887 ...                                            124
+  de 1870                                    167   José Cuerda, ley 23 de Agosto de 1888 ...                 75
+Lorenza Alvarez, ley 24 de Agosto de 1868     64   Félix Nechi , ley 18 de Octubre de 1888 ..                75
+Cármen Fernandez, ley 2 de Octubre                 Belisario Gandulfo, ley 5 de Noviembre
+  de 1873 ...                                 41     de 1888                  ..                             75
+Antonio Rodes, ley 31de Octubre de 1887            Clemente B. Mendizabal, ley 5 de Noviem-
+  y 8 de Noviembre de 1889 ..              50        bre de 1888 ..                                          75
+Carlos Eguia, ley 11 de Setiembre de 1879 372      Julia Miranda, ley 5           de Noviembre
+Joaquin Cueto, ley 10 de Noviembre                   de 1888                                                 75
+  de 1873...                                 223   Nicolás Leguizamon, ley 27 de Octubre
+José Lársen , ley 27 de Junio de 1871 .... 223       de 1888                                                124
+José L. Boneo, ley 10 de Noviembre                 Buenaventura Herrera, ley 27 de Octu-
+  de 1873 ...                                322     bre de 1888 ..                                         250
+Ignacio Gaite, ley 18 Setiembre del882       103   Angel Videla, ley 31 de Octubre de 1889. 300
+Francisca G. de Luzuriaga, ley 25 de Se-           Meliton Gaetan, ley 8 de Noviembre
+  tiembre de 1882 ..                          54     de 1889 .....                          ......          150
+Walfrido Rodriguez, ley 30 de Marzo                Juan Sustaita , id id id id .                            250
+  de 1883 ....                                41   Enrique Strou , id id id id                              250
+Felix G. Gonzalez, ley de 6 de Noviembre           Mauricio Correa, id id id id .   ....     .....           85
+  de 1885 ....                               240   Eloy G. Villegas, id id id id ......      .....          130
+Manuel H. Langenheim, ley 26 de Julio              Alberto Segui, id id id id ..                            250
+  de 1887 ...                                703   Pedro A. Duval, id id id id ...                          130
+Tomás Isla, ley 26 de Julio de 1887 ...... 703     Carlos Remy, idid id id                                  300
+Luis G. Pinto, ley 3 de Setiembre de 1887 300      Pedro Berton, id id id id ..                             250
+Federico M. Igarzabal, ley 10 de Agosto            Octavia D. de Diaz, id id id id .             ...         95
+  de 1887 .....                              620   Josefina M. de Tiscornia, id id id id ...                 85
+Juan M. Jordan, ley 6 de Setiembre                 Carlos Glade, id id id id...                             400
+  de 1887 .....                              300   Dolveo Guevara, ley 8 de Noviembre
+Juan J. Biedma, ley 26 de Julio de 1887 200          de 1889 ...                                            250
+Enrique M. Santa Olalla, ley 7 de Octubre          Gregoria Salas , id id id id ........                     95
+ de 1887 .                                   250   Pedro Benoit, id id id id ....                           400
+Eduardo Guido, ley 7 de Octubre de 1887 620        Nicasio Dibur, ley 20 de Setiembre 1889 . 500
+Adolfo Chaves, ley 7 de Octubre de 1887 .    150   Antonio Robinson, ley 14 de Febrero 1890 . 21
+José A. Menendez, ley 23 de Setiembre              Irene M. de Pereyra, ley 23 de Setiembre
+ de 1887 .....                                75     de 1887                                                75
+Daniel Rodriguez, ley 16 de Octubre                Juana L. de Etchaburu, ley 12 de Octu-
+  de 1887 ..                          ...    30      bre de 1887 ..                         ......          75
+

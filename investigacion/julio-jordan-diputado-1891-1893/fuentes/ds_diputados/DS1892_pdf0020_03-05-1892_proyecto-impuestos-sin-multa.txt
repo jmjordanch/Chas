@@ -1,0 +1,198 @@
+Diario de Sesiones de la Cámara de Diputados de la Provincia de Buenos Aires, 1892 (período XXXIX). Escaneo Google Books, PDF bajado por el usuario a Drive (599 pp.; hay un segundo escaneo duplicado de 597 pp.).
+Páginas del PDF: 20-22. Texto: capa de texto del PDF (pdftotext -layout), sin corregir; las columnas pueden salir entrelazadas.
+La fecha del nombre del archivo sale de la cabecera de la sesión en el propio diario (ver nota en el informe para la Asamblea del 23/3, cuya cabecera impresa dice «1891»).
+
+===== PDF p. 20 =====
+                                        NÚMERO 4
+
+              PRIMERA SESION ORDINARIA DEL 3 DE MAYO DE 1892
+
+
+
+                                Presidencia del Sr. Villamayor
+
+
+ SUMARIO-I. Asuntos entrados-II. Se rechaza una mocion del Diputado Llanos para consi-
+              derar sobre tablas una solicitud del Director de la «Revista de Administracion»
+              pidiendo una suscricion á 100 ejemplares-III. Mas asuntos entrados-IV. Se
+              introduce y funda por el señor Diputado Ferrando un proyecto firmado por va-
+              rios para aumentar el sueldo del Corrector de Publicaciones-V. Otro id firma-
+              do tambien por varios y fundado por el señor Diputado Jordan para cobrar sin
+              multa hasta fines del corriente mes los impuestos de Contribucion Directa y
+              Patentes-Se destina á la comision respectiva rechazando una mocion para con-
+              siderarlo sobre tablas.
+
+       PRESENTES
+                      En La Plata, Capital de | MALTER                   ASUNTOS ENTRADOS
+                   la Provincia de Buenos NIÑO
+ PRESIDENTE                                     OBLIGADO               El P. E. acusa recibo
+                   Aires , à los 3 dias del mes PORTELA
+ BLANCAS
+ CARONTI
+                   de Mayo de 1892, reunidos PANELO                 del proyecto de ley sobre
+ CASTRO            å las 2 p. m. en su Sala de PEREIRA              aumento del 25 % de la
+ CUELI              Sesiones , los señores Di- PITA                 suma en que han sido
+ CARBONELL         putados cuyos nombres se QUIROGA                 presupuestados los estu-
+ COLLADO           anotan al margen, dijo el ROBBIO                 dios y amojonamiento de
+ CASAL                SR . PRESIDENTE - Está SAENZ                  las secciones 2ª y 3ª de
+ CALVO
+                   abierta la 1ª Sesion Ordi- SERANTES              caminos de la Provincia,
+ OABRERA
+ DOMINGUEZ
+                   naria con asistencia de TREJO                    que practica el Ingeniero
+                                                   TORRES
+ DOYHENARD         cuarenta y tres señores UGALDE                   señor Jorge Coquet.
+ DELFINO           Diputados .
+                                                                             Al Archivo.
+ DAVEL                Se encuentran ausentes :
+ DONES               Con aviso : Arana (E.),
+ EZCURRA
+                   Arana (B.), Acevedo y Bat-        El P. E. acusa recibo del decreto apro-
+ FRANCO
+ FRIAS
+                   tilana.                         bando las elecciones de Diputados prac-
+ FERRANDO            Sinaviso: Agrelo, Agüe- ticadas el dia 27 de Marzo próximo pasado.
+ GONZALEZ          ro, Almiron, Borbon, Ba-
+                   savilbaso , Caminos , Casal ,              AlArchivo.
+ GOYENA
+ GASCON            Cordero , De Maria, Gil ,
+ GAMES             Guerrero, Hurtado, Justo ,        J. E. Malarino, Director de la «Revista
+ GORNAG
+ GUERRE
+         A         Lynch, Luna, Lacasa, Oli- de Administracion pide la suscricion a
+ HARILA
+        RO
+        OS
+                   vera, Romero, Soto yCal- 100 ejemplares de la misma.
+ JORDA
+         N
+                   vo, Serantes, Torres, Del                  A la Comision de Peticiones .
+ LEANES            Valle y West.
+ LAVIE               Incorpórase à la Hono-          SR. LLANOS - Pido la palabra.
+ LOPEZ SAUBIDET    rable Cámara el señor Di-
+ LAMEL
+       A           putado Rómulo Franco .            Todos conocemos , señor Presidente, la
+LLAN                                               necesidad que se ha sentido antes de una
+MONS OS
+MART
+     ALVE            Se va à dar lectura del publicacion semejante à la que edita el
+MAR
+     INEZ
+      QUE
+                   acta de la sesion anterior. señor Malarino; tan es asi, que el Gobierno
+MUZ
+   LER
+         Z                Leída, aprobada y fir- anterior sevió en la necesidad de hacer una
+                         mada, el señor   siguien- recopilacion para subsanar esa deficien-
+                                        Secretario
+         A
+                         da cuenta de los
+                         tes:                      cia.
+
+===== PDF p. 21 =====
+ 14                       CÁMARA DE DIPUTADOS DE LA PROVINCIA
+
+  Creo que la peticion del señor Malarino     SR. FERRANDO-Pido la palabra .
+no necesita pasar á estudio de la Comision:   SR. PRESIDENTE-Tiene la palabra el se-
+basta una simple lectura para que los ñor Diputado Ferrando.
+señores Diputados le presten su apoyo y sea   SR. FERRANDO-Pocas palabras se nece-
+tratada sobre tablas .                      sitan para fundar este proyecto que me he
+  SR. PRESIDENTE-Deseo saber si es apo- permitido presentar à la consideracion de
+yada la mocion hecha por el señor Diputa- la H. Camara.
+do Llanos .                                                 Hojeando ayer el Presupuesto de la Le-
+                                                          gislatura, he encontrado, señor Presiden-
+               Apoyada.                                   te, una enorme diferencia entre el sueldo
+                                                          de que goza el Director y Corrector de Pu-
+  Estando suficientemente apoyada, está en blicaciones de esta Honorable Cámara con
+discusion.
+                                                          el de la misma categoria de la Honorable
+  SR. MUZLERA-Podria darse lectura .
+                                                          Cámara de Senadores , no obstante que la
+               Se lee:                                    tarea es igual. Me explico esa diferencia
+                                                          por la manera cómo fué sancionado el
+  SR. PRESIDENTE-¿Hace mocion el señor Presupuesto en la Legislatura del año p:-
+Diputado Llanos para que se trate sobre sado. Todos lo recordamos, y no es nece-
+tablas?                                                   sario que lo mencione.
+  SR. LLANOS-Si, señor Presidente.                          ElDirector y Corrector de Publicaciones
+                                                          de esta Honorable Cámara atiende las pro-
+               Puesta a votacion resulta negativa con-
+              tra 27 votos .
+                                                          ducciones de setenta y ocho señores Dipu-
+                                                          tados ó setenta y seis ; y el del H. Senado
+                                                          atiende el mismo servicio solo à la mitad
+laSR. FERRANDO-Pediria
+  votacion .           que se rectificarade Legisladores, que, por el carácter re-
+                                                          posado de aquella Camara, se supone que
+                Rectificase la votacion y resulta nega-   produce menos que nosotros.
+              tiva por 28 votos.                            El Diario de los Debates de la Honorable
+               A la Comision de Peticiones.
+                                                          Cámara de Senadores está servido por un
+                                                          cuerpo de taquigrafos de nueve miem-
+                          III
+                                                          bros, con una dotacion de 2.190 pesos , y
+                                                          el Diario de Sesiones de esta Cámara lo
+  Vecinos de La Plata piden la sancion de atiende un cuerpo de trece taquigrafos,
+una ley disponiendo la formacion de un con una asignacion de 3.120 pesos; y dife-
+nuevo Padron en esta Ciudad o la reaper- rencia de cuatro taquígrafos . Esto de-
+tura del actual .                                         muestra la enorme cantidad de trabajo
+                                                          que pesa sobre el Director y Corrector de
+               A la Comision 1ª de Legislacion .          Publicaciones de esta Honorable Cámara .
+  El Honorable Senado comunica su insta-                    Repito que esa diferencia es debida á la
+lacion.
+                                                          premura con que se sancionó el Presu-
+                                                          puesto. Yo desearia proponer mayor suel-
+               Al Archivo.                                do para esa clase de empleados; pero en
+                                                          atencion à la necesidad en que estamos de
+  Don Francisco Garcia Cortina y Ca piden hacer economias, fijo solo el aumento en
+autorizacion para formar el catastro y es- 50 pesos mensuales, para evitar la diferen-
+tadistica general de la riqueza de la Pro- cia.
+vincia.                                                     Todos debemos tener interés en que los
+                                                          servicios que se prestan à la Honorable
+                A la Comision 1ª de Hacienda.             Cámara sean debidamente retribuidos y,
+                                                          dada la cantidad de trabajo que pesa sobre
+   La señora Regina Correa de Frigero, ese empleado, su puesto no está bien ren-
+pensionista, pide permiso para residir en tado .
+la Capital Federal.                         No necesito , señor Presidente, exten-
+                A la Comision de Presupuesto.             derme en mayores consideraciones ni es-
+                                                          forzarme mucho para obtener el suficiente
+              PROYECTO DE LEY                             apoyo de los señores Diputados .
+El Senado y Cámara de Diputados, etc.                                   A la Comision de Presupuesto.
+                                                                        Se lee el siguiente:
+  Art. 1º Auméntase en cincuenta pesos
+ moneda nacional mensuales el sueldo del                                         V
+Director y Corrector de Publicaciones de
+ la Cámara de Diputados .                                               PROYECTO DE LEY
+  Art. 2º Este gasto se incorporará al Pre-
+ supuesto de la Legislatura y se pagará de El Senado y Cámara de Diputados, etc.
+ los mismos fondos que aquel.                               Art. 1º Acuérdase por el término de dos
+   Art. 3º Comuniquese, etc.                              meses, á contar desde la promulgacion de
+                           Ignacio Ferrando .             la presente Ley, el pago sin multa del im-
+                                                          puesto de Contribucion Directa y Patentes
+                A la Comision de Presupuesto.             atrasadas .
+
+===== PDF p. 22 =====
+                          SESION DEL 3 DE MAYO DE 1892                                15
+
+
+ Art. 2º Derógase toda otra disposicion vemente, algunas ligeras consideraciones
+que se oponga á los efectos de la presente . á este respecto.
+ Art. 3º Comuniquese, etc.                     En la actualidad, señor Presidente, no
+            Gregorio C. Dones-Julio Jor- creo sea necesario al Gobierno de la Pro-
+              dan- Ignacio Ferrando -- vincia recargar á los        contribuyentes con
+              Ramon Trejo-Antonio V. el peso enorme que importa la multa; que
+              Obligado.              venga el apremio, en hora buena; que el
+                                         contribuyente pague lo que adeuda, peгo
+  SR. JORDAN-Pido la palabra.            que no lo recarguen .
+  SR. PRESIDENTE-Tiene la palabra el se-   Por estas consideraciones me permito
+ñor Diputado Jordan .                    solicitar de los señores Diputados el apoyo
+  SR. JORDAN - Hace un momento , cam- necesario para que sea tratado sobre ta-
+biando ideas en antesalas, con algunos blas.
+                                         SR. PRESIDENTE-Se va à votar si se trata
+señores Diputados , indiqué la convenien-
+cia de presentar el proyecto cuya lectura sobre tablas.
+acaba de oir la H. Cámara .                            Se vota, y resulta negativa.
+  Ostensiblemente, fuera de duda, el pro-     SR. PRESIDENTE- No habiendo mas asun-
+yecto es bueno, y, tanto por esta razon
+cuantopor que no he tenido tiempo mate- tos de que tratar, se levanta la sesion.
+rial para ocuparme de él, voy a hacer, bre-            Eran las 3 y 30 p. m.
+

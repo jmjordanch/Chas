@@ -228,3 +228,15 @@ Ver el Informe, Anexo A.2. Accesibles: www.hcdiputados-ba.gov.ar (página `libro
 - `cdsa.aacademica.org`: redirige a `www.aacademica.org`, bloqueado.
 - `digital.iai.spk-berlin.de`: búsqueda por RSS con `FULLTEXT:"Julio Jordan"` / `"Julio Jordán"`, bloqueada por control anti-bots (no esquivado). La OpenSearch solo da la plantilla y la OAI-PMH, metadatos.
 - Internet Archive: *La Prensa* 3/7, 3/8, 14/8 y 27/8/1894 (causa del Banco Hipotecario).
+
+## 7. Tercera pasada (19/12/2026, noche): Diarios de Sesiones desde Drive
+- **Drive, carpeta «Diputados PBA»** (compartida por enlace por el Capitán). El conector de Drive rechazó los archivos de más de 10 MB y devolvió texto vacío. Se bajaron por `drive.usercontent.google.com` con el enlace público. Se encontraron tres PDF: el DS de 1891 (1.029 pp.) y dos escaneos del mismo tomo de 1892 (599 y 597 pp.). **El DS de 1893 no está.**
+- **Extracción:** `pdftotext` en modo crudo y `-layout`; la capa de texto viene de Google Books.
+- **Cadenas buscadas en los dos tomos:**
+  - `Jord[aá]n`, con guiones de fin de línea unidos: 120 páginas en 1891 y 69 en 1892 (índices en `fuentes/ds_diputados/`);
+  - `votacion nominal` y `verifica la votacion nominal`;
+  - `Nolasco`, `escribanía del Banco Hipotecario`, `escribano del Banco` e `incompatib`;
+  - `Harilaos` (65 apariciones en 1892, 0 en 1891);
+  - `satisfech` y `minuta` (sesión del 7/7/1891);
+  - `SESION … DE 18..` para fechar cada página.
+- **Corrección de método:** el índice automático fechaba mal las páginas sin cabecera (por ejemplo, 26/8/1892 en lugar de 9/9/1892). Las fechas del informe se revisaron una por una contra la cabecera impresa.

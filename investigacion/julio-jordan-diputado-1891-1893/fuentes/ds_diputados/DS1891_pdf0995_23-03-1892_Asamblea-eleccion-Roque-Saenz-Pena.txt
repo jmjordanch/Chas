@@ -1,0 +1,137 @@
+Diario de Sesiones de la Cámara de Diputados de la Provincia de Buenos Aires, 1891 (período XXXVIII). Escaneo Google Books C1E7AQAAMAAJ, PDF bajado por el usuario a Drive (Diario_de_Sesiones.pdf, 1029 pp.).
+Páginas del PDF: 995-995. Texto: capa de texto del PDF (pdftotext -layout), sin corregir; las columnas pueden salir entrelazadas.
+La fecha del nombre del archivo sale de la cabecera de la sesión en el propio diario (ver nota en el informe para la Asamblea del 23/3, cuya cabecera impresa dice «1891»).
+
+===== PDF p. 995 =====
+                                                             NÚMERO 65
+:
+
+:
+1
+                   SEGUNDA SESION DE ASAMBLEA DEL 23 DE MARZO DE 1891
+$
+
+
+
+1
+
+                                                Presidencia del señor Saenz
+
+
+
+                             SUMARIO- Se elige Senador al doctor Roque Saenz Peña.
+
+
+            SEÑORES SENADORES    En La Plata, á los veinti-
+                                                                             CARBONELL
+                PRESENTES     tres dias del mes de Marzo                     COLLADO                       Cueli, Justo, Uzal, Hur-
+        ARIAS                de mil ohocientos noventa                       CIBILS                        tado y Lopez Saubidet .
+        ARAUZ                                                             DONES
+        ALMIRON
+                             y dos , reunidos en la Sala                     FERRANDO                  -Por el doctor don José Ma-
+        BONEO                de Sesiones, los señores Se-                 GONZÁLEZ                         ria Gutierrez, los señores
+                                                                                                           Senadores     Quintana
+        BENITEZ              nadores y Diputados anota-                   GOYENA
+                                                                                                                                У
+                                                                                                          Bermejo ; y los señores
+        BALLESTERSS
+        BERMEJO
+                             dos al margen , dice el-                     GASCON
+                                                                          GUIÑAZÚ                         Diputados Gamas y Niño .
+        BASAIL                  SR.     PRESIDENTE - Queda               GAMES
+                                                                                                      -Por el doctor don Manuel
+        BENGOLEA             abierta la segunda sesion de                GOENAGA
+                                                                                                         Quintana, los señores Di-
+        BUNGE
+        CEBALIOS
+                            asamblea , hallándose presen-                GAMAS
+                                                                         GUERRERO                         putados Botet,      Weigel
+        CASARES             tes 21 señores Senadores y                   HURTADO                          Muñoz y Cibils .
+        CAMPOS              47 señores Diputados .                       JORDAN
+                                                                                                      -Por el doctor don Aristó-
+        DESSEIN
+                                Se va á dar lectura del                  JUSTO
+                                                                                                          bulo del Valle, el señor
+        FALCON                                                           LANDÓ
+       HUERGO
+                             acta de la anterior .                       LACASA
+                                                                                                          Diputado Castro .
+       HERNANDEZ                                                         LOPEZ SAUBIDET
+       MENDIBURU
+                                                                                                      -Por el doctor don Bonifacio
+                                                                         LAMELA
+       ROMERO                    -Se lee y aprueba.                      LLANOS                          Lastra, el señor Diputa-
+       RAMOS MEJÍA                                                      MASSEY
+                                                                                                        do Calderon.
+       SOMOZA                                                           MONSALVE
+                              Se va a proceder á la elec-                                            -Por el doctor don Dardo
+       LOPEZ OSORNIO                                                    MARTINEZ
+       QUINTANA             cion de un Senador por la                   MUZLERA                         Rocha, el señor Senador
+                                                                                                         Romero (P).
+      VILLANUEVA            Provincia de Buenos Aires ,                 NIÑO
+      VIEJOBUENO                                                        OLIVERA
+                            en reemplazo del doctor Ro-                 PIZARRO (8 )            SK. PRESIDENTE- Se va á
+              AUSENTES      cha, cuyo periodo termina                   PIZARRO (F.)          dar cuenta del resultado de
+               Con aviso
+                            el 30 de Abril próximo .                    PEÑA
+                                                                                              la votacion
+                                                                        QUIROGA
+      HERRERO                                                           ROMERO                  SR . SECRETARIO          MERLO-
+                                  -Se procede á la votacion             SOTO Y CALVO
+                                                                                             Por el doctor Roque Saenz
+              Sin aviso              nominal y da el siguien-           SERANTES
+      PRESIDENTE                     te resultado: por el doc-          UGALDE               Peña, 51 votos ; por el Ge-
+      ARAVENA                        tor Roque Saenz Peña,              UZAL                 neral don Bartolomé Mitre ,
+      ARISTEGUI                      los señores Senadores ral-         VILLAMAYOR
+                                                                                             8 votos ; por el doctor don
+      BORDEU                            con, Bengolea, Boneo ,         WEIGEL MUÑOZ          Bonifacio Lastra, 1 voto ;
+      CARRANZA                          Lopez Osornio, Casares,
+     DOLL                               Arias, Benitez, Almiron                AUSENTES      por el doctor don José Ma-
+     FERNANDEZ BLANCO                   (E.), Huergo, Mendiburu,                             ria Gutierrez, 4 votos; por
+     GALLEGOS RODRIGUEZ                 Arauz, Ballesteros , Villa-             Con aviso
+                                                                                             el doctor don Manuel Quin-
+     VINENT                             nueva, Dessein, Ceballos       DE MARIA
+     ZAMORA
+                                        y Hernandez; y los seño-       MARQUEZ               tana, 3 votos; por el doctor
+                                        res Diputados Romero (C.)                            don Aristóbulo del Valle, l
+     SEÑORES DIPUTADOS                 Games, Collado, Serantes,                Sin aviso    voto; y por el doctor don
+                                       Basavilbaso, Goenaga, Do-
+            PRESENTES                  nes, Llanos, Agrelo , Ara-
+                                                                       BORBON
+                                                                       CUTIELLOS
+                                                                                            Dardo Rocha, 1 voto.
+                                       na (E.), Goyena, Jordan,                                SR.   PRESIDENTE
+    PRESIDENTE
+                                      Lacasa, Martinez, Pizar-
+                                                                      CASAL                                           - Queda
+    ALMIRON                                                            DOMINGUEZ            proclamado Senador Nacio-
+                                       ro (S.), Guerrero, Soto y      DOYHENARD
+    ARANA(E. )
+                                      Calvo, Gonzalez, Almi-          EZCURRA
+                                                                                            nal por la Provincia de Bue-
+    ARANA (B )
+    AGUERO                            ron(A. ), Cordero, Agüero,      GIL                   nos Aires, el doctor don
+    AGRELO
+                                      Caminos, Quiroga, Fer-          LEANES                Roque Saenz Peña .
+    ACEVEDO                           rando, Muzlera, Gascon,
+                                      Massey, Carbonell, Ca-
+                                                                      LYNCH                   Se va á dar lectura del
+    BOTET                                                             LUNA
+    BASAVILBASO                       ronti, Battilana, Ugalde,       MONTEVERDE
+                                                                                            acta de esta sesion.
+    BATTILANA
+                                      Lamela, Olivera, Mon-           OBLIGADO
+    CAMINOS
+                                      salve y Villamayor .            PORTELA                        Se lee y aprueba.
+    CARONTI                                                           PEREYRA
+    CORDERO                     -Por el General don Bartolo-          ROBBIO                  No habiendo otro asunto
+                                   méMitre, los señores Se-
+    CASTRO
+    CALDERON                          nadores Ramos Mejia ,
+                                                                      SORIANO
+                                                                                            de que tratar, queda levan-
+                                                                      VALLE (DEL)           tada la sesion .
+    CUELI                             Campos y Viejobueno ; y         VIDELA DORNA
+                                      los señores Diputados           WEST
+                                                                                                  -Eran las 3 p. m.
+

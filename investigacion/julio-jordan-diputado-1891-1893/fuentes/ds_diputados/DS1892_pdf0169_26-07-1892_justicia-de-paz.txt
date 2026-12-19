@@ -1,0 +1,79 @@
+Diario de Sesiones de la Cámara de Diputados de la Provincia de Buenos Aires, 1892 (período XXXIX). Escaneo Google Books, PDF bajado por el usuario a Drive (599 pp.; hay un segundo escaneo duplicado de 597 pp.).
+Páginas del PDF: 169-169. Texto: capa de texto del PDF (pdftotext -layout), sin corregir; las columnas pueden salir entrelazadas.
+La fecha del nombre del archivo sale de la cabecera de la sesión en el propio diario (ver nota en el informe para la Asamblea del 23/3, cuya cabecera impresa dice «1891»).
+
+===== PDF p. 169 =====
+  162                       CÁMARA DE DIPUTADOS DE LA PROVINCIA
+
+cuarteles . Si ponemos el Alcalde del cuar- reemplazarà al primero en todos los casos
+tel mas inmediato, será el del cuartel que en que estuviese ausente ó impedido . Si
+esté mas inmediato à la sala del Juzgado, y ambos estuviesen ausentes o impedidos,
+no el que corresponda .                       desempeñará sus funciones el Alcalde mas
+  SR. HURTADO-El del cuartel mas inme- inmediato segun el orden numérico de los
+diato .                                       cuarteles de campaña, donde el P. E. con la
+   SR. CARBONELL- Entonces habria que de- brevedad que le ha sido posible, no haya
+cir eso tambien, y entrariamos en detalles hecho los nombramientos de los Jueces de
+minuciosos .                                  Paz , apenas las Municipalidades hayan
+   La Comision dejó el articulo tal cual está enviado sus ternas. Son muy pocos los Par-
+redactado, por que entendió que el Alcalde tidos de campaña que no se encuentran
+mas inmediato no es el mas cercano a la en esas condiciones .
+sala del Juzgado .                        SR. MUZLERA-Pido que se vote el artícu-
+  SR. HURTADO-Yo creo que la dificultad lo por partes .
+que apunta el señor Diputado no existe .   SR. JORDAN-Una mera modificacion de
+  Un cuartel siempre tiene que estar mas forma, voy a proponer. Me parece que serà
+inmediato que otro del Juzgado de Paz. El mas correcto decir: cada Juzgado será
+Alcalde competente cuando funciona como desempeñado, y no servido.
+Alcalde es el de la residencia del demanda-
+                                                                      Se vota por partes el artículo con la
+do, y en el presente caso el Alcalde compe-                         modificacion indicada y se acepta.
+tente es el del cuartel de la residencia que                         En discusion el
+se encuentra mas inmediato al Juzgado de
+Paz .                                                     Art. 16. Los Jueces de Paz y suplentes,
+  Por eso hago mocion para que se agre- serà nombrados anualmente por el P. E. ,
+guen esas palabras .                    à propuesta en terna de la Municipalidad
+  SR . LUNA-Creo que se evitaria el incon- respectiva.
+veniente agregando al articulo : el Alcalde  Las ternas deben remitirse anualmente
+mas inmediato segun el número que le en la primera quincena del mes de Enero .
+corresponda; por que los Alcaldes tienen SR. HURTADO-Voy a proponer dos agre-
+su designacion por números .                             gados à este articulo .
+  Creo que con este agregado se salvaria                   Dice el inciso 2º que las ternas deben re-
+la dificultad .                                          mitirse anualmente en la primera quincena
+  SR. UGALDE-Creo que va a prestarse à de Enero, y propongo que se agregue: y se
+muy sérias dificultades este articulo con la compondrán de tres titulares y de tres
+indicacion que acaba de hacer el señor Di- suplentes. »
+putado Luna.                                               SR . CARBONELL-Es como se envian .
+   El Alcalde mas inmediato,¿de qué cuar-    SR . HURTADO- No señor. Muchas Munici-
+tel? Nolo dice . ¿Segun el orden numérico? palidades entienden que deben enviar sola-
+Pero ¿de qué cuartel?                      mente tres nombres, y para evitar malas
+  Este orden numérico segun la residencia interpretaciones no está de mas establecer
+del demandado, puede ser el tres ó el cua- que las ternas comprendan tres candidatos
+tro.                                                     para titulares y tres para los suplentes .
+  SR. LUNA- Se trata de reemplazar al Juez                 SR. CARBONELL-Si el articulo dijera: la
+de Paz ; el mas inmediato es el número 1, terna, podria haber lugar a duda; pero
+y el segundo es el número 2.             como dice: las ternas , la duda no existe.
+  SR. MINISTRO DE GOBIERNO-Pido la pala-   SR. HURTADO-De todos modos, es mas
+bra.                                     claro como yo lo propongo . Al señor Mi-
+  Voy a proponer un agregado al artículo nistro de Gobierno le consta que de San
+en discusion.                                            Nicolás han mandado solamente tres nom-
+  En el primer párrafo se dice: «en todos bres .
+los casos en que estuviese ausente ó impe-  SR. MINISTRO DE GOBIERNO- Es exacto lo
+dido » , y en el segundo solo se dice: «Siam- que dice el señor Diputado Hurtado .
+bos estuviesen impedidos. » Para que guar-                 Ha habido circunstancias en que varias
+de correlacion con la misma facultad colo- Municipalidades (muy pocas) han creido
+cada en el párrafo anterior, creo que debe que bastaba remitir una terna de vecinos
+agregarse en el último párrafo la palabra para titulares y suplentes, pero el P. E.
+ausentes .                                las ha devuelto y ha pedido que se le en-
+  Entonces ese párrafo quedaria en esta viasen ternas dobles. De manera que si se
+forma: Si ambos estuviesen ausentes ó im- repitiera el caso, lo que no creo por que el
+pedidos, desempeñará sus funciones el artículo está bien claro, el P. E. indicará á
+Alcalde del cuartel mas inmediato , etc.   esas Municipalidades la forma en que han
+  SR. PRESIDENTE- Se va à votar el articu- de enviar dichas ternas .
+lo tal cual está redactado, y si fuese recha- SR. LUNA-No creo que haya inconve-
+zado se votará con las modificaciones pro- niente en que se acepte el agregado que
+puestas .                                                propone el señor diputado Hurtado, por
+                  Se vota el artículo, y es rechazado.   que contribuye à aclarar el artículo.
+                  Se lee en esta forma:                    SR. OLIVERA- Creo que el señor Diputado
+                                                         Luna, autor del proyecto, à fuerza de ser
+ Art. 15. Cada Juzgado de Paz será servi- condescendiente con todos los agregados y
+do por un Juez Titular y un Suplente que | modificaciones que se le proponen, va a
+
