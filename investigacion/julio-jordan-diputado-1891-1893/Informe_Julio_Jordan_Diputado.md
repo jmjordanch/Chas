@@ -468,10 +468,10 @@ Elementos independientes que concurren:
 | 5/8/1893 | Renuncia de Costa ante la Asamblea General | *Oratoria argentina* IV (según el asistente; página a verificar) | PROBADO (hecho público) |
 | 7/8/1893 | Juan Carlos Belgrano, gobernador provisorio radical | *La Prensa* 8/8/1893 | PROBADO |
 | 9/8/1893 | La Legislatura citada no se reúne | *La Prensa* 10/8/1893 | PROBADO (crónica) |
-| 10/8/1893 | El Congreso sanciona la intervención (Ley 2947) | *Boletín Oficial* 11/8/1893 | PROBADO |
+| 10/8/1893 | El Congreso sanciona la intervención (Ley 2947): 50 a 5 en Diputados, unanimidad en el Senado | *Boletín Oficial* 11/8/1893; Debenedetti 1972 (cita el DS de la Nación de 1893, p. 390) | PROBADO |
 | 14/8/1893 | Promulgación de la Ley 2947; Eduardo Olivera, interventor | *Intervenciones…* (1904) t. I, pp. 462-464 | PROBADO (verificado) |
 | 16/8/1893 | Se prohíbe sesionar; los diputados protestan y dejan el recinto; «J[uli]o Jordan» presente | *La Prensa* 17/8/1893 | PROBADO (cotejar nombre) |
-| 18/8/1893 | Olivera asume en La Plata | *La Prensa* 19/8/1893 | PROBADO |
+| 18/8/1893 | Olivera asume en La Plata | *La Prensa* 19/8/1893; Debenedetti 1972 | PROBADO |
 | 28/8/1893 | Decretos de Olivera: caducidad tácita de los poderes provinciales | *La Prensa* 29/8/1893 | PROBADO (crónica; texto PENDIENTE) |
 | 14/9/1893 | Manifiesto de la Unión Provincial | *La Prensa* 15/9/1893 | PROBADO |
 | 20/9/1893 | Lucio V. López reemplaza a Olivera como interventor | *Intervenciones…* (1904) t. I (según el asistente; página a verificar) | PROBADO (hecho público) |
@@ -682,6 +682,38 @@ Homónimos registrados:
 - **Al final de la corrida se habilitaron** `intranet.hcdiputados-ba.gov.ar`, `koha.senado-ba.gov.ar`, `sedici.unlp.edu.ar`, `cdsa.aacademica.org` y `digital.iai.spk-berlin.de`.
   - Solo se llegó a probar el catálogo del Senado. Tiene los DS de 1891 («38° Período Legislativo»), 1892 (39°) y 1893 (40°), lo que confirma la numeración de la sección C. Los tomos del Senado llevan otra serie: 30°, 31° y 32°.
   - Los otros sitios quedan para la próxima corrida: SEDICI y aacademica por la bibliografía de 1893, IAI por *Caras y Caretas*.
+
+---
+
+## 8. Segunda pasada (19/12/2026, tarde): sitios habilitados
+
+Tras la habilitación de red se probaron los cinco sitios pendientes.
+
+| Sitio | Qué se hizo | Resultado | Estatus |
+|---|---|---|---|
+| `intranet.hcdiputados-ba.gov.ar` (servidor de diarios de Diputados) | Patrón deducido del listado público: `diarios/diario{período, 3 dígitos}{reunión}.pdf` (ej. `diario0912.pdf` = período 91, reunión 2). Barrido de los períodos 001 a 089, reuniones 0, 1, 2, 3, 5 y 10, prefijos `diario` y `A_diario`: 1.068 URL. Nombres alternativos para 1891 (`diario1891`, `1891.pdf`, etc.) | Solo existen `diario0891`, `0892`, `0895` y `08910`, del **período 88 (La Plata, 6/5/1942)**, que no figuran en el listado público. Nada anterior. Los directorios `historico/`, `pdf/` y `documentos/` existen, pero su listado está prohibido (403) | **Negativo para 1891-1893.** Corrección menor: el servidor tiene diarios desde 1942, no desde 1946 |
+| `koha.senado-ba.gov.ar` (catálogo de la Biblioteca del Senado) | Búsquedas «Diario de Sesiones 1891/1892/1893» | Catalogados «1891. 38° Período Legislativo», «1892. 39°», «1893. 40°» y la serie del Senado «30°/31°/32° Período legislativo» | PROBADO: confirma la numeración del Bloque C |
+| `sedici.unlp.edu.ar` | El buscador web responde con un control anti-bots (HTTP 418): **no se lo esquivó**. Se usó su interfaz OAI-PMH (oficial, para cosecha): sets *Trabajos y Comunicaciones* (701 registros), *Anuario IHA* (483) e *Historia de la UNLP* (89) | Cuatro piezas pertinentes, descargadas por Memoria Académica FaHCE (ver abajo) | Hecho |
+| `cdsa.aacademica.org` | — | Redirige a `www.aacademica.org`, que no está habilitado | **Bloqueado** (no se reintentó por otros hosts) |
+| `digital.iai.spk-berlin.de` (IAI Berlín) | Búsqueda por RSS y API del visor Goobi | El buscador está detrás de un control anti-bots (Anubis): **no se lo esquivó**. La interfaz OAI-PMH responde, pero solo da metadatos, sin texto completo | **Bloqueado para texto completo.** *Caras y Caretas* y *Fray Mocho* se leyeron por Internet Archive (sección 7) |
+
+**Bibliografía bajada** (licencia CC BY-NC-SA, copias en `fuentes/bibliografia/`):
+
+| Pieza | Memoria FaHCE | ¿Nombra a Julio Jordán? | Qué aporta |
+|---|---|---|---|
+| Debenedetti, E. C., «La ciudad de La Plata y los hechos revolucionarios de 1893», *Trabajos y Comunicaciones* 21 (1972): 59-82 | [pr.1087](https://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.1087/pr.1087.pdf) | No (cero en `Jord`, `Luján` solo por el río) | Ver la lista que sigue |
+| Barba, F. E., «El gobierno de Guillermo Udaondo: la Unión Cívica Nacional en el gobierno de Buenos Aires», *Anuario IHA* 3 (2003) | [pr.3095](https://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.3095/pr.3095.pdf) | No | Elecciones de 1894 y la Unión Provincial (reunión del 22/9 presidida por Pellegrini). Julio no aparece entre los nombres citados: E5 sigue PENDIENTE |
+| Canciani, L., «Entre la ley y la práctica: la intervención de los comandantes de la Guardia Nacional en los procesos electorales (provincia de Buenos Aires, 1876-1900)» (2019) | [pr.9382](https://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.9382/pr.9382.pdf) | No | Marco para entender el papel electoral de un comandante militar de partido como **Juan R. Jordan** (Pilar, 1893) |
+| Barba, F. E., «Una constante en la política bonaerense: fraudes y componendas… (1890-1906)», *Anuario IHA* 4 (2004) | [pr.3246](https://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.3246/pr.3246.pdf) | Solo «Pastor Jordán» (1898) | Ya citado |
+
+**Lo que aporta Debenedetti** (fuente secundaria):
+- La sanción de la intervención en el Congreso fue el 10/8/1893, por 50 votos contra 5 en Diputados de la Nación y por unanimidad en el Senado (cita el DS de Diputados de la Nación de 1893, p. 390).
+- Bosch ocupó la Legislatura el 14/8.
+- Olivera asumió el 18/8 (confirma la cronología).
+- Da signaturas del AHPBA para el pedido de archivo: Ministerio de Gobierno, C. 8, A. 5, l. 5 y l. 8 (expedientes 1256 y 914).
+- **No menciona** la sesión de Diputados del 25/7 ni la reunión impedida del 16/8.
+
+**Queda pendiente:** Barba, «El acuerdo político de 1891 y la candidatura presidencial del doctor Luis Sáenz Peña» (SEDICI, handle 10915/11602). No apareció en el buscador de Memoria. Serviría para saber si la junta de Luján del 17/1/1892 trabajaba por **Roque** o por **Luis** Sáenz Peña: el OCR de *La Prensa* no deja leer el nombre de pila.
 
 ---
 

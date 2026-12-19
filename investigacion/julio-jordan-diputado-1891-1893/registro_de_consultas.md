@@ -219,3 +219,12 @@ Los asistentes de apoyo (Bloque B/C, Bloque E y barrido nominal) hicieron sus pr
 
 ## 5. Sitios probados y bloqueados
 Ver el Informe, Anexo A.2. Accesibles: www.hcdiputados-ba.gov.ar (página `libros`: diarios desde 1946), normas.gba.gob.ar, archive.org (búsqueda y texto), memoria.fahce.unlp.edu.ar.
+
+## 6. Segunda pasada (19/12/2026, tarde)
+- `intranet.hcdiputados-ba.gov.ar/diarios/`: 1.068 URL candidatas (períodos 001-089, reuniones 0/1/2/3/5/10, prefijos `diario` y `A_diario`). Existen solo las del período 88 (1942). También se probaron nombres alternativos y los directorios `historico/`, `pdf/` y `documentos/` (403).
+- `koha.senado-ba.gov.ar`: búsquedas «Jordan Julio», «diario de sesiones 1891», «diario de sesiones 1892», «diario de sesiones 1893» y «diario de sesiones camara de diputados 1893».
+- `sedici.unlp.edu.ar`: buscador web con control anti-bots (418), no esquivado. OAI-PMH: `ListSets` y `ListRecords` de `com_10915_574`, `com_10915_661` y `col_10915_27483`; se filtró por 1891/1892/1893/Costa/Legislatura/Jordán/Luján/hipotecario/escribano/intervención.
+- `www.memoria.fahce.unlp.edu.ar`: búsquedas «hechos revolucionarios de 1893», «Guillermo Udaondo Union Civica Nacional», «comandantes Guardia Nacional procesos electorales» y «Barba acuerdo politico 1891 Luis Saenz Peña» (esta última sin resultado). En los PDF bajados se buscó Jordán, Luján, Pilar, hipotecario, escribano, «25 de julio», Legislatura, Unión Provincial y Partido Provincial.
+- `cdsa.aacademica.org`: redirige a `www.aacademica.org`, bloqueado.
+- `digital.iai.spk-berlin.de`: búsqueda por RSS con `FULLTEXT:"Julio Jordan"` / `"Julio Jordán"`, bloqueada por control anti-bots (no esquivado). La OpenSearch solo da la plantilla y la OAI-PMH, metadatos.
+- Internet Archive: *La Prensa* 3/7, 3/8, 14/8 y 27/8/1894 (causa del Banco Hipotecario).
