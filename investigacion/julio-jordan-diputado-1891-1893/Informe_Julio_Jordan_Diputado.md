@@ -41,8 +41,22 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
 
 ## 1. Resumen de una página
 
+> **Actualización del barrido final.** Los **Diarios de Sesiones de la Cámara de Diputados de la Provincia de 1891, 1892 y 1893 están digitalizados con vista completa en Google Books.** Esto contradice lo que informó la DIL el 18/12/2026. Los tomos son:
+> - 1891: [`C1E7AQAAMAAJ`](https://books.google.com/books?id=C1E7AQAAMAAJ)
+> - 1892: [`2lA7AQAAMAAJ`](https://books.google.com/books?id=2lA7AQAAMAAJ) y [`2oQ_AQAAMAAJ`](https://books.google.com/books?id=2oQ_AQAAMAAJ)
+> - 1893: [`51E7AQAAMAAJ`](https://books.google.com/books?id=51E7AQAAMAAJ)
+>
+> Desde aquí solo pude leer los fragmentos de texto que devuelve el buscador de Google Books: la página y el PDF piden un captcha de Google, bloqueado en esta red. Con esos fragmentos se probaron:
+> - el **diploma**;
+> - su **comisión de 1893**;
+> - **tres proyectos de su autoría**;
+> - **dos licencias**.
+>
+> El detalle está en la sección 7. Lo que sigue integra esos datos.
+
 ### Qué quedó PROBADO
 
+0. **Diploma.** El decreto aprobatorio de la elección del 29/3/1891 (Registro Oficial de la Provincia de 1891) nombra electos por la 1.ª sección a «…José V. Martinez, Luis Lacasa, **Julio Jordan** y Narciso Agüero». El mismo texto está en el Diario de Sesiones de 1891.
 1. **Candidatura.** Un «Julio Jordan» fue candidato a diputado por la **1.ª sección electoral** el 29/3/1891.
    - Iba en la **cuota del partido situacionista** (el del gobernador Julio A. Costa, también llamado Partido Provincial).
    - Esa cuota estaba dentro de la **lista mixta** pactada con la Unión Cívica.
@@ -85,10 +99,24 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
     - Fueron delegados ante el comité central **«Julio Jordan y Vicente A. Merlo»**; Merlo era secretario del Senado provincial.
     - Fuente: *La Prensa*, 11/12/1893. Confirma el dato del proyecto, ahora con fuente exacta.
 
+11. **Actuación documentada en el Diario de Sesiones** (fragmentos de Google Books):
+    - proyecto **Collado–Jordán** sobre requisitos para el título de escribano (1891);
+    - **vocal de la comisión Primera de Hacienda** (1893);
+    - proyecto de subsidio de 10.000 pesos a las **«Hermanas de los Pobres» de Luján** para un hospital (1893);
+    - proyecto sobre **contadores públicos** (1893);
+    - licencias en 1892 (seis sesiones) y en junio de 1893;
+    - presente en la Asamblea del 1/5/1893.
+12. **Identidad con el escribano de Luján: PROBADO por convergencia** (ver Bloque A).
+    - El Diario de Sesiones de 1891 transcribe la exposición del Concejo de Luján («Lujan, Julio 29 de 1891»): «se presentó á la casa municipal el Diputado Provincial señor Julio Jordan».
+    - El escribano Julio Jordan tenía escribanía en Luján (1888-1889).
+    - En 1928, *Fray Mocho* llama al escribano de Quemú-Quemú «ex-diputado provincial y decano de los escribanos públicos del Territorio».
+
 ### Qué NO quedó probado
-- **La identidad formal del diputado con el escribano de Luján.** Sube a **HIPÓTESIS FUERTE, casi probado** (ver Bloque A). Falta un documento que junte diputado + escribano o Luján.
-  - El nombre del diputado en el dictamen de la Comisión de Poderes (28/4/1891) se lee como «Julodordas» en el OCR, casi seguro «Julio Jordan». Hay que cotejarlo con la imagen.
-- **Comisiones que integró, proyectos que firmó y votaciones nominales.** No hay nada legible en el corpus web. Requiere el Diario de Sesiones.
+- **Votaciones nominales, comisiones de 1891 y 1892, y el voto de cada ley.** Están en los tomos de Google Books, pero hay que leerlos en página completa desde una red sin captcha.
+- **Frente delicado: la condena de 1894.**
+  - *La Prensa* del 14/8/1894 trae un «fallo condenando á Julio Jordan á la pena de un año de [ilegible]…», en la causa por la perforación de cédulas del Banco Hipotecario. La sentencia la dictó el juez del crimen Alcorta.
+  - El condenado es «el escribano del Banco Hipotecario Sr. Julio Jordan», el mismo cargo que el PE había concedido al escribano Julio Jordan en septiembre de 1891.
+  - Identidad con el diputado: **HIPÓTESIS FUERTE**. Alcance y firmeza de la condena: **PENDIENTE** (expediente).
 - **Qué hizo durante la revolución (29/7 a 25/8/1893)**: sin datos.
 - **Dónde se imprimía *La Verdad* en 1891-1893, quién atendió el Registro N.º 1 de Luján, domicilio en La Plata y bautismos de hijos**: sin datos web.
 
@@ -100,11 +128,21 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
 
 **A1. ¿El diputado es el escribano de Luján?**
 
-**Estatus: HIPÓTESIS FUERTE, casi probado.** Elementos independientes que concurren:
+**Estatus: PROBADO por convergencia.** Corrige la versión anterior de este mismo informe, que lo daba como HIPÓTESIS FUERTE. Ningún documento de 1891-1893 dice a la vez «diputado» y «escribano», pero:
+- el diputado es «el Diputado Provincial señor Julio Jordan» que actúa en la municipalidad de Luján (DS 1891, exposición del 29/7/1891);
+- el escribano Julio Jordan tiene escribanía en Luján (*La Nación*, agosto de 1888) y figura por Luján en la lista de escribanos del Registro Oficial de 1889;
+- el diputado es coautor del proyecto de título de escribano y en el debate habla como del oficio: «El escribano está obligado á conocer los testigos» (DS 1891);
+- *Fray Mocho* n.º 832 (1928) une «ex-diputado provincial» y escribano.
+
+Lo que quedaría para blindarlo es un documento con diputado + escribano + Luján juntos, por ejemplo la nómina de la Cámara con profesión y domicilio.
+
+Elementos independientes que concurren:
 
 | # | Elemento | Fuente | Estatus del elemento |
 |---|---|---|---|
-| 0 | El dictamen de la Comisión de Poderes aprueba la elección de la 1.ª sección; entre los electos se lee «Julodordas» (OCR, = Julio Jordan). | *La Prensa* 28/4/1891 | HIPÓTESIS FUERTE (lectura de OCR) |
+| 0 | Decreto aprobatorio: «…Luis Lacasa, Julio Jordan y Narciso Agüero» electos por la 1.ª sección. *La Prensa* del 28/4/1891 trae el mismo dictamen («Julodordas» en su OCR). | Registro Oficial PBA 1891 ([xk0oAQAAMAAJ](https://books.google.com/books?id=xk0oAQAAMAAJ), [hIpctKNqMacC](https://books.google.com/books?id=hIpctKNqMacC)); DS 1891 ([C1E7AQAAMAAJ](https://books.google.com/books?id=C1E7AQAAMAAJ)) | PROBADO (cargo + fecha + sección) |
+| 0b | «se presentó á la casa municipal el Diputado Provincial señor Julio Jordan» (exposición del Concejo de Luján, 29/7/1891, leída en la sesión del 4/8/1891) | DS 1891, pp. 391-393 según el asistente | PROBADO (cargo + lugar) |
+| 0c | «Escribania del Sr. Julio Jordan» en Luján (avisos de remate) y «Lujan, Julio Jordan» en la lista de escribanos para el Registro del Estado Civil | *La Nación* 11/8/1888 (IA `BNA_S001197445_18880811N5437`); Registro Oficial PBA 1889 ([U1IoAQAAMAAJ](https://books.google.com/books?id=U1IoAQAAMAAJ)) | PROBADO según el asistente (sin cotejo propio) |
 | 1 | Candidato y diputado por la **1.ª sección**, que incluía **Luján** (Ley 2399). | *La Prensa* 25/3 y 29/3/1891; Ley 2399 | PROBADO |
 | 2 | «Jullo Jordan de Lujan» en la lista de pasajeros del Hotel de Roma, el 18/5/1891, durante el primer período de sesiones. | *La Prensa* 19/5/1891 | PROBADO que hay un Julio Jordan de Luján en ese momento |
 | 3 | La moción Niño: el «diputado Jordan» acusado por el **presidente de la municipalidad de Luján** de presionar al Concejo por la elección municipal. Lo prueba cargo + lugar. | *La Prensa* 5/8/1891 | PROBADO que el diputado Jordan actuaba en la política de Luján |
@@ -149,12 +187,17 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
 - En **Morón** hubo un enfrentamiento con muertos y heridos, y «como cuarenta» presos. Detalle a cotejar con la imagen.
 - No hay cifras de la 1.ª sección: el OCR de esa línea está destruido. **PENDIENTE.**
 
-**B5. Diplomas. PROBADO el dictamen; el nombre de Julio, HIPÓTESIS FUERTE por lectura de OCR.**
+**B5. Diplomas. PROBADO.**
+- **Decreto aprobatorio** (Registro Oficial de la Provincia de Buenos Aires 1891; Google Books [xk0oAQAAMAAJ](https://books.google.com/books?id=xk0oAQAAMAAJ) y [hIpctKNqMacC](https://books.google.com/books?id=hIpctKNqMacC); mismo texto en el DS 1891, [C1E7AQAAMAAJ](https://books.google.com/books?id=C1E7AQAAMAAJ)).
+  - Texto: «Apruébanse las elecciones practicadas en la primera seccion electoral el dia veintinueve de Marzo… electos Diputados los señores: Eduardo Saenz, Juan J. Castro, Sebastian Pizarro, Antonio Obligado, Luis M. Doyhenard, Horacio Calderon, Gabino Cueli, Cornelio E. Romero, Tomás Escurra, José V. Martinez, Luis Lacasa, **Julio Jordan** y Narciso Agüero».
+  - Lo verifiqué yo en los fragmentos del buscador de Google Books.
+  - **Corrección:** mi lectura del OCR de *La Prensa* daba «Luis Lava[…]»; es **Luis Lacasa**.
+- Lo que sigue es la lectura previa por *La Prensa*, que queda como segunda fuente:
 - *La Prensa*, 28/4/1891: la Comisión de Poderes aconsejó aprobar «las elecciones practicadas en la primera sección electoral el día 29 de Marzo ppdo.».
 - Diputados electos del proyecto de resolución, art. 1: Eduardo Sáenz, Juan J. Castro, Sebastián Pizarro, Antonio Obligado, Luis M. Doyhenard, Horacio Calderón, Gabino Cueli, Cornelio E. Romero, Tomás Ezcurra, José V. Martínez, **«Julodordas»** y **«Marco Ag0er»** (OCR).
-  - Lo último es, con toda probabilidad, **«Julio Jordan y Narciso Agüero»**.
-  - Falta un nombre, que sería el decimotercero.
-- **Sustituciones.** El dictamen explica que la elección dio por resultado que fueran electos por la 1.ª sección «Señores José V. Martinez y Luis Lava[…]» «en vez de los Sres. Juan E. Chiloteguy» y otro nombre perdido.
+  - Lo último es, con toda probabilidad, **«Julio Jordan y Narciso Agüero»**; el decreto lo confirma.
+  - Falta un nombre, que es Luis Lacasa.
+- **Sustituciones.** El dictamen explica que la elección dio por resultado que fueran electos por la 1.ª sección «Señores José V. Martinez y Luis La[casa]» «en vez de los Sres. Juan E. Chiloteguy» y otro nombre perdido.
   - Es decir: dos candidatos de la lista mixta fueron reemplazados, por las alteraciones de los comités locales que cuenta *La Prensa* del 31/3.
   - **Julio Jordan no fue uno de los reemplazados: sobrevivió a la alteración.**
 - Extracto con números de línea en `fuentes/la-prensa_ocr/1891-04-28_LaPrensa_comision-de-poderes.txt` (líneas 5466-5476 y 5624-5646).
@@ -197,7 +240,10 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
 - La planilla oficial de autoridades está en el Diario de Sesiones (elección del 30/4/1891 y de cada mayo). **PENDIENTE.**
 - **Composición política:** por el pacto, **33 diputados situacionistas y 24 cívicos** entre los electos en 1891. El bloque mayoritario del Partido Provincial de enero y marzo de 1892 se ve en las firmas del Bloque C3.
 
-**C2. Comisiones. PENDIENTE (cero en web).**
+**C2. Comisiones.**
+- **1893: PROBADO.** DS 1893 ([51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ)), integración de comisiones de mayo de 1893: «Primera de Hacienda — Presidente Sr. Alejandro Calvo. Secretario Dr. Domingo De María. Vocal Sr. Julio Jordan. Sebastian Pizarro. Tomas B. Pita». Verificado en el fragmento del buscador.
+- **1891 y 1892: PENDIENTE.** En la prensa no aparecen. Están en los tomos de Google Books; hay que leerlos en página completa.
+- Lo que sigue es el barrido previo en prensa:
 - En los 564 números de *La Prensa* no hay ninguna nómina de comisiones de Diputados legible con Jordan.
 - Las crónicas de mayo de 1891, 1892 y 1893 están muy incompletas: hay 10, 12 y 21 números de esos meses.
 - Se resuelve con el Diario de Sesiones de la sesión de integración de comisiones de cada mayo.
@@ -205,7 +251,12 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
 **C3. Proyectos y documentos que firmó.**
 - **30/1/1892, PROBADO.** Ultimátum colectivo de la mayoría de la Cámara al diputado **Tomás M. Márquez**, que se había separado del Partido Provincial: «Esa renuncia implica á nuestro juicio el deber moral de abandonar la [representación]…». Firman Casimiro Villamayor (h.), Benjamín C. González, Cornelio E. Romero, Liborio Muzlera, **Julio Jordan**, L. M. Doyhenard y otros (*La Prensa*, 31/1/1892).
 - **24/3/1892, PROBADO.** Felicitación a **Roque Sáenz Peña** por su elección de senador nacional por la Asamblea Legislativa, y respuesta de él a «Señores Eduardo Saenz, Nicasio [V.] Carbonell, Cornelio E. Romero, Casimiro Villamayor (hijo), Cárlos Monsalve, Benjamin C. Gonzalez… **Julio Jordan**, Liborio Muzlera…». La carta dice «de cuyo honorable cuerpo son ustedes dignos representantes» (*La Prensa*, 25/3/1892).
-- Proyectos de ley con su firma: **PENDIENTE** (Diario de Sesiones).
+- **Proyectos de ley de su autoría.** Fuente: fragmentos del buscador de Google Books, cotejar en página completa.
+  - **1891, proyecto Collado–Jordán, PROBADO.** «la Comision de Legislacion ha estudiado el proyecto de los señores Diputados Collado y Jordan, estableciendo los requisitos para optar al titulo de Escribano público; y… os aconseja su sancion con las siguientes modificaciones» (DS 1891, [C1E7AQAAMAAJ](https://books.google.com/books?id=C1E7AQAAMAAJ)). Despacho fechado en La Plata el 20/6/1891 y tratado en la sesión del 24/7/1891, p. 351, según el asistente.
+  - **1893, Hermanas de los Pobres, PROBADO.** Proyecto para acordar a la sociedad «Hermanas de los Pobres» de la ciudad de Luján «la suma de 10.000 pesos para la construccion de un hospital». Firmantes según el asistente: Jordan, Narciso Agüero, Luis Lacasa, José V. Martínez y Cornelio E. Romero (DS 1893, [51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ)). Resultado: PENDIENTE.
+    - *Frente nuevo*: Udaondo, *Reseña histórica de la villa de Luján* (1939, [pLUJAQAAIAAJ](https://books.google.com/books?id=pLUJAQAAIAAJ), sin vista) dice: «En 1896, don Julio Jordán donó una manzana para edificar el hospital» de las Hermanas de los Pobres.
+  - **1893, contadores públicos, PROBADO según el asistente.** «Proyecto de los señores Jordan, Lacasa y otros sobre los contadores públicos» (DS 1893). No lo cotejé.
+- **Observación:** firma una y otra vez con **Luis Lacasa**, Agüero, Martínez y Romero, sus compañeros de la 1.ª sección.
 
 **C4. Intervenciones en el recinto.**
 - **4/8/1891, moción Niño. PROBADO como crónica; cotejar.**
@@ -223,11 +274,20 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
   - En el mismo número aparece «Los concursados ó fallidos no rehabi[litados]», que coincide con el texto del art. 8 de la Ley 2444.
   - **Qué prueba:** Julio intervino en defensa del ejercicio libre de la profesión. Hay que leer el discurso entero para entender su posición; llama la atención en el titular de un registro.
 
-**C5. Votaciones nominales. PENDIENTE (Diario de Sesiones).**
+- **Más intervenciones** en el DS 1891 ([C1E7AQAAMAAJ](https://books.google.com/books?id=C1E7AQAAMAAJ)):
+  - debate de la ley de escribanos: «SR. JORDAN — … El escribano está obligado á conocer los testigos: es un requisito para otorgar una escritura…», en diálogo con Calderón (verificado en el fragmento);
+  - un discurso que empieza «Pido la palabra. Alguien ha dicho… al hablar por primera vez en un parlamento», que sería el de estreno (fecha PENDIENTE; según el asistente).
+- **4/8/1891 en el DS** (según el asistente, pp. 391-393): la exposición del Concejo de Luján está transcripta. Dice: «se presentó á la casa municipal el Diputado Provincial señor Julio Jordan, acompañado de los individuos siguientes: Mariano Palacios, Edelmiro Palacios…». Menciona una «carta firmada por J. Jordan» y al comisario Hermenegildo Montoya.
+
+**C5. Votaciones nominales. PENDIENTE.** Están en los tomos de Google Books; falta leerlos en página completa.
 
 **C6. Asistencia y licencias.**
 - Presente el 4/8/1891, el 25/8/1891 y el **16/8/1893** (ver E3).
-- Licencias: no apareció ninguna. **PENDIENTE.**
+- **Licencias, PROBADO.**
+  - 1892: «Se concede licencia á los señores diputados Julio Jordan y Angel Leanes para faltar el primero á seis sesiones y á diez el segundo» (DS 1892, [2lA7AQAAMAAJ](https://books.google.com/books?id=2lA7AQAAMAAJ)).
+  - Junio de 1893 (p. 107 según el asistente): «Retirado el señor Diputado Jordan ¿cuántos quedan? SR. PRESIDENTE—Cuarenta y un señores Diputados. Se va á votar si se acuerda la licencia pedida por el señor Diputado Jordan. —Así se hace, y resulta afirmativa» (DS 1893).
+  - Duración y motivo de la licencia de 1893: PENDIENTE. Es clave para saber si estuvo el 25/7.
+- Presente en la Asamblea Legislativa de apertura del 1/5/1893: DS del Senado 1893 ([314lAQAAIAAJ](https://books.google.com/books?id=314lAQAAIAAJ)), según el asistente.
 
 **C7. Temas de su interés.**
 - Luján: la moción Niño.
@@ -272,6 +332,7 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
   - art. 10: sello con nombre y profesión;
   - **art. 11**: «Los escribanos de registro que actúen fuera del Departamento Judicial de la [Capital?], remitirán anualmente al Archivo General de los Tribunales… copia simple y autorizada… de los protocolos del año anterior».
 - **El art. 11 tocaba directamente al Registro N.º 1 de Luján.**
+- **Origen: el proyecto Collado–Jordán** (ver C3). Tiene la misma materia, «requisitos para optar al título de escribano», y el índice de *Acuerdos* de la SCBA de 1892 registra una «Ley estableciendo los requisitos para optar al título de Escribano». Que la Ley 2444 sea ese proyecto, modificado por la comisión, es **HIPÓTESIS FUERTE, casi probado**. Se cierra con el DS del 30/10/1891.
 - Escaneo y OCR completo: `fuentes/leyes_pba/1891-10-30_LeyPBA-2444_titulo-escribano*`.
 - *La Prensa* del 4/6/1891 menciona un despacho de «la comision primera de [legi]slacion de la Cámara de diputados, relativa á los proyectos presentados ante ella sobre nombramiento y honorarios de los escribanos». Es el antecedente del trámite.
 - Leyes 2425, 2446 y 2494, sobre el Registro de la Propiedad (Ley 2378): en el oficio de Julio. Papel **PENDIENTE**.
@@ -333,7 +394,10 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
 
 ### Bloque F — Vida paralela, 1891-1893
 
-- **F1. *La Verdad*. PENDIENTE (cero).** Sin datos de imprenta en el corpus. Ver la sección del barrido nominal.
+- **F1. *La Verdad*.**
+  - **PROBADO** que la redacción estaba en Luján. La cabecera facsimilar del n.º 508, año VI, 4/12/1892, en Orzali, *La prensa argentina* (1893), dice: «LUJAN (Bs. As.)… LA VERDAD Director: JULIO JORDAN… DIRECCION Y ADMINISTRACION SAN MARTIN… REDACCION Luján… ORGANO DE LOS INTERESES DE [L]UJAN». Fuente: Google Books [nb1AAQAAMAAJ](https://books.google.com/books?id=nb1AAQAAMAAJ); ficha en IA `laprensaargentin00orzauoft`: fundado el 17/10/1886; redactores Carlos Dollera, Luis R. Perichon y Alfredo J. Verguteur.
+  - **El taller de impresión no figura: PENDIENTE.**
+  - *La Verdad* no aparece en el *Anuario de la prensa argentina* de 1896 (Navarro Viola) entre los periódicos de Luján. Que hubiera cesado antes de 1896 es HIPÓTESIS.
 - **F2. Registro N.º 1 de Luján. PENDIENTE.**
   - No apareció la regencia ni la licencia.
   - La Ley 2444 (art. 11) le imponía remitir copia anual de protocolos.
@@ -344,6 +408,14 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
   - **PROBADO:** el PE le concedió la escribanía del Banco Hipotecario. *La Prensa*, 17/9/1891: «Al escribano don Julio Jordan le ha sido concedida por el P. E. la escribanía que regenteaba en el Banco Hipotecario el escribano señor Pedro Nolasco Blanco, y de la que hizo renuncia». El contexto de la noticia (visita de Sáenz Peña, Museo de La Plata) sugiere el **Banco Hipotecario de la Provincia**: HIPÓTESIS FUERTE.
   - **PROBADO:** «escribano Julio Jordan» en una resolución de la intervención (López), «La Plata, Noviembre 24 de 1893», sobre cédulas del Banco Hipotecario y el centro agrícola «La Media Luna» (*La Prensa*, 25/11/1893). Identidad: HIPÓTESIS FUERTE.
   - **HIPÓTESIS:** el «escribano Jordan» del decreto de Costa e Irigoyen sobre donación de solares (*La Prensa*, 23/7/1893).
+  - Hay un antecedente que la refuerza. El 30/9/1892 el gobierno designó escribanos para las escrituras de tierras fiscales vendidas: «Luis Lacasa, para Villarino; Julio Jordan, Conesa; Ireneo E. Collado, Necochea». Son tres diputados. Fuentes: *El Argentino* 30/9/1892 (IA `BNA_S001184874_18920930N0335`) y Registro Oficial 1892 ([2FMoAQAAMAAJ](https://books.google.com/books?id=2FMoAQAAMAAJ)), según el asistente. HIPÓTESIS FUERTE.
+- **Banco Hipotecario, la causa criminal (1893-1894). Frente nuevo y delicado.**
+  - *La Prensa*, 3/8/1894: «…[causa seguida] al escribano Julio Jordan, rela[cionada] con los asuntos d[el Banco Hipotecario]».
+  - *La Prensa*, 14/8/1894: el juez del crimen dictó sentencia contra el «escribano del Banco Hipotecario Sr. Julio Jordan», por «perforación de cédulas»; «fallo condenando á Julio Jordan á la pena de un año de [ilegible]…». En la misma columna hay «cuatrocientos pesos de multa», pero no está claro que se refiera a él.
+  - Verifiqué ambas en el OCR (IA `LaPrensa_BuenosAires_18940803` y `…18940814`). Se conecta con la resolución de la intervención del 24/11/1893 sobre la cancelación de cédulas sin inutilizarlas (Centro Agrícola «La Media Luna»).
+  - Identidad con el diputado: **HIPÓTESIS FUERTE**, porque es el mismo cargo concedido en septiembre de 1891.
+  - Pena, apelación y resultado final: **PENDIENTE** (expediente; *Acuerdos y Sentencias* de la SCBA).
+  - Puede explicar el silencio de 1894 y el traslado posterior al Territorio. No conviene escribirlo en el capítulo hasta ver el expediente.
   - **Ojo con la incompatibilidad:** una escribanía de banco oficial por concesión del PE mientras era diputado. Hay que ver si la Cámara lo trató (Diario de Sesiones de septiembre de 1891).
 - **F5. Familia. PENDIENTE.** FamilySearch está bloqueado. Bautismos de hijos 1891-1893: buscar en las colecciones 1972912 (parroquias de Buenos Aires: Luján, La Plata) con sesión iniciada.
 
@@ -365,13 +437,20 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
 | 4/8/1891 | Moción Niño contra el «diputado Jordan» por la elección municipal de Luján; rechazada | *La Prensa* 5/8/1891 | PROBADO (cotejar) |
 | 25/8/1891 | Discurso de Jordan en el debate de la ley de escribanos | *La Prensa* 26/8/1891 | PROBADO (cotejar) |
 | 16/9/1891 c. | El PE le concede la escribanía del Banco Hipotecario | *La Prensa* 17/9/1891 | PROBADO |
+| 20/6 y 24/7/1891 | Despacho de la Comisión de Legislación sobre el proyecto Collado–Jordán (título de escribano) | DS 1891 | PROBADO (fechas según el asistente) |
 | 30/10/1891 | Sanción de la Ley 2444 (título de escribano) | Leyes PBA | PROBADO |
 | 17/1/1892 | Luján: comisión de vecinos a favor de la candidatura Sáenz Peña, con Julio Jordan | *La Prensa* 18/1/1892 | PROBADO |
+| 1892 | Licencia para faltar a seis sesiones | DS 1892 | PROBADO |
+| 30/9/1892 | Designado escribano para las tierras fiscales de Conesa (con Lacasa y Collado) | *El Argentino*; Registro Oficial 1892 | HIPÓTESIS FUERTE (según el asistente) |
 | 30/1/1892 | Ultimátum de la mayoría provincial al diputado Márquez, firmado por Julio Jordan | *La Prensa* 31/1/1892 | PROBADO |
 | 24/3/1892 | Respuesta de Roque Sáenz Peña a los diputados, entre ellos Julio Jordan | *La Prensa* 25/3/1892 | PROBADO |
 | 6/10/1892 | *La Verdad* reaparece tras una suspensión (dato previo del proyecto) | *El Tribuno* 6/10/1892 | Del proyecto |
 | 1/11/1892 | «Telegrama de Adulación» a Costa (dato previo) | *El Tribuno* 1/11/1892 | Del proyecto (HIPÓTESIS FUERTE) |
+| 1/5/1893 | Presente en la Asamblea de apertura del período XL | DS Senado 1893 | PROBADO (según el asistente) |
+| 9/5/1893 c. | Vocal de la comisión Primera de Hacienda | DS 1893 | PROBADO |
+| 1893 | Proyectos sobre las Hermanas de los Pobres de Luján y sobre contadores públicos | DS 1893 | PROBADO |
 | 29/5/1893 | Última ley sancionada antes de la caída (2495) | Leyes PBA | PROBADO |
+| junio de 1893 | Licencia votada («Retirado el señor Diputado Jordan…») | DS 1893, p. 107 | PROBADO |
 | 8/7/1893 | Decreto nacional de desarme de las fuerzas de Buenos Aires | *Colección leyes y decretos militares* t. 3, n.º 2537 | PROBADO |
 | 23/7/1893 | Decreto de Costa e Irigoyen: «El escribano Jordan dará cuenta…» de las escrituras de solares donados | *La Prensa* 23/7/1893 | PROBADO el texto; identidad HIPÓTESIS |
 | 24/7/1893 | El Senado provincial no se reúne por obstrucción | *La Prensa* 25/7/1893 | PROBADO (crónica) |
@@ -389,6 +468,7 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
 | 20/9/1893 | Lucio V. López reemplaza a Olivera como interventor | *Intervenciones…* (1904) t. I (según el asistente; página a verificar) | PROBADO (hecho público) |
 | 24/11/1893 | Resolución de López que menciona al «escribano Julio Jordan» (Banco Hipotecario) | *La Prensa* 25/11/1893 | PROBADO el texto |
 | 10/12/1893 | Pilar: comité local de la Unión Provincial; delegados Julio Jordan y Vicente A. Merlo | *La Prensa* 11/12/1893 | PROBADO |
+| 3/8 y 14/8/1894 | Causa y fallo contra el «escribano del Banco Hipotecario Sr. Julio Jordan» (perforación de cédulas) | *La Prensa* 3/8 y 14/8/1894 | PROBADO el texto; identidad HIPÓTESIS FUERTE |
 | 23/5/1894 | Fin de la intervención | Asistente, sobre *Intervenciones…* (1904) y el *Boletín Oficial* del 24/5/1894 | HIPÓTESIS FUERTE (fecha a verificar) |
 
 ---
@@ -502,9 +582,10 @@ El hallazgo grande de la corrida es que *La Prensa* de Buenos Aires 1891-1893 es
 
 | Comisión | Fecha de designación | Compañeros | Fuente | Estatus |
 |---|---|---|---|---|
-| — | — | — | — | **PENDIENTE.** Cero en 564 números de *La Prensa*. Requiere el Diario de Sesiones (sesiones de integración de comisiones de mayo de 1891, 1892 y 1893) |
+| Primera de Hacienda (vocal) | Mayo de 1893 | Alejandro Calvo (presidente), Domingo De María (secretario), Sebastián Pizarro, Tomás B. Pita | DS 1893, [51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ) | PROBADO |
+| 1891 y 1892 | — | — | DS 1891 y 1892 (Google Books) | **PENDIENTE.** Cero en 564 números de *La Prensa*; leer los tomos en página completa |
 
-Indicio indirecto: en el debate de la ley de escribanos (25/8/1891) el miembro informante fue Calderón y Jordan habló **contra** el despacho de la comisión. No parece que integrara la comisión que lo firmó.
+Indicio indirecto: en el debate de la ley de escribanos (25/8/1891) el miembro informante fue Calderón y Jordan, coautor del proyecto, defendió el texto original **contra** las supresiones de la Comisión de Legislación. No parece que integrara esa comisión.
 
 ---
 
@@ -526,6 +607,72 @@ Sin acceso a los borradores, las formulo contra lo que trae el encargo.
 6. **PRECISIÓN — Filiación política en 1891-1893.** Julio entra como candidato **situacionista** (Partido Provincial de Costa) dentro de la lista mixta, firma con la mayoría provincial en 1892 y termina en la **Unión Provincial** en diciembre de 1893. Esto refuerza el «Telegrama de Adulación» del 1/11/1892 como de Julio I.
 7. **AGREGADO — Escribano del Banco Hipotecario desde septiembre de 1891.** Cargo nuevo, que no estaba en el perfil.
 8. **ADVERTENCIA — El artículo de Barba y Mamblona sobre la «anulación de las elecciones del 29 de marzo»** (*Anuario IHA* 1, 2000) se refiere a **1908**, no a 1891. No usarlo.
+9. **CORRECCIÓN DE FUENTE — Los Diarios de Sesiones sí están digitalizados** (Google Books, 1891-1893), aunque la DIL dijo lo contrario. Conviene avisarle con cortesía y citar los tomos por su signatura de Google Books, además del impreso.
+10. **AGREGADO — Actuación parlamentaria concreta:** proyecto Collado–Jordán (origen probable de la Ley 2444), Primera de Hacienda en 1893, Hermanas de los Pobres de Luján, contadores públicos y licencias. El capítulo puede dejar de decir que no hay rastro de su labor en la Cámara.
+11. **AGREGADO (fuera de período), según el asistente:** el Consejo Escolar de Luján está documentado también en 1890 (*El Monitor de la Educación Común*), no solo en 1889. El fin del mandato municipal en noviembre de 1888 queda confirmado (*La Nación*, 27/11/1888).
+12. **ALERTA — Condena de 1894.** No está en el capítulo. Antes de escribir nada hay que ver el expediente (ver F4).
+13. **ALERTA — Homónimo para el hijo.** En el Registro Oficial de 1927 hay un «Julio M. Jordan, matrícula 35, clase 1891», en Avellaneda ([41coAQAAMAAJ](https://books.google.com/books?id=41coAQAAMAAJ), según el asistente). La clase 1891 no coincide con el nacimiento c. 1888 que el proyecto asigna al hijo: o es otro, o el dato del hijo hay que revisarlo.
+
+---
+
+## 7. Barrido total final
+
+### 7.1 Qué se barrió
+- **Mismo día, todas las cadenas.**
+  - Cadenas: «Julio Jordán», «Julio Jordan», «Jordan, Julio», «Jordán, Julio», «Jordan (Julio)», «diputado Jordan», «escribano Jordan», «J. Jordan» y variantes de OCR (Jordau, Jordon, Iordan, Jordao).
+  - Combinaciones: con Luján, Pilar, *La Verdad*, Unión Provincial, Unión Cívica, Cano y Agüero.
+- **Repositorios con conexión:**
+  - Internet Archive, texto completo y lectura de OCR: *La Prensa* 1888-1906, *La Nación* 1888, *El Quilmero*, *Fígaro*, *El Argentino*, *Fray Mocho*, *Caras y Caretas* y *Boletín Oficial*.
+  - Fragmentos del buscador de Google Books.
+  - normas.gba.gob.ar.
+  - es.wikipedia (API).
+  - Catálogo Koha del Senado PBA: habilitado al final de la corrida.
+- **Nuevo en este barrido:** lo que entró en los bloques A-F (marcado «según el asistente» cuando no lo cotejé yo).
+
+**Lo verifiqué yo** en los fragmentos de Google Books o en el OCR de IA:
+- decreto de diplomas;
+- proyecto Collado–Jordán;
+- «El escribano está obligado…»;
+- Primera de Hacienda 1893;
+- licencias de 1892 y 1893;
+- Hermanas de los Pobres;
+- Udaondo 1939;
+- *La Prensa* 3/8 y 14/8/1894;
+- *Fray Mocho* n.º 832.
+
+### 7.2 Fuera del período (para otros capítulos)
+Todo según el asistente salvo *Fray Mocho* n.º 832, que verifiqué. Cotejar antes de usar.
+
+| Fecha | Dato | Fuente | Estatus |
+|---|---|---|---|
+| 26/10/1873 | «Julio Jordan… Juan M. Jordan… escuela de varones de la Villa de Lujan» | Memoria del Departamento de Escuelas 1873 ([bIcVAAAAIAAJ](https://books.google.com/books?id=bIcVAAAAIAAJ)) | HIPÓTESIS FUERTE |
+| 1887 | Comisión municipal de Luján: «Octavio Chaves, Vicente Jáuregui y Julio Jordan» | Registro Oficial PBA 1887 ([XEwoAQAAMAAJ](https://books.google.com/books?id=XEwoAQAAMAAJ)) | PROBADO |
+| 1888 | Vocal de la Comisión Auxiliar de Inmigración de Luján y General Rodríguez | *La Prensa* 24/1/1888 | PROBADO |
+| 1888 | *La Verdad*, Luján, «Director JULIO JORDAN» | Navarro Viola, *Anuario bibliográfico* ([RQNFAQAAMAAJ](https://books.google.com/books?id=RQNFAQAAMAAJ)) | PROBADO |
+| 5/11/1889 | En el sitio de honor de la proclamación de la candidatura de Costa en Luján | *La Prensa* 5/11/1889 | PROBADO |
+| 1890 | Consejo Escolar de Luján, «D. Julio Jordan» | *El Monitor de la Educación Común* ([_E5BAQAAIAAJ](https://books.google.com/books?id=_E5BAQAAIAAJ)) | PROBADO |
+| 1895 | Suplente en las elecciones municipales de Luján | Registro Oficial PBA 1895 ([cJvAd5ZQ_usC](https://books.google.com/books?id=cJvAd5ZQ_usC)) | PROBADO |
+| 1896 | Dona una manzana para el hospital de las Hermanas de los Pobres de Luján | Udaondo 1939 ([pLUJAQAAIAAJ](https://books.google.com/books?id=pLUJAQAAIAAJ)) | PROBADO como afirmación de Udaondo |
+| 1904-1906 | Escribano Julio Jordán en Neuquén y en La Pampa (Depto. VIII) | *Boletín Oficial* 24/11/1904; Memoria de Justicia 1906 | Identidad sin probar |
+| 1912-1913 | Escribano Julio Jordán en Avellaneda (Gral. Mitre 633) | Anuario Kraft | Identidad abierta (¿padre o hijo?) |
+| 1928 | «Señor Julio Jordán, ex-diputado provincial y decano de los escribanos públicos del Territorio, con registro en Quemú-Quemú» | *Fray Mocho* n.º 832, «Notas de La Pampa» (IA `RevistaFrayMocho_832`) | PROBADO el texto (OCR verificado); une diputado y escribano de Quemú. No dice qué provincia: HIPÓTESIS FUERTE que sea la de Buenos Aires |
+| 2/8/1935 | «señor Julio Jordán, Bmé. Mitre 37, Lujan (F. C. O.)» | *Boletín Oficial* 2/8/1935 | HIPÓTESIS |
+
+Homónimos registrados:
+- «J. M. Jordan (hijo)», secretario de la Cámara de Diputados en 1882;
+- «Juan R. Jordan» (Pilar, 1893);
+- «Julio M. Jordan», clase 1891 (Avellaneda, 1927);
+- extranjeros: chilenos, uruguayos y bolivianos;
+- el «detective marciano» de las historietas.
+
+### 7.3 Lo que no se pudo barrer
+- Página completa y PDF de Google Books (captcha de www.google.com).
+- HathiTrust, Hemeroteca Digital BNE, Redalyc, Academia.edu y FamilySearch (403).
+- Trapalanda, la Guía periodística de 1913 de la BNMM, Chronicling America, Gallica, Dialnet, SciELO, Wikisource y en.wikipedia (proxy).
+- La Books API v1 de Google (429).
+- **Al final de la corrida se habilitaron** `intranet.hcdiputados-ba.gov.ar`, `koha.senado-ba.gov.ar`, `sedici.unlp.edu.ar`, `cdsa.aacademica.org` y `digital.iai.spk-berlin.de`.
+  - Solo se llegó a probar el catálogo del Senado. Tiene los DS de 1891 («38° Período Legislativo»), 1892 (39°) y 1893 (40°), lo que confirma la numeración de la sección C. Los tomos del Senado llevan otra serie: 30°, 31° y 32°.
+  - Los otros sitios quedan para la próxima corrida: SEDICI y aacademica por la bibliografía de 1893, IAI por *Caras y Caretas*.
 
 ---
 
@@ -536,7 +683,7 @@ Sin acceso a los borradores, las formulo contra lo que trae el encargo.
 | Corpus | Cadena | Años | Resultado |
 |---|---|---|---|
 | *La Prensa*, 564 números (1/4/1891-31/12/1893, Internet Archive) | `Jord[aáà]n`, `Jordau`, `Jordon`, `Iordan`, `Yordan`, `Jordun`, `Jordao`, `Jord..n`, con guiones de fin de línea unidos | 1891-1893 | 106 coincidencias. Las de Julio están en el informe. Las demás son el R. P. Camilo Jordán, López Jordán, Juan Manuel Jordán (contador, avisos), Juan R. Jordán (Pilar), Pastor Jordán, Vicente R. Jordán y otros |
-| *La Prensa*, mismo corpus | Jordan dentro de nóminas de comisiones (`Comision de Legislacion/Hacienda/Peticiones/Poderes…`, `comisiones permanentes`) | 1891-1893 | 0 |
+| *La Prensa*, mismo corpus | Jordan dentro de nóminas de comisiones (`Comision de Legislacion/Hacienda/Peticiones/Poderes…`, `comisiones permanentes`) | 1891-1893 | 0. Sí aparece en el DS 1893 (Primera de Hacienda): la prensa no publicaba las nóminas completas |
 | *La Prensa*, julio a octubre de 1893 | «Julio Jordan» (lectura del asistente) | 1893 | 0. Corrección propia: el 17/8/1893 aparece «Julia Jordan» (OCR) en la lista de diputados |
 | *La Prensa*, 28/4/1891 | `Jord` y variantes | 1891 | 0 por la búsqueda automática. **Corrección:** la lectura manual encontró «Julodordas» (= Julio Jordan) en el art. 1 del dictamen. Moraleja: el cero de una búsqueda por cadena en este OCR no es concluyente |
 | *La Prensa*, 20/3/1891 (lista del Partido Provincial) | `Jord` | 1891 | 0 (OCR ilegible) |
@@ -576,6 +723,23 @@ No cuentan como cero: hay que reintentarlos desde otra red o en persona.
 
 ## Anexo B — Próximos pasos, por prioridad
 
+### Primero: web desde la PC del proyecto
+0. **Bajar en PDF los tomos de Google Books**, con un navegador común: hay que pasar un captcha.
+   - Diputados: [C1E7AQAAMAAJ](https://books.google.com/books?id=C1E7AQAAMAAJ) (1891), [2lA7AQAAMAAJ](https://books.google.com/books?id=2lA7AQAAMAAJ) y [2oQ_AQAAMAAJ](https://books.google.com/books?id=2oQ_AQAAMAAJ) (1892), [51E7AQAAMAAJ](https://books.google.com/books?id=51E7AQAAMAAJ) (1893).
+   - Senado: [Ul4lAQAAIAAJ](https://books.google.com/books?id=Ul4lAQAAIAAJ) y [314lAQAAIAAJ](https://books.google.com/books?id=314lAQAAIAAJ).
+   - Registro Oficial: [xk0oAQAAMAAJ](https://books.google.com/books?id=xk0oAQAAMAAJ) (1891), [2FMoAQAAMAAJ](https://books.google.com/books?id=2FMoAQAAMAAJ) (1892) y [T1UoAQAAMAAJ](https://books.google.com/books?id=T1UoAQAAMAAJ) (1893).
+   - Orzali: [nb1AAQAAMAAJ](https://books.google.com/books?id=nb1AAQAAMAAJ).
+
+   Con eso se resuelven C2-C6 y D1:
+   - comisiones de 1891 y 1892;
+   - votaciones nominales;
+   - el discurso completo del 25/8/1891;
+   - la sesión del 30/10/1891;
+   - la duración de la licencia de junio de 1893 y la asistencia del 25/7/1893;
+   - el resultado de los proyectos de las Hermanas de los Pobres y de los contadores.
+
+   Guardar los PDF en `fuentes\` como `1891_DS-Diputados-PBA_tomo.pdf`, etc.
+
 ### Por correo
 1. **Dirección de Información Legislativa** (infoleg@hcdiputados-ba.gov.ar), ya en curso. Pedido concreto, en este orden:
    - Diario de Sesiones de la sesión del 28/4/1891 (dictamen de la Comisión de Poderes: los 13 electos de la 1.ª sección) y del 30/4/1891 (juramento y autoridades).
@@ -592,6 +756,8 @@ No cuentan como cero: hay que reintentarlos desde otra red o en persona.
    - *Registro Oficial* 1893: decreto de Costa e Irigoyen sobre solares, decretos de Olivera del 28/8/1893 y resolución de López del 24/11/1893.
    - Expediente de concesión de la escribanía del Banco Hipotecario (septiembre de 1891).
 4. **Museo y Archivo de Luján / Municipalidad de Luján:** actas del Concejo Deliberante de julio de 1891, por la elección municipal y la exposición del presidente municipal al comisario. Prensa de Luján de 1891: ¿el «diario de Lujan» citado por Niño es *La Verdad* u otro?
+4b. **Departamento Histórico Judicial de la SCBA / AHPBA:** la causa criminal contra el escribano Julio Jordan (juez Alcorta, 1893-1894, perforación de cédulas del Banco Hipotecario y causa del Banco Constructor de La Plata). Interesan la sentencia, la apelación y la pena efectiva.
+4c. **Colegio de Escribanos de La Pampa:** legajo del registro de Quemú-Quemú, para atar al escribano con el ex-diputado.
 5. **Colegio de Escribanos de la PBA y Archivo de Tribunales de Mercedes:** protocolos del Registro N.º 1 de Luján, 1891-1893. Quién firma y si hay regente.
 
 ### En persona en La Plata
