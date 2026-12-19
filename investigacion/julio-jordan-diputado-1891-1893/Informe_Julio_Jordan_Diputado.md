@@ -342,6 +342,13 @@ Elementos independientes que concurren:
     - **Lo que le imputa la exposición:** Jordan respaldó la protesta de un señor del Águila contra el aplazamiento de la aprobación de la elección y desoyó los llamados al orden. Algunos acompañantes sacaron cuchillos y otro grupo ocupó la Secretaría. Es la versión del Concejo, parte interesada.
     - **La carta de Jordan:** ese mismo día había publicado una carta en *La Nación* anunciando una acusación criminal contra la autoridad municipal de Luján. Un diputado la describe: «se ha publicado hoy en el diario La Nacion una carta en la que anuncia el señor Diputado Jordan que ha procedido á entablar una acusacion criminal contra la autoridad municipal de Lujan».
     - **La moción y el debate:** la moción de Niño decía «La Cámara invita al Diputado señor Jordan á dar explicaciones verbales…». Hablaron Niño, Muzlera, Botet, Lamela, Olivera («Esto es la inquisicion») y Obligado. La moción fue rechazada.
+    - **Las palabras de Jordan en esa sesión**, que no son un discurso sino seis intervenciones breves:
+      - «Nunca crei, señor Presidente, que un incidente de la indole de este fuera á ser objeto de una sesion de la Cámara».
+      - «Me parece que esta es, para abreviar, una nota cómica, de las que abundan, por desgracia en la Legislatura… ofrezco á la Honorable Camara todas las explicaciones que quiera… seguro de que voy a justificar mi actitud en esa emergencia».
+      - «Voy a esperar el resultado de la votacion…».
+    - **Fecha de los hechos:** la sesión del Concejo fue el 28/7/1891 («en el dia de ayer»), para el escrutinio de la elección municipal del domingo 26/7/1891.
+    - La exposición nombra a unos cincuenta acompañantes y a un secretario del Concejo, Daniel R. Visillac.
+    - **Transcripción completa** con las columnas separadas: `fuentes/ds_diputados/DS1891_04-08-1891_episodio-Lujan_transcripcion-completa.md`.
     - **Frente nuevo:** Jacinto Sein y el juicio criminal anunciado por Jordan. Ver Anexo B.
   - **25/8/1891, discurso de estreno. PROBADO; la fecha deja de estar PENDIENTE.** Primera sesión ordinaria, pp. 457-459 impresas (PDF pp. 466-468).
     - Empieza: «Alguien ha dicho, señor Presidente, al hablar por primera vez en un parlamento que venía modesta y graciosamente á hacer su debut; y si bien yo no creo lo mismo, porque no soy artista ni jamás he hecho comedia…». Niño lo interrumpe: «Hará tragedia el señor Diputado».
@@ -1100,6 +1107,7 @@ No cuentan como cero: hay que reintentarlos desde otra red o en persona.
 - **Jacinto Sein**, presidente del Concejo Deliberante de Luján en 1891, y la **acusación criminal** que Jordan anunció en *La Nación* contra la autoridad municipal (julio de 1891). Buscar *La Nación* del 4/8/1891 y las actas del Concejo de Luján.
 - Los acompañantes de Jordan en el Concejo: Palacios (Mariano, Edelmiro, Luis), Pavón, González (Saturnino, Sinforiano), Correa y Leal. Sirven para cruzar con padrones y con la red electoral de Luján.
 - **Horacio Harilaos / Rosa Perón de «Hartiaos»** (ver F4).
+- **Un «Miguel Cano» entre los acompañantes de Jordan en el Concejo de Luján** (28/7/1891, DS 1891, PDF p. 398). Lleva el apellido de su esposa, Josefa Cano. HIPÓTESIS de que sea un pariente político: el nombre solo no identifica a nadie. Cruzar con FamilySearch y padrones de Luján.
 - **«Juan M. Jordan»**, pensionado por la ley del 6/9/1887 (DS 1891): para el capítulo correspondiente.
 
 ---
