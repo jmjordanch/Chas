@@ -37,7 +37,7 @@ Las del salón del Fuerte van primero.
 
 ### Pieza 1. El decreto que dice quién velaba el cuerpo en el Fuerte
 
-**Grado:** PROBADO-OCR.
+**Grado:** PROBADO. La cabecera y los artículos 1 a 7 se cotejaron en la imagen de *El Lucero* (adenda §7).
 
 **Fuente:** Decreto ceremonial del 7/12/1829, firmado «VIAMONT. Tomas Guido».
 - *El Lucero* n.º 82, lunes 14/12/1829, `BNA_S001186263_18291214N0082`.
@@ -45,7 +45,7 @@ Las del salón del Fuerte van primero.
 
 > «Art. 3. A las cinco de la tarde del dia citado, pasará el gobierno á recibir el cadaver y conducirlo á la fortaleza; seguirá á retaguardia la compañia de granaderos.
 > Art. 4. En la fortaleza, á mas de la tropa de su guarnicion, estará situada la guardia correspondiente, con arreglo á lo que establece la ordenanza.
-> 5. Otra guardia interior, compuesta de los oficiales de las tres secretarias de estado, velará el cadaver y cuidará del órden de los concurrentes. Alternará entre estos el servicio conforme á las órdenes del ministerio, por conducto del oficial mayor del de Gobierno.
+> 5. Otra guardia interior, compuesto de los oficiales de las tres secretarias de estado, velará el cadaver y cuidará del órden de los concurrentes. Alternará entre estos el servicio conforme á las órdenes del ministerio, por conducto del oficial mayor del de Gobierno.
 > 6. A las siete de la tarde se reunirán en la sala del depósito, el senado eclesiástico, y el señor provisor con el clero, para hacer el oficio de finados.
 > 7. Concluido el oficio, romperán las retretas, con cajas enlutadas y á la sordina, y marcharán á toque pausado á sus respectivos cuarteles.
 > […] 9. A las diez se reunirán en la fortaleza todas las corporaciones, jueces y demas individuos convidados para los funerales.
@@ -74,7 +74,7 @@ Las del salón del Fuerte van primero.
 
 ### Pieza 3. La noche en el Fuerte, según el *British Packet*
 
-**Grado:** PROBADO-OCR.
+**Grado:** PROBADO. La cabecera y el pasaje de la capilla se cotejaron en la imagen (adenda §7).
 **Fuente:** *The British Packet and Argentine News* n.º 175, 26/12/1829, nota «Obsequies of the late Governor…», `BNA_S001219212_18291226N0175`.
 
 > «On reaching the Fort a salute was fired, and a gun continued to be fired every half hour. A chapel had been fitted up in the Fort, where the urn was deposited, and the clergy assembled to perform the service for the dead; the clerks of the different departments of government formed a guard of honour during the night. […] Two military bands belonging to the regiments stationed in this capital were in attendance in the court yard of the Fort until 10 at night, and performed solemn music, the drums muffled, &c.; at 10 o'clock they proceeded through the streets in slow time to their barracks, preceded by revolving globular lights placed on a staff, and flanked by soldiers carrying lamps. The interior of the Fort was crowded, and the room which contained the dead had numerous visiters, particularly females; nearly all of whom were in mourning. […] At 11 o'clock the sentries at the drawbridge of the Fort announced that no more strangers could enter.»
@@ -108,10 +108,9 @@ Las del salón del Fuerte van primero.
 **Fuente 1.** *El Lucero* n.º 88, miércoles 23/12/1829, `BNA_S001186263_18291223N0088`:
 > «En la tarde del mismo dia, el gobierno acompañado de las autoridades, trasladó la urna á la fortaleza: casi todo el pueblo de Buenos Aires presenció este acto en un respetuoso silencio. Colocada la urna en la sala del depósito, la comunidad de San Francisco cantó vísperas, y el clero secular maitines y laudes. A su conclusion, tres músicas militares anunciaron retreta fúnebre […] Al siguiente dia desde las 4 de la mañana se celebró en la sala del depósito un número considerable de misas hasta las diez.»
 
-**Fuente 2.** *Gaceta Mercantil* n.º 1789, 23/12/1829, `BNA_S001196977_18291223N1789`. Es **HIPÓTESIS FUERTE** en la letra, porque el OCR de cuatro columnas sale fragmentario. Se lee:
-- «En la fortaleza había una hermosa capilla preparada»;
-- hubo gente que no quiso «desamparar el lugar donde estaba el cadáver de Dorrego»;
-- a la mañana, «misa de requiem [en] la capilla de la fortaleza, que no dejó de estar un solo momento llena de gentes».
+**Fuente 2.** *Gaceta Mercantil* n.º 1789, 23/12/1829, `BNA_S001196977_18291223N1789`, imagen 2, columna 4. **PROBADO**: leído en la imagen (transcripción completa en la adenda §7):
+> «En la fortaleza habia una hermosa capilla preparada. Allí se colocó la urna. La comunidad de Reverendos Padres de San Francisco celebró el oficio eclesiástico que en estos casos corresponde, y en seguida el clero secular vestido de sobrepelliz, y presidido por el senado del mismo clero, cantó las vigilias ó oficios de difuntos. La fortaleza se mantuvo llena de gente hasta muy tarde de la noche, y aun entonces, hubo alguna que no quiso desamparar el lugar donde estaba el cadáver de Dorrego.
+> Al dia siguiente por la mañana los regulares de San Francisco, y varios sacerdotes del clero secular celebraron misa de requiem en la capilla de la fortaleza, que no dejó de estar un solo momento llena de gentes.»
 
 **Qué aporta al libro:** el salón no se vació en toda la noche. Hubo servicio religioso hasta las diez de la noche y misas desde las cuatro de la madrugada hasta las diez. Para quien administraba la casa fueron unas dieciséis horas de gente adentro.
 
@@ -561,3 +560,77 @@ Iriarte, citado por Munilla Lacasa (2013, p. 208), que lo toma de Busaniche, rec
 - Infobae, 11/9/2023.
 
 **Copias de trabajo** (OCR y PDF, fuera del repositorio): `/tmp/claude-0/s/160036287074/scratchpad/` (f1 a f5).
+
+---
+
+## 7. Adenda: segunda pasada (20/12/2026, tarde)
+
+El usuario habilitó en la red de la sesión iiif.archive.org, el AtoM del AHPBA, gba.gob.ar, SAS-Space, el MHN, *La Gaceta* de Tucumán y Contexto Tucumán.
+
+### 7.1. Cotejo en imagen
+
+Se usó el servicio IIIF de Archive.org.
+
+**Gaceta Mercantil n.º 1789** (23/12/1829), imagen 2, columna 4. **PROBADO**: leído en la imagen.
+
+Transcripción del tramo del domingo 20, desde La Piedad hasta la mañana del 21. Ortografía del original.
+> «…luces artificiales y el tumulo, y el feretro, y todo cuanto se presentaba a la vista, bastaba a conmover el corazon mas insensible. Una solemne misa de *requiem*, precedida de otros canticos fúnebres que la Iglesia tiene designados para estos casos, fué celebrada con toda la dignidad que correspondia al acto. El Sr. Medrano, cura de la Piedad, ha sabido apreciar debidamente las cenizas de Dorrego. Hasta la tarde que estuvo depositado el cadáver en el templo sobre un sumtuoso tumulo que se habia elevado de antemano, una guardia compuesta de los oficiales de la milicia activa, comandada por el Sr. Campo, gefe de uno de los batallones de dicho cuerpo, le hizo los honores.
+> A las cinco y media de la tarde del mismo dia, S. E. el Sr. gobernador, acompañado de los Srs. ministros y de la demas comitiva que previno el decreto acordado a este efecto, se presentó en la Iglesia de la Piedad. Entonces fué colocada la urna sobre un carro construido y adornado al proposito con el mayor gusto y elegancia. Un número considerable de ciudadanos que habia con anticipacion solicitado y obtenido del gobierno lo competente, venia para arrastrar el carro hasta la fortaleza, lo egecutó en efecto; y marchó la comitiva por la calle de la Plata hasta la plaza de la Victoria, y de allí hasta el punto que hemos indicado. Era precedida por un sin número de ciudadanos de todas las clases, de todas las edades, que en el luto que vestian manifestaban el dolor, el justo dolor de que estaban afectados. Seguia despues el carro fúnebre; y a este, S. E., los Srs. ministros, varios generales y gefes, y una multitud de gentes que seguian las huellas del carro. Era cerrada la comitiva por la guardia de oficiales que hemos descripto antes, y por la escolta de milicianos de campaña que habia desde esta custodiado el cadaver.
+> En la fortaleza habia una hermosa capilla preparada. Allí se colocó la urna. La comunidad de Reverendos Padres de San Francisco celebró el oficio eclesiástico que en estos casos corresponde, y en seguida el clero secular vestido de sobrepelliz, y presidido por el senado del mismo clero, cantó las vigilias ó oficios de difuntos. La fortaleza se mantuvo llena de gente hasta muy tarde de la noche, y aun entonces, hubo alguna que no quiso desamparar el lugar donde estaba el cadáver de Dorrego.
+> Al dia siguiente por la mañana los regulares de San Francisco, y varios sacerdotes del clero secular celebraron misa de requiem en la capilla de la fortaleza, que no dejó de estar un solo momento llena de gentes. A las once fué colocada la urna sobre el carro fúnebre y á la misma hora reunidas todas las corporaciones así civiles como militares y eclesiásticas, se dirigieron al templo de la Catedral. Las plazas del 25 de Mayo y de la Victoria estaban cubiertas de gentes, cuya concurrencia á solemnizar este acto, no puede compararse á ninguna de las que tenemos egemplo.»
+
+**Qué aporta:**
+- La guardia de La Piedad la mandaba «el Sr. Campo», jefe de un batallón de la milicia activa.
+- El carro fue «construido y adornado al proposito».
+- **Negativo confirmado en la imagen:** la crónica dice «habia una hermosa capilla preparada», en impersonal. **No nombra a quien la preparó.**
+
+***El Lucero* n.º 82** (14/12/1829). **PROBADO.**
+- Cabecera, en la imagen 1: «Núm. 82. Buenos Aires, Lunes, 14 de Diciembre de 1829».
+- Decreto, en la imagen 2, columna 1: «Interior. Documentos oficiales… Buenos Aires, Diciembre 7 de 18[29]», artículos 1 a 7.
+- Lectura corregida: «Otra guardia interior, **compuesto** de los oficiales de las tres secretarias de estado».
+
+***British Packet* n.º 175** (26/12/1829). **PROBADO.**
+- Cabecera, en la imagen 1: «No. 175. Buenos Ayres, Saturday, December 26, 1829».
+- Pasaje de la capilla, en la imagen 2, columna 1. Se lee además: «At 5 o'clock in the evening the Governor, attended by his Ministers, the Staff of the army, the Clergy, Chiefs of the public offices, and others of the *employés publiques*, set out from the Fort to conduct the body».
+
+***El Lucero* n.º 87** (aviso oficial). No lo localicé en la imagen. Sigue como PROBADO-OCR: es un OCR limpio y tres lecturas independientes coinciden.
+
+### 7.2. Carta de Balcarce: verificada en la página de prensa
+
+**La circular de 1832.** *La Gaceta* (Tucumán) publicó dos notas.
+- **Nota 1164375**, del 26/11/2026, firmada «Redacción Sociedad»:
+  - carta original fechada el **14 de febrero de 1832**, dirigida al gobernador Alejandro Heredia;
+  - se encontró después de «dos meses de investigación y digitalización documental», a partir de una referencia en la carta de Balcarce de 1833.
+- **Nota 1164484**, del 27/11/2026, firmada por Ariane Armas:
+  - ubicación: AHT, Sección Administrativa, vol. 39, fs. 154 y 155;
+  - **tres carillas** con «las firmas de Manuel José García y Juan Ramón Balcarce»;
+  - la encontró el investigador **Guillermo D'Hiriart**, con el director del AHT, Javier Critto.
+  - Citas de la circular según la nota: Duncan «Bajó a tierra con gente armada; inutilizó la Artillería; incendió la pólvora; dispuso de la propiedad pública y particular…», y el cierre: «El Gobierno espera que todo será allanado amigablemente, y que los derechos de la Nación, que está encargado de defender, serán conservados y sostenidos dignamente».
+- **Grado:** **PROBADO** que la prensa lo publicó así. El texto completo de la circular **no está publicado**: solo hay citas.
+
+**El oficio de 1833.**
+- Contexto Tucumán, nota 416754, del 10/9/2026: «carta fechada el 26 de enero de 1833», firmada por Juan Ramón Balcarce y Manuel Maza. Glosa extensamente el texto.
+- D'Hiriart, en *La Gaceta* 1164484, la fecha el «24 de enero de 1833».
+- La fecha sigue sin resolver: **HIPÓTESIS FUERTE** para el 26, que es la que da la nota que trae el texto.
+
+**Lo que sigue pendiente:**
+- **El cargo de Balcarce en febrero de 1832.** La prensa no lo aclara. Firma con García, ministro del gobierno de Rosas. Verificar en el Registro Oficial de 1832.
+- **Más papeles de Balcarce.** No hay indicio de un conjunto mayor. La ruta sigue siendo la Sección Administrativa del AHT, vol. 39 y siguientes.
+- **Relación con el libro.** Ninguna de las dos piezas toca el Fuerte ni la mayordomía.
+
+### 7.3. Accesos que siguen cerrados
+
+Los tres primeros piden verificación de navegador; no se salteó ninguna.
+- **AHPBA, AtoM** (ahpbagestion.gba.gob.ar): responde con una página de «Verificación de acceso». También sus PDF de catálogo (`/downloads/c-jh.pdf`, `c-jhl.pdf`). No se pudo consultar la ficha en línea.
+- **Sitio del AHPBA en gba.gob.ar**: las rutas probadas dan 404.
+- **Catálogo del MHN** (*Tiempo de revolución / Tiempo de provincias*): desafío de Cloudflare («Just a moment…»).
+- **SAS-Space** redirige el *Boletín del Gobierno Provisorio* (ítem 7355) a `doi.org/10.83170/london.34840653.v1`, un repositorio que la red de la sesión no permite. No pedí habilitarlo, porque el texto del parte ya está probado por la *Gaceta Mercantil* n.º 1507.
+
+### 7.4. Negativos nuevos en la prensa de 1830-1831
+
+- **Base:** OCR de *El Lucero* y la *Gaceta Mercantil*, enero de 1830 a junio de 1831.
+- **Términos:** «catafalco», «Lozano», «funerales».
+- **Resultado:**
+  - ningún remate, reclamo ni aviso sobre el catafalco o los enseres de las exequias;
+  - los únicos «catafalco» son los anuncios de las láminas de Bacle (abril de 1830) y una noticia de París (mayo de 1831);
+  - los «funerales» de enero y febrero de 1830 son exequias privadas o de otras parroquias (San Isidro, Magdalena, Saavedra).
